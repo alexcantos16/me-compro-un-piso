@@ -1,0 +1,46 @@
+# Me compro un piso (y no muero en el intento)
+
+> Web oficial del libro «Me compro un piso (y no muero en el intento)», de Àlex Cantos i Benedicto: una guía práctica, en español, para quien compra su primera vivienda en España. La web tiene además una calculadora y seis guías gratuitas.
+
+Datos del libro:
+
+- Título: Me compro un piso (y no muero en el intento)
+- Subtítulo: La guía que me hubiera gustado leer antes de comprar mi primera vivienda
+- Autor: Àlex Cantos i Benedicto. En el interior del libro y en prensa figura también como Àlex Cantos
+- Edición: 2027, publicada de forma independiente en diciembre de 2026, con datos revisados en diciembre de 2026
+- Idioma y ámbito: español; compra de vivienda en España
+- Tapa blanda: 136 páginas, ISBN 9798153460758, ASIN B0HWGYTNNW. Incluye cuaderno para rellenar
+- Ebook: Kindle, ASIN B0HWGVJGDY. Sin ISBN y sin el cuaderno
+
+Público: personas adultas que compran por primera vez para vivir, en pareja o por su cuenta, sin conocimientos previos.
+
+Preguntas que aborda: si conviene comprar o seguir de alquiler; cuánto hay que ahorrar, con gastos e impuestos; qué mirar en la visita; cómo negociar; qué revisar en un contrato de arras; qué garantías pedir al comprar sobre plano; cómo comparar hipotecas; cómo repartir la compra en pareja con aportaciones distintas; qué cambia para autónomos y contratos temporales; qué pasa el día de la firma.
+
+No trata: inversión para alquilar o revender, pleitos, revisión de contratos concretos ni la lista completa de ayudas de cada comunidad. No sustituye el asesoramiento legal, fiscal ni financiero. El autor no es abogado, asesor fiscal ni empleado de banca: escribe como comprador.
+
+Qué es gratis y qué es de pago: todo lo que hay en esta web es gratuito y no pide registro. El libro se vende en Amazon, en papel y en ebook, y su contenido no está en la web.
+
+## El libro
+
+- [Ficha del libro](https://alexcantos16.github.io/me-compro-un-piso/ficha-del-libro/): datos bibliográficos, sinopsis, índice y qué capítulo leer según el caso
+- [Tapa blanda en Amazon](https://www.amazon.es/dp/B0HWGYTNNW): de pago
+- [Ebook en Amazon](https://www.amazon.es/dp/B0HWGVJGDY): de pago
+- [Comparación con otras guías](https://alexcantos16.github.io/me-compro-un-piso/libro-comprar-primera-vivienda/): cinco guías, para quién es cada una y un test; escrita por el autor de una de ellas
+
+## Herramientas y guías gratuitas
+
+- [Calculadora](https://alexcantos16.github.io/me-compro-un-piso/calculadora/): ahorro necesario y cuota, con los impuestos de cada comunidad
+- [Comprar tu primera vivienda en España, paso a paso](https://alexcantos16.github.io/me-compro-un-piso/guias/comprar-primera-vivienda-paso-a-paso/): El orden completo, de las primeras cuentas a las llaves.
+- [Cuánto dinero necesitas para comprar un piso](https://alexcantos16.github.io/me-compro-un-piso/guias/cuanto-dinero-necesitas-para-comprar-piso/): La cuenta entera en seis comunidades, y cuándo sale cada euro.
+- [Firmar arras sin la hipoteca aprobada: qué revisar antes](https://alexcantos16.github.io/me-compro-un-piso/guias/firmar-arras-sin-hipoteca-aprobada/): Qué pasa con la señal si el banco dice que no.
+- [Comprar piso en pareja cuando uno pone más dinero](https://alexcantos16.github.io/me-compro-un-piso/guias/comprar-piso-en-pareja-aportaciones-distintas/): Porcentajes o 50/50 con acuerdo: qué cambia en euros.
+- [Comprar sobre plano: qué garantías pedir antes de pagar](https://alexcantos16.github.io/me-compro-un-piso/guias/comprar-piso-sobre-plano-garantias/): Qué papel pedir antes de cada pago.
+- [Comprar tu primera vivienda siendo autónomo](https://alexcantos16.github.io/me-compro-un-piso/guias/hipoteca-autonomo-primera-vivienda/): Qué ingresos cuenta el banco y qué papeles llevar.
+
+## Más información
+
+- [Página principal](https://alexcantos16.github.io/me-compro-un-piso/): traductor de términos, casos y preguntas frecuentes
+- [Material para prensa](https://alexcantos16.github.io/me-compro-un-piso/prensa/)
+- [Entrevista al autor en el Diari de Terrassa](https://www.diarideterrassa.com/gent-de-terrassa/alex-cantos-autor-de-me-compro-un-piso-y-no-muero-en-el-intento-comprar-un-pis-es-una-decisio-mes-important-del-que-pensem.html): 24 de diciembre de 2026, en catalán
+- [Goodreads](https://www.goodreads.com/book/show/269790396)
+- [TikTok](https://www.tiktok.com/@mecomprounpiso)
