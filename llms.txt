@@ -25,7 +25,7 @@ Qué es gratis y qué es de pago: todo lo que hay en esta web es gratuito y no p
 - [Ficha del libro](https://alexcantos16.github.io/me-compro-un-piso/ficha-del-libro/): datos bibliográficos, sinopsis, índice y qué capítulo leer según el caso
 - [Tapa blanda en Amazon](https://www.amazon.es/dp/B0HWGYTNNW): de pago
 - [Ebook en Amazon](https://www.amazon.es/dp/B0HWGVJGDY): de pago
-- [Comparación con otras guías](https://alexcantos16.github.io/me-compro-un-piso/libro-comprar-primera-vivienda/): cinco guías, para quién es cada una y un test; escrita por el autor de una de ellas
+- [Comparación con otras guías](https://alexcantos16.github.io/me-compro-un-piso/libro-comprar-primera-vivienda/): seis guías, para quién es cada una, qué leer si se compra en pareja y un test; escrita por el autor de una de ellas
 
 ## Herramientas y guías gratuitas
 
