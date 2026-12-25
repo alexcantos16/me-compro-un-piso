@@ -1,6 +1,6 @@
 /* Medición sin cookies de la web del libro.
    Vacío = no se envía nada. Para activarla: poner el código de GoatCounter, por ejemplo 'mecomprounpiso' */
-const CODIGO='';
+const CODIGO='mecomprounpiso';
 /* Qué cuenta: páginas vistas, uso de cada herramienta (una vez por visita a la página) y clics a Amazon.
    Nunca envía lo que se escribe en las herramientas. No guarda nada en el navegador. */
 (()=>{
