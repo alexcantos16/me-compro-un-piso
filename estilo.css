@@ -105,7 +105,7 @@ footer{padding-bottom:40px!important}
 .tabla{overflow-x:auto;margin:20px 0}.tabla table{border-collapse:collapse;width:100%;font-size:16px}
 .tabla caption{text-align:left;font-weight:600;padding-bottom:8px}.tabla th,.tabla td{text-align:left;padding:10px 12px 10px 0;border-bottom:2px solid #1e1e1e2b;vertical-align:top}.tabla thead th{border-bottom:3px solid var(--k)}
 .tabla .n{text-align:right;white-space:nowrap}.tabla tr.tot td{font-weight:700;border-bottom:3px solid var(--k)}
-.libro{background:var(--k);color:var(--ink);border-radius:18px;padding:22px;display:grid;grid-template-columns:96px minmax(0,1fr);gap:20px;align-items:center;margin:38px 0}.libro p{margin:0 0 12px}.libro a:not(.btn){color:var(--y)}.libro .btn{margin:0 8px 8px 0}
+.libro{background:var(--k);color:var(--ink);border-radius:18px;padding:22px;display:grid;grid-template-columns:96px minmax(0,1fr);gap:20px;align-items:center;margin:38px 0}.libro p{margin:0 0 12px}.libro a:not(.btn){color:var(--y)}.libro .btn{margin:0 8px 8px 0}.hoja .libro .btn:not(.y){color:var(--ink)}
 .util{background:var(--k);color:var(--ink);border-radius:18px;padding:clamp(18px,3vw,30px);margin:24px 0}.util h3{margin:0 0 12px;font-size:22px}
 .util label{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:8px 0;border-bottom:2px solid var(--line);font-weight:500}
 .util input{width:7.5em;flex:none;font:600 18px "Fira Sans",sans-serif;background:var(--k2);color:var(--y);border:2px solid var(--line);border-radius:10px;padding:9px 12px;text-align:right}
