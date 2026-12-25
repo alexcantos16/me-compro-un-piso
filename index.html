@@ -109,6 +109,8 @@ blockquote{margin:0;font:italic 400 clamp(28px,4vw,44px)/1.18 "Crimson Text",Geo
 .buy .an{font-size:clamp(44px,6vw,68px)}.buy ul{padding-left:20px;margin:12px 0 24px}.buy li{margin-bottom:6px}.buy .btn{margin-top:auto}
 details{border-bottom:2px solid var(--line)}summary{cursor:pointer;font-weight:600;font-size:19px;padding:16px 0}details p{color:var(--mute)}
 .who{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:34px}.who>div{border-top:4px solid var(--k);padding-top:16px}.who ul{margin:0;padding-left:20px}.who li{margin-bottom:8px}.res{margin-top:20px;font-size:19px}
+.guias{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}.guias a{border:2px solid var(--line);border-radius:18px;padding:22px;color:var(--ink);text-decoration:none;font-weight:600;font-size:19px;line-height:1.3}.guias a:hover{border-color:var(--y)}.guias span{display:block;font-weight:400;font-size:16px;color:var(--mute);margin-top:8px}
+@media(max-width:820px){.guias{grid-template-columns:minmax(0,1fr)}}
 .mas{margin:18px 0 0;font-size:16px}.mas a{display:inline-block;padding:4px 0}
 .todo{margin-top:22px;border:0}.todo summary{font-size:16px;padding:10px 0}.todo dl{margin:0;display:grid;gap:14px}.todo dt{font-weight:700}.todo dd{margin:0;color:var(--mute);max-width:62ch}
 nav .an{padding:12px 0}#autor .grid2>div>p>a,.tr p>a,footer a{display:inline-block;padding:3px 0}
@@ -124,7 +126,7 @@ footer{padding-bottom:40px!important}
 </head>
 <body>
 <nav aria-label="Principal"><a class="an" href="#inicio">Me compro un piso</a>
-  <div><a href="#que-es">Qué es</a><a href="#traductor">Traductor</a><a href="#numeros">Los números</a><a href="#libro">El libro</a><a href="#pareja">En pareja</a><a href="#autor">El autor</a></div>
+  <div><a href="#que-es">Qué es</a><a href="#traductor">Traductor</a><a href="#numeros">Los números</a><a href="#guias">Guías</a><a href="#libro">El libro</a><a href="#pareja">En pareja</a><a href="#autor">El autor</a></div>
   <a class="btn y" href="#comprar">Conseguirlo</a></nav>
 
 <main>
@@ -153,7 +155,7 @@ footer{padding-bottom:40px!important}
 <section class="band" id="traductor"><div class="wrap grid2">
   <div><h2>Elige una palabra. Te la traduzco.</h2>
     <p class="lead">Del idioma banco al idioma humano. En el libro, ningún tecnicismo se queda sin traducir.</p>
-    <div class="chips" id="chips"><button type="button" data-i="0" aria-pressed="true">Arras</button><button type="button" data-i="1" aria-pressed="false">Nota simple</button><button type="button" data-i="2" aria-pressed="false">Derrama</button><button type="button" data-i="3" aria-pressed="false">Euríbor</button><button type="button" data-i="4" aria-pressed="false">Vinculación</button><button type="button" data-i="5" aria-pressed="false">FEIN</button><button type="button" data-i="6" aria-pressed="false">Sobre plano</button><button type="button" data-i="7" aria-pressed="false">Amortizar</button></div>
+    <div class="chips" id="chips" data-uso="traductor"><button type="button" data-i="0" aria-pressed="true">Arras</button><button type="button" data-i="1" aria-pressed="false">Nota simple</button><button type="button" data-i="2" aria-pressed="false">Derrama</button><button type="button" data-i="3" aria-pressed="false">Euríbor</button><button type="button" data-i="4" aria-pressed="false">Vinculación</button><button type="button" data-i="5" aria-pressed="false">FEIN</button><button type="button" data-i="6" aria-pressed="false">Sobre plano</button><button type="button" data-i="7" aria-pressed="false">Amortizar</button></div>
     <details class="todo"><summary>Leer las ocho seguidas</summary><dl id="chipsL">
       <div data-c="Capítulo 8"><dt>Arras</dt><dd><b>Señal con consecuencias.</b> <span>En las penitenciales, si te echas atrás tú, pierdes la señal; si se echa atrás el vendedor, te devuelve el doble.</span></dd></div>
       <div data-c="Capítulos 5 y 8"><dt>Nota simple</dt><dd><b>El DNI y el historial del piso.</b> <span>Dice quién es el dueño de verdad, cuánto mide según el registro y si arrastra hipotecas o embargos.</span></dd></div>
@@ -171,7 +173,7 @@ footer{padding-bottom:40px!important}
 <section class="band yel"><div class="wrap grid2">
   <div><h2>Los anuncios también tienen idioma propio</h2>
     <p class="lead">Ríete, pero apúntalo: cada frase es una pista sobre qué preguntar en la visita.</p>
-    <div class="cta"><button type="button" class="btn k" id="otro">Traducir otro anuncio</button></div></div>
+    <div class="cta"><button type="button" class="btn k" id="otro" data-uso="anuncios">Traducir otro anuncio</button></div></div>
   <div class="sign"><div class="in" aria-live="polite"><div class="top">Se vende</div><div class="ph"><s id="adA">Muy luminoso</s></div><p class="hu" id="adB">Tiene ventanas</p></div></div>
 </div></section>
 
@@ -180,7 +182,7 @@ footer{padding-bottom:40px!important}
   <p class="lead">La regla 30-30-5: alrededor del 30 % ahorrado, una cuota de hasta el 30 % de lo que entra en casa y 5 años, como mínimo, en la misma zona.</p>
   <div class="grid2" style="margin-top:34px;align-items:start">
     <div><div class="sl"><label for="pr">Precio del piso <output id="prO" for="pr">200.000 €</output></label>
-      <input type="range" id="pr" min="80000" max="500000" step="5000" value="200000"></div>
+      <input type="range" id="pr" data-uso="numeros" min="80000" max="500000" step="5000" value="200000"></div>
       <div class="rw"><span>Entrada (20 %)</span><b id="oE">40.000 €</b></div>
       <div class="rw"><span>Impuestos, notaría y demás gastos (≈ 11 %)</span><b id="oG">22.000 €</b></div>
       <div class="rw"><span>Hipoteca (80 %), a 30 años y al 3 %</span><b id="oC">675 € al mes</b></div>
@@ -188,7 +190,7 @@ footer{padding-bottom:40px!important}
     <div class="sum" aria-live="polite"><b>Necesitas ahorrado, más o menos</b><div class="an" id="oT">62.000 €</div>
       <div class="bar" aria-hidden="true"><span style="width:64.5%;background:var(--y)">Entrada</span><span style="width:35.5%;background:var(--ink)">Gastos</span></div>
       <p>El banco, por norma general, no te presta ni la entrada ni los gastos. Y aparte, un colchón de tres a seis meses: la caldera huele el miedo.</p>
-      <a class="btn y" href="https://claude.ai/artifact/CUn7co2PhFDbUsRZXKiFah">Abrir la calculadora completa</a>
+      <a class="btn y" href="calculadora/">Abrir la calculadora completa</a>
       <p class="mas" style="margin-bottom:0">¿Y qué va antes y después de esa cifra? El capítulo 2 la explica y el 13 trae la cuenta completa. <a href="#comprar">Ver el libro</a></p></div>
   </div>
   <p class="fine" style="margin-top:28px">Cuentas para orientarte, no asesoramiento. Los gastos suelen ir del 10 % al 12 % y cambian con tu comunidad: la calculadora completa, gratuita, usa los impuestos de la tuya.</p>
@@ -210,7 +212,7 @@ footer{padding-bottom:40px!important}
 <section class="band"><div class="wrap">
   <h2>¿Cuál es tu caso?</h2>
   <p class="lead">No todo el mundo compra igual. Esto es lo que no deberías saltarte.</p>
-  <div class="case"><div class="l" id="cases"><button type="button" data-i="0" aria-pressed="false">No sé si comprar o seguir de alquiler</button><button type="button" data-i="1" aria-pressed="true">Tengo menos de 36 años y pocos ahorros</button><button type="button" data-i="2" aria-pressed="false">Compro de segunda mano</button><button type="button" data-i="3" aria-pressed="false">Compro obra nueva o sobre plano</button><button type="button" data-i="4" aria-pressed="false">Compramos en pareja</button><button type="button" data-i="5" aria-pressed="false">Compro por mi cuenta</button><button type="button" data-i="6" aria-pressed="false">Soy autónomo o tengo contrato temporal</button><button type="button" data-i="7" aria-pressed="false">Tengo piso y me falta la hipoteca</button><button type="button" data-i="8" aria-pressed="false">Firmo dentro de poco</button></div>
+  <div class="case"><div class="l" id="cases" data-uso="tu-caso"><button type="button" data-i="0" aria-pressed="false">No sé si comprar o seguir de alquiler</button><button type="button" data-i="1" aria-pressed="true">Tengo menos de 36 años y pocos ahorros</button><button type="button" data-i="2" aria-pressed="false">Compro de segunda mano</button><button type="button" data-i="3" aria-pressed="false">Compro obra nueva o sobre plano</button><button type="button" data-i="4" aria-pressed="false">Compramos en pareja</button><button type="button" data-i="5" aria-pressed="false">Compro por mi cuenta</button><button type="button" data-i="6" aria-pressed="false">Soy autónomo o tengo contrato temporal</button><button type="button" data-i="7" aria-pressed="false">Tengo piso y me falta la hipoteca</button><button type="button" data-i="8" aria-pressed="false">Firmo dentro de poco</button></div>
     <div class="tr" aria-live="polite"><div class="an" id="cH">Capítulos 2 y 3</div><p class="big" id="cB">Con el aval ICO, el banco puede llegar a financiarte el 100 % del precio.</p><p id="cP">Tiene requisitos, se puede firmar hasta el 31 de diciembre de 2027 y no cubre los gastos: impuestos y notaría los sigues pagando tú.</p>
       <p class="mas">Es un resumen: el paso a paso está en el libro. <a href="#comprar">Ver el libro</a></p></div></div>
   <details class="todo"><summary>Leer los nueve casos seguidos</summary><dl id="casesL">
@@ -226,6 +228,12 @@ footer{padding-bottom:40px!important}
   </dl></details>
 </div></section>
 
+<section class="band alt" id="guias"><div class="wrap">
+  <h2>Tres dudas que no pueden esperar</h2>
+  <p class="lead">Guías gratuitas, con números y fuentes oficiales.</p>
+  <div class="guias"><a href="guias/comprar-piso-en-pareja-aportaciones-distintas/">En pareja, si uno pone más<span>Porcentajes o 50/50 con acuerdo: qué cambia en euros.</span></a><a href="guias/firmar-arras-sin-hipoteca-aprobada/">Arras sin hipoteca aprobada<span>Qué pasa con la señal si el banco dice que no.</span></a><a href="guias/comprar-piso-sobre-plano-garantias/">Sobre plano, con garantías<span>Qué papel pedir antes de cada pago.</span></a></div>
+</div></section>
+
 <section class="band yel" id="pareja"><div class="wrap">
   <h2>El amor es ciego. El notario, no.</h2>
   <p class="lead">Si compráis dos, hay un capítulo entero con las cuatro conversaciones que tenéis pendientes.</p>
@@ -237,7 +245,7 @@ footer{padding-bottom:40px!important}
   </div>
   <div class="split"><div><span class="an">59 %</span>70.000 € de ahorros y media hipoteca</div><div><span class="an">41 %</span>20.000 € de ahorros y media hipoteca</div></div>
   <p class="note">Ejemplo del libro, con una hipoteca de 200.000 € pagada a medias: así sale un reparto justo.</p>
-  <div class="cta"><a class="btn k" href="#comprar">Conseguir el libro</a></div>
+  <div class="cta"><a class="btn k" href="guias/comprar-piso-en-pareja-aportaciones-distintas/">Calcular nuestro reparto</a><a class="btn" style="border-color:var(--k)" href="#comprar">Conseguir el libro</a></div>
 </div></section>
 
 <section class="band" id="autor"><div class="wrap grid2">
@@ -275,7 +283,7 @@ footer{padding-bottom:40px!important}
 
 <footer class="band alt"><div class="wrap fine">
   <p>© 2026 Àlex Cantos i Benedicto. Guía divulgativa: no es asesoramiento legal, fiscal ni financiero. Comprueba los datos vigentes con tu banco, tu notaría o un profesional antes de decidir.</p>
-  <p>Contacto del autor: <a href="mailto:acantosbenedicto@gmail.com">acantosbenedicto@gmail.com</a></p>
+  <p>Contacto del autor: <a href="mailto:acantosbenedicto@gmail.com">acantosbenedicto@gmail.com</a>. <a href="privacidad/">Privacidad</a></p>
   <p>¿Ya lo has leído? <a href="https://www.amazon.es/review/create-review?asin=B0HWGVJGDY">Cuéntalo en una reseña</a>, te haya gustado o no. Esta página no te pide datos: lo que pones en la calculadora no sale de tu pantalla.</p></div></footer>
 
 <script>
@@ -303,5 +311,6 @@ if(now<ini){$('nowT').textContent='Ebook gratis del 2 al 6 de enero';$('nowP').t
 else if(now<fin){$('nowT').textContent='El ebook está gratis';$('nowP').textContent='Hasta el 6 de enero, en Amazon. Comprueba que marca 0,00 € antes de pedirlo.';$('promo').textContent='El ebook está gratis hasta el 6 de enero. Comprueba que marca 0,00 € antes de pedirlo.';$('eb').textContent='0 €'}
 }
 </script>
+<script src="medir.js" defer></script>
 </body>
 </html>

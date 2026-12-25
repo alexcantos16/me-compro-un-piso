@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora: cuánto piso te puedes permitir según tu sueldo y tus ahorros</title>
+<meta name="description" content="Calcula gratis tu precio máximo con la regla 30-30-5 y los impuestos de tu comunidad autónoma. Ves la entrada, los gastos y la cuota. Sin registro.">
+<link rel="canonical" href="https://alexcantos16.github.io/me-compro-un-piso/calculadora/">
+<meta property="og:title" content="Calculadora: cuánto piso te puedes permitir según tu sueldo y tus ahorros">
+<meta property="og:description" content="Calcula gratis tu precio máximo con la regla 30-30-5 y los impuestos de tu comunidad autónoma. Ves la entrada, los gastos y la cuota. Sin registro.">
+<meta property="og:url" content="https://alexcantos16.github.io/me-compro-un-piso/calculadora/">
+<meta property="og:image" content="https://alexcantos16.github.io/me-compro-un-piso/compartir.jpg">
+<meta property="og:locale" content="es_ES">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1e1e1e">
+<link rel="icon" href="../icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../icono-180.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora: cuánto piso te puedes permitir", "url": "https://alexcantos16.github.io/me-compro-un-piso/calculadora/", "description": "Calcula gratis tu precio máximo con la regla 30-30-5 y los impuestos de tu comunidad autónoma. Ves la entrada, los gastos y la cuota. Sin registro.", "inLanguage": "es", "applicationCategory": "FinanceApplication", "operatingSystem": "Cualquiera", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "author": {"@type": "Person", "@id": "https://alexcantos16.github.io/me-compro-un-piso/#autor", "name": "Àlex Cantos i Benedicto", "url": "https://alexcantos16.github.io/me-compro-un-piso/#autor"}, "dateModified": "2026-12-25"}</script>
+<style>
+@font-face{font-family:"Anton";src:url(../fonts/anton-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Crimson Text";src:url(../fonts/crimson-text-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Fira Sans";src:url(../fonts/fira-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Fira Sans";src:url(../fonts/fira-sans-latin-500-normal.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Fira Sans";src:url(../fonts/fira-sans-latin-600-normal.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Fira Sans";src:url(../fonts/fira-sans-latin-700-normal.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Courier Prime";src:url(../fonts/courier-prime-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Courier Prime";src:url(../fonts/courier-prime-latin-700-normal.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+
+:root{color-scheme:dark;--bg:#1f1f1f;--ink:#faf5e8;--y:#f7c92e;--mute:#b3aea2;--line:#4a4a46;--card:#2a2a28;--red:#e5412d;--paper:#fbf7ea;--k:#1f1f1f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Fira Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.an{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,6vw,52px);text-transform:uppercase}
+h2{font-size:clamp(28px,4.4vw,44px);text-transform:uppercase}
+h3{margin:0 0 6px;font-size:18px}
+a{color:var(--y)}
+.band{padding-block:clamp(26px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1200px;margin:0 auto}
+.lead{color:var(--mute);max-width:62ch;margin:8px 0 0}
+button,.btn{font:700 16px "Fira Sans",sans-serif;cursor:pointer;min-height:44px;border-radius:999px;border:2px solid var(--line);background:none;color:var(--ink);padding:9px 18px;text-decoration:none;display:inline-block}
+button:hover{border-color:var(--y)}
+.btn.y,button.y{background:var(--y);color:var(--k);border-color:var(--y)}
+.btn.k{background:var(--k);color:var(--y);border-color:var(--k);font-size:18px;padding:13px 26px}
+:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;align-items:center}
+.presets span{color:var(--mute);font-size:14px}
+.tool{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,3vw,40px);margin-top:20px;align-items:start}
+form{display:grid;gap:4px;background:var(--card);border-radius:18px;padding:clamp(16px,2.2vw,24px)}
+.fld{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:center;padding:6px 0}
+.fld label{font-weight:600}
+.fld small{grid-column:1/-1;color:var(--mute);font-size:14px;line-height:1.4}
+.val{display:flex;align-items:baseline;gap:4px;border-bottom:2px solid var(--line)}
+.val:focus-within{border-color:var(--y)}
+.val input{width:5.2em;background:none;border:0;color:var(--y);font:400 26px Anton,Impact,sans-serif;text-align:right;padding:2px 0;outline:none}
+.val span{color:var(--mute);font-size:14px}
+input[type=range]{grid-column:1/-1;-webkit-appearance:none;appearance:none;width:100%;height:36px;background:none;margin:0;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:linear-gradient(to right,var(--y) var(--p,50%),var(--line) var(--p,50%))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;border-radius:50%;background:var(--y);border:5px solid var(--k);box-shadow:0 0 0 2px var(--y);margin-top:-10px}
+input[type=range]::-moz-range-track{height:8px;border-radius:4px;background:var(--line)}
+input[type=range]::-moz-range-progress{height:8px;border-radius:4px;background:var(--y)}
+input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--y);border:5px solid var(--k);box-shadow:0 0 0 2px var(--y)}
+select{width:100%;grid-column:1/-1;min-height:48px;font:600 17px "Fira Sans",sans-serif;background:var(--k);color:var(--y);border:2px solid var(--line);border-radius:12px;padding:8px 12px}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:var(--k);border-radius:12px;padding:4px;gap:4px;margin:6px 0}
+.seg input{position:absolute;opacity:0}
+.seg label{text-align:center;padding:10px 6px;border-radius:9px;cursor:pointer;font-weight:600}
+.seg input:checked+label{background:var(--y);color:var(--k)}
+.seg input:focus-visible+label{outline:3px solid var(--ink)}
+.warn{color:#ffb59f!important}
+details summary{cursor:pointer;font-weight:600;padding:12px 0;min-height:44px}
+.chk{display:flex;gap:10px;align-items:center;cursor:pointer;min-height:44px}
+.chk input{width:22px;height:22px;accent-color:var(--y)}
+.res{background:var(--y);color:var(--k);border-radius:22px;padding:clamp(20px,3vw,36px);position:sticky;top:12px}
+.price{font-size:clamp(60px,11vw,116px);margin:2px 0 4px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ins{margin:0;font-weight:600;font-size:17px;max-width:48ch}
+.rule{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:20px}
+.rule div{background:var(--k);color:var(--ink);border-radius:14px;padding:12px 14px}
+.rule b{font:400 clamp(24px,3.4vw,38px) Anton,Impact,sans-serif;display:block;line-height:1.1}
+.rule span{font-size:14px;line-height:1.35;display:block}
+.rule .ok b{color:var(--y)}.rule .no{background:var(--red);color:#fff}
+.duel{display:grid;gap:12px;margin-top:20px}
+.bar .t{display:flex;justify-content:space-between;gap:10px;font-size:15px;font-weight:700;flex-wrap:wrap}
+.bar .tr{height:22px;background:rgba(31,31,31,.14);border-radius:7px;overflow:hidden;margin-top:4px}
+.bar .f{height:100%;background:rgba(31,31,31,.38);border-radius:7px;transition:width .4s}
+.bar.lim .f{background:var(--k)}
+.bar em{font-style:normal;background:#b5281a;color:#fff;border-radius:4px;padding:0 6px;font-size:13px;margin-left:6px;display:none}
+.bar.lim em{display:inline-block}
+.mini{display:none}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,60px);margin-top:26px;align-items:start}
+.ticket{position:relative;background:var(--paper);color:var(--k);font:15px/1.5 "Courier Prime","Courier New",monospace;padding:22px clamp(16px,2.4vw,26px) 18px;margin:12px 0;max-width:440px;transform:rotate(-1.2deg);box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.ticket h3{font:700 19px "Courier Prime",monospace;text-align:center}
+.ticket hr{border:0;border-top:2px dashed #1f1f1f;margin:10px 0;opacity:.55}
+.ticket .c{text-align:center;margin:0}
+.ln{display:flex;gap:8px;align-items:baseline}.ln span:first-child{flex:1}.ln span:last-child{white-space:nowrap;font-weight:700}
+.ln.tot{font-size:18px;font-weight:700}.ln.tot span:last-child{background:var(--y);padding:0 6px}
+.see{background:var(--card);border-radius:18px;padding:clamp(18px,2.6vw,28px)}
+.see .big{font:400 clamp(28px,4vw,44px) Anton,Impact,sans-serif;line-height:1.1;color:var(--y);margin:12px 0 6px}
+.see p{margin:0 0 8px}
+.sc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px}
+.sc div{background:var(--card);border-radius:14px;padding:14px 16px;border:2px solid transparent}.sc div.now{border-color:var(--y)}
+.sc b{font:400 clamp(22px,3.2vw,32px) Anton,Impact,sans-serif;display:block}.sc span{color:var(--mute);font-size:14px;display:block}
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:16px}
+.note{border:2px solid var(--line);border-radius:16px;padding:18px 20px}.note p{margin:0;color:#d9d4c7}
+.copy{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+#ok,.fine{color:var(--mute);font-size:14px}
+.lista{background:var(--y);color:var(--k)}.lista p{max-width:56ch;margin:10px 0 18px;font-size:17px}
+.book{border-top:2px solid var(--line)}
+.book .wrap{display:grid;grid-template-columns:110px minmax(0,1fr);gap:clamp(16px,3vw,32px);align-items:center}
+.book img{width:100%;height:auto;display:block;}
+.book p{max-width:60ch;margin:0 0 8px;color:#d9d4c7}
+@media(max-width:880px){
+.tool,.two{grid-template-columns:minmax(0,1fr)}.res{position:static}
+.mini{display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:5;background:var(--y);color:var(--k);border-radius:0 0 14px 14px;padding:8px 16px;font-weight:700;box-shadow:0 8px 20px rgba(0,0,0,.4)}.mini b{font:400 28px Anton,Impact,sans-serif}}
+@media(max-width:620px){.sc{grid-template-columns:minmax(0,1fr)}.book .wrap{grid-template-columns:76px minmax(0,1fr)}.rule div{padding:10px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.vuelve{padding:14px max(5vw,16px) 0;font-weight:600}.vuelve a{display:inline-block;padding:10px 0}.vuelve+main>header{padding-top:18px}.sig{margin-top:26px;border:2px solid var(--y);border-radius:18px;padding:clamp(18px,2.6vw,28px)}.sig p{margin:0 0 14px;max-width:66ch}.sig .btn{margin:0 8px 8px 0}
+</style>
+</head>
+<body>
+<nav class="vuelve" aria-label="Principal"><a href="../">← Me compro un piso, el libro</a></nav>
+<main><header class="band"><div class="wrap">
+  <h1>¿Cuánto piso te puedes permitir?</h1>
+  <p class="lead">Tu techo de precio con la regla 30-30-5: el 30 % ahorrado, una cuota que no pase del 30 % de lo que entra en casa y 5 años en el mismo sitio. Con los impuestos de tu comunidad.</p>
+  <div class="presets"><span>Ejemplos inventados:</span>
+    <button type="button" data-p="1900,0,35000">Compro por mi cuenta</button>
+    <button type="button" data-p="2800,0,60000">En pareja</button>
+    <button type="button" data-p="3600,190,90000">Pareja con coche a plazos</button></div>
+  <div class="tool">
+    <div class="mini" aria-hidden="true"><span>Tu techo</span><b id="techo2"></b></div>
+    <form id="f" data-uso="calculadora" autocomplete="off">
+      <div class="fld"><label for="ing">Ingresos netos al mes en casa</label><div class="val"><input id="ing" inputmode="numeric" value="2.800"><span>€</span></div>
+        <input type="range" id="ing_r" min="800" max="8000" step="50" aria-label="Ingresos netos al mes"><small>Si compráis dos, sumad los dos sueldos.</small></div>
+      <div class="fld"><label for="deu">Otras deudas al mes</label><div class="val"><input id="deu" inputmode="numeric" value="0"><span>€</span></div>
+        <input type="range" id="deu_r" min="0" max="1500" step="10" aria-label="Otras deudas al mes"><small>Préstamo del coche, financiaciones… Si no tienes, 0.</small></div>
+      <div class="fld"><label for="aho">Ahorros para el piso</label><div class="val"><input id="aho" inputmode="numeric" value="60.000"><span>€</span></div>
+        <input type="range" id="aho_r" min="0" max="250000" step="1000" aria-label="Ahorros para el piso"><small>Sin contar el colchón para imprevistos.</small></div>
+      <div class="fld"><label for="ca">¿Dónde compras?</label><select id="ca"></select></div>
+      <div class="seg" role="radiogroup" aria-label="Tipo de vivienda">
+        <input type="radio" name="tipo" id="t2" checked><label for="t2">Segunda mano</label>
+        <input type="radio" name="tipo" id="t1"><label for="t1">Obra nueva</label></div>
+      <div class="fld"><label for="imp">Impuesto de la compra</label><div class="val"><input id="imp" inputmode="decimal" value="10"><span>%</span></div>
+        <small id="imph"></small><small id="impr"></small></div>
+      <div class="fld"><label for="anos">¿Cuántos años te ves viviendo ahí?</label><div class="val"><input id="anos" inputmode="numeric" value="7"><span>años</span></div>
+        <input type="range" id="anos_r" min="0" max="15" step="1" aria-label="Años que piensas quedarte"></div>
+      <details><summary>Interés, plazo y aval ICO</summary>
+        <div class="fld"><label for="int">Interés</label><div class="val"><input id="int" inputmode="decimal" value="3"><span>%</span></div>
+          <input type="range" id="int_r" min="0.5" max="7" step="0.1" aria-label="Interés"></div>
+        <div class="fld"><label for="pla">Plazo</label><div class="val"><input id="pla" inputmode="numeric" value="30"><span>años</span></div>
+          <input type="range" id="pla_r" min="10" max="40" step="1" aria-label="Plazo en años"></div>
+        <label class="chk" for="ico"><input type="checkbox" id="ico">Tengo 35 años o menos, o menores a cargo</label></details>
+    </form>
+    <section class="res" aria-live="polite">
+      <b>Tu techo de precio</b>
+      <div class="price an" id="techo"></div>
+      <p class="ins" id="ins"></p>
+      <div class="rule" id="rule"></div>
+      <div class="duel">
+        <div class="bar" id="bS"><div class="t"><span>Lo que aguanta tu sueldo<em>te frena</em></span><span id="vS"></span></div><div class="tr"><div class="f" id="fS"></div></div></div>
+        <div class="bar" id="bA"><div class="t"><span>Lo que aguantan tus ahorros<em>te frena</em></span><span id="vA"></span></div><div class="tr"><div class="f" id="fA"></div></div></div>
+      </div>
+    </section>
+  </div>
+</div></header>
+
+<section class="band" style="background:#181818"><div class="wrap">
+  <h2>Lo que cuesta de verdad</h2>
+  <p class="lead">El precio del anuncio es solo el principio.</p>
+  <div class="two">
+    <div class="ticket"><h3>TICKET DE COMPRA</h3><hr>
+      <div class="ln"><span>1 x PISO</span><span id="k0"></span></div><hr>
+      <div class="ln"><span>1 x ENTRADA (20 %)</span><span id="k1"></span></div>
+      <div class="ln"><span id="k2l"></span><span id="k2"></span></div>
+      <div class="ln"><span>1 x NOTARÍA, REGISTRO, GESTORÍA Y TASACIÓN (APROX.)</span><span id="k3"></span></div><hr>
+      <div class="ln tot"><span>DE TU BOLSILLO</span><span id="k4"></span></div><hr>
+      <div class="ln"><span id="k5l"></span><span id="k5"></span></div>
+      <div class="ln"><span id="k6l"></span><span id="k6"></span></div>
+      <div class="ln"><span>INTERESES DE REGALO AL BANCO</span><span id="k7"></span></div>
+      <div class="ln"><span>1 x CALDERA QUE HUELE EL MIEDO</span><span>APARTE</span></div><hr>
+      <p class="c">CONSERVE ESTE TICKET <span id="k8"></span> AÑOS</p></div>
+    <div class="see">
+      <h3>¿Ya le has echado el ojo a uno?</h3>
+      <div class="fld"><label for="ojo">Precio del anuncio</label><div class="val"><input id="ojo" inputmode="numeric" value="220.000"><span>€</span></div>
+        <input type="range" id="ojo_r" min="50000" max="600000" step="1000" aria-label="Precio del piso que has visto"></div>
+      <div class="big" id="ojoB"></div><p id="ojoT"></p><p id="ojoC"></p>
+    </div>
+  </div>
+  <div class="sc" id="sc"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="notes">
+    <div class="note"><h3>El 35 % es el tope, no el objetivo</h3><p id="tope"></p></div>
+    <div class="note" id="icoN" hidden><h3>Con aval ICO</h3><p id="icoT"></p></div>
+    <div class="note"><h3>Y aparte, el fondo anticaldera</h3><p>Después de pagar entrada y gastos, quédate con un colchón de 3 a 6 meses de gastos. La caldera se estropea el mes en que estrenas hipoteca.</p></div>
+    <div class="note"><h3>De dónde sale la regla</h3><p>Es una regla para orientarte, no una norma. El Banco de España recuerda que los bancos <a href="https://clientebancario.bde.es/pcb/es/blog/consejos-para-firmar-tu-primera-hipoteca.html">no suelen prestar más del 80 % de la tasación</a> y que las deudas no deberían pasar del 30-35 % de los ingresos. Los 5 años son un criterio del libro. El 30 % ahorrado cambia con tu comunidad: por eso aquí se calcula con su impuesto.</p></div>
+  </div>
+  <div class="sig" id="sig"><p><b>Tu siguiente paso.</b> <span id="sigT"></span></p><a class="btn y" id="sigA" href="https://www.amazon.es/dp/B0HWGYTNNW">El libro, en papel</a><a class="btn" href="https://www.amazon.es/dp/B0HWGVJGDY">En ebook</a></div>
+  <div class="copy"><button type="button" class="y" id="cp">Copiar mi resultado</button><span id="ok">Para mandárselo a tu pareja, o a tu cuñado.</span></div>
+</div></section>
+
+<section class="band lista" id="lista" hidden><div class="wrap">
+  <h2>¿Vas a ver alguno?</h2>
+  <p>Llévate la lista de qué mirar antes de comprar un piso: la visita, las preguntas y los papeles. Dos páginas, gratis, a cambio de tu correo si te apetece dejarlo.</p>
+  <a class="btn k" id="listaA">Quiero la lista</a>
+</div></section>
+
+<section class="band book"><div class="wrap">
+  <img src="../portada-480.webp" width="480" height="720" loading="lazy" alt="Portada del libro Me compro un piso (y no muero en el intento)">
+  <div><h3>La cuenta sale de un libro</h3>
+    <p>«Me compro un piso (y no muero en el intento)» explica lo que viene después del número: arras, hipoteca y notaría. <span id="promoB"></span></p>
+    <p><a href="https://www.amazon.es/dp/B0HWGVJGDY">Verlo en Amazon</a> · <a href="https://www.amazon.es/review/create-review?asin=B0HWGVJGDY">Ya lo he leído: dejar una reseña</a></p></div>
+</div></section>
+</main>
+<footer class="band"><div class="wrap fine">
+  <p>Es una estimación, no asesoramiento financiero ni fiscal. Usa tipos generales, sin rebajas. Notaría, registro, gestoría y tasación se calculan en 2.500 € orientativos. Los impuestos cambian: confirma el tuyo en la web de tu comunidad o en tu notaría antes de firmar. Lo que escribes no se envía a nadie. <a href="../privacidad/">Privacidad</a></p>
+  <p id="fuente"></p></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const PUBLICA='https://alexcantos16.github.io/me-compro-un-piso/calculadora/';
+const REV='22 de diciembre de 2026';
+/* itp: tramos [hasta €, %] · ajd: % o tramos por precio total · pi/pa: falta confirmar en fuente oficial
+   itp también puede ser función del precio total · x: aviso extra · r / rn: rebajas en segunda mano / obra nueva · u: fuente */
+const T=x=>[[Infinity,x]];
+const H='https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2026.pdf';
+const CA=[
+{n:'Andalucía',itp:T(7),ajd:1.2,r:'6 % si es tu vivienda habitual y vale hasta 150.000 €; 3,5 % si además tienes menos de 35 años.',u:'https://www.juntadeandalucia.es/sites/default/files/2024-07/ATRIAN_GUIA_ITPAJD.pdf'},
+{n:'Aragón',itp:[[400000,8],[450000,8.5],[500000,9],[750000,9.5],[Infinity,10]],ajd:1.5,r:'Bonificación del 12,5 % para menores de 35 años en su primera vivienda de hasta 100.000 €.',u:'https://www.aragon.es/documents/d/guest/guia-cvinmuebles-pdf'},
+{n:'Asturias',itp:[[300000,8],[500000,9],[Infinity,10]],ajd:1.2,x:' Por encima de 300.000 €, pide que te confirmen el cálculo.',r:'4 % hasta 150.000 € y 6 % por encima si tienes hasta 35 años o sois familia numerosa y es tu vivienda habitual, con requisitos.',u:H},
+{n:'Illes Balears',itp:[[400000,8],[600000,9],[1e6,10],[2e6,12],[Infinity,13]],ajd:1.5,r:'4 % para vivienda habitual de hasta 270.151,20 €; 2 % para menores de 36 años en su primera vivienda.',u:'https://www.boe.es/buscar/pdf/2014/BOE-A-2014-6925-consolidado.pdf'},
+{n:'Canarias',itp:T(6.5),ajd:1,pa:1,igic:1,r:'5 % para vivienda habitual, con requisitos.',u:'https://www3.gobiernodecanarias.org/tributos/atc/estatico/asistencia_contribuyente/guias/pdf/guia_completa_itp_y_ajd.pdf'},
+{n:'Cantabria',itp:T(9),ajd:1.5,r:'7 % para vivienda habitual hasta 300.000 €; 4 % para menores de 40 años.',u:H},
+{n:'Castilla y León',itp:[[250000,8],[Infinity,10]],ajd:1.5,r:'4 % para vivienda habitual si todos los compradores tenéis menos de 36 años, con requisitos.',u:H},
+{n:'Castilla-La Mancha',itp:T(9),ajd:1.5,r:'6 % para la primera vivienda habitual de hasta 240.000 €; 3 % para menores de 36 años, con hipoteca de más del 50 %.',u:'https://portaltributario.jccm.es/informacion-tributaria/beneficios-fiscales-en-el-impuesto-sobre-transmisiones-patrimoniales-y-actos'},
+{n:'Cataluña',itp:[[600000,10],[900000,11],[1500000,12],[Infinity,13]],ajd:1.5,r:'5 % para tu vivienda habitual si tienes 35 años o menos y una base de IRPF de hasta 36.000 €. ',rn:'si tienes 35 años o menos y cumples el límite de renta, no pagas AJD.',u:'https://www.boe.es/ccaa/dogc/2025/9379/f00001-00028.pdf'},
+{n:'Ceuta',itp:T(6),ajd:.5,pa:1,igic:1,u:'https://sede.agenciatributaria.gob.es/Sede/declaraciones-informativas-otros-impuestos-tasas/impuesto-sobre-transmisiones-patrimoniales-actos-juridicos/itp-ajd-transmisiones-derechos-reales-fianzas/base-imponible-tipos-ceuta-melilla.html'},
+{n:'Comunitat Valenciana',itp:P=>P>1e6?11:9,ajd:1.4,r:'para menores de 35 años en su primera vivienda habitual, 6 % hasta 180.000 € y 8 % por encima, con límite de renta.',rn:'el AJD baja al 0,1 % si es tu vivienda habitual.',u:H},
+{n:'Extremadura',itp:[[360000,8],[600000,10],[Infinity,11]],ajd:1.5,r:'7 % para vivienda habitual de hasta 200.000 €; 4 % para menores de 36 años y familias numerosas.',u:'https://portaltributario.juntaex.es/PortalTributario/web/guest/transmisiones-patrimoniales-onerosas'},
+{n:'Galicia',itp:T(8),ajd:1.5,r:'7 % para vivienda habitual y 3 % para menores de 36 años, con límite de 240.000 € (más 30.000 € por cada familiar adicional).',u:'https://www.atriga.gal/es_ES/informacion-tributaria/tributos/transmisions-patrimoniais-e-actos-xuridicos-documentados/informacion-del-tributo/compra-de-vivenda-usada-ou-de-segunda-man'},
+{n:'La Rioja',itp:T(7),ajd:1,r:'4 % para menores de 40 años en su primera vivienda habitual.',u:H},
+{n:'Madrid',itp:T(6),ajd:P=>P<=120000?.4:P<=180000?.5:.75,r:'10 % de descuento en la cuota si es tu vivienda habitual y vale hasta 250.000 €; 4 % para familias numerosas.',u:'https://www.comunidad.madrid/atencion-contribuyente/transmisiones-patrimoniales-onerosas'},
+{n:'Melilla',itp:T(6),ajd:.5,pa:1,igic:1,u:'https://sede.agenciatributaria.gob.es/Sede/declaraciones-informativas-otros-impuestos-tasas/impuesto-sobre-transmisiones-patrimoniales-actos-juridicos/itp-ajd-transmisiones-derechos-reales-fianzas/base-imponible-tipos-ceuta-melilla.html'},
+{n:'Murcia',itp:T(7.75),ajd:1.5,r:'3 % para vivienda habitual si tienes 40 años o menos, con límite de ingresos.',u:'https://agenciatributaria.carm.es/documents/20632/1675724/TRIBUTOS+CEDIDOS+Y+PROPIOS.pdf/be1014f0-3bcb-4759-9cdf-f3a15d80c2be'},
+{n:'Navarra',itp:T(6),ajd:.5,r:'5 % para vivienda habitual de familias con dos o más hijos, con requisitos.',u:'https://www.boe.es/buscar/pdf/1999/BON-n-1999-90001-consolidado.pdf'},
+{n:'País Vasco: Araba/Álava',itp:T(4),ajd:0,r:'2,5 % para vivienda habitual de hasta 120 m², con requisitos.',u:'https://web.araba.eus/es/hacienda/impuestos/preguntas-frecuentes-impuesto-transmisiones-y-actos-juridicos-documentados'},
+{n:'País Vasco: Bizkaia',itp:T(4),ajd:1.5,pa:1,r:'2,5 % para vivienda habitual de hasta 120 m², con requisitos.',u:'https://www.bizkaia.eus/documents/1135059/1352576/ITP+Tarifa.pdf/c4388ca6-7611-2afd-d3a8-c06f1a0806fd'},
+{n:'País Vasco: Gipuzkoa',itp:T(4),ajd:0,x:'',r:'2,5 % para vivienda habitual de hasta 120 m² construidos, con requisitos.',u:'https://www.gipuzkoa.eus/es/web/ogasuna/impuestos/modelo/60t/tipos-impositivos'}];
+$('ca').innerHTML=CA.map((c,i)=>`<option value="${i}">${c.n}</option>`).join('');$('ca').value=CA.findIndex(c=>c.n==='Cataluña');
+
+const num=s=>{s=String(s).trim().replace(/\s|€|%/g,'');if(/,\d{1,2}$/.test(s))s=s.replace(/\./g,'').replace(',','.');else if(/^\d{1,3}(\.\d{3})+$/.test(s))s=s.replace(/\./g,'');else s=s.replace(',','.');const n=parseFloat(s);return isFinite(n)&&n>0?n:0};
+const dots=n=>String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,'.'),eur=n=>dots(n)+' €',dec=n=>String(Math.round(n*100)/100).replace('.',','),mil=n=>Math.floor(n/1000+1e-6)*1000;
+const GASTOS=2500,MONEY=['ing','deu','aho','ojo'],ALL=[...MONEY,'anos','int','pla'];
+let manual=null,last='';
+const pv=(c,i,y)=>{const r=i/1200,n=y*12;return c<=0?0:r?c*(1-(1+r)**-n)/r:c*n};
+const pmt=(p,i,y)=>{const r=i/1200,n=y*12;return p<=0?0:r?p*r/(1-(1+r)**-n):p/n};
+const nueva=()=>$('t1').checked;
+function tax(P){
+  if(manual!==null)return P*manual/100;
+  const c=CA[$('ca').value];
+  if(nueva())return P*(10+(typeof c.ajd==='function'?c.ajd(P):c.ajd))/100;
+  if(typeof c.itp==='function')return P*c.itp(P)/100;
+  let t=0,a=0;for(const[h,p]of c.itp){t+=(Math.min(P,h)-a)*p/100;if(P<=h)break;a=h}return t}
+const need=P=>P>0?P*.2+tax(P)+GASTOS:0;
+/* precio más alto cuya suma cabe en los ahorros; f es creciente */
+function maxP(m,f){if(m<=GASTOS)return 0;let a=0,b=2e7;for(let k=0;k<60;k++){const c=(a+b)/2;f(c)<=m?a=c:b=c}return a}
+function fill(id){const r=$(id+'_r');if(!r)return;const v=Math.min(Math.max(num($(id).value),+r.min),+r.max);r.value=v;r.style.setProperty('--p',(v-r.min)/(r.max-r.min)*100+'%')}
+function calc(){
+  const g=i=>num($(i).value),ing=g('ing'),deu=g('deu'),aho=g('aho'),i=g('int'),y=Math.min(Math.max(Math.round(g('pla'))||30,5),40),an=g('anos'),c=CA[$('ca').value],nv=nueva();
+  const tope=Math.max(0,ing*.3-deu),t35=Math.max(0,ing*.35-deu),pS=pv(tope,i,y)/.8,pA=maxP(aho,need),P=mil(Math.min(pS,pA)),lim=pS<=pA;
+  const tx=tax(P),nd=need(P),hip=P*.8,cu=pmt(hip,i,y),pc=ing?(cu+deu)/ing*100:0,tp=P?tx/P*100:tax(1e5)/1e3;
+  $('techo').textContent=$('techo2').textContent=eur(P);
+  if(manual===null)$('imp').value=dec(tp);
+  const pend=manual===null&&(nv?c.pa:c.pi);
+  $('imph').className=pend?'warn':'';
+  $('imph').textContent=manual!==null?'Estás usando tu propio porcentaje. Cambia de comunidad para volver al automático.'
+    :pend?'Porcentaje de partida: el de tu comunidad está por confirmar. Míralo en su web y cámbialo aquí.'
+    :nv?`IVA del 10 % más AJD del ${dec(tp-10)} %.`:c.itp.length>1?'ITP general por tramos: sube con el precio.':'ITP general, sin rebajas.';
+  if(manual===null&&!nv&&c.x)$('imph').textContent+=c.x;
+  $('impr').textContent=nv?(c.rn?'Puede que pagues menos: '+c.rn:''):c.r?'Puede que pagues menos: '+c.r+' Si te toca, escribe tu porcentaje arriba.':'';
+  $('ins').textContent=P<=0?'Con estos números todavía no sale un piso. Prueba a mover los ahorros o las deudas.'
+    :lim?(aho-nd>500?`Te frena el sueldo. Después de pagarlo todo te quedarían ${eur(aho-nd)} para el colchón.`:'Sueldo y ahorros van igualados. Te quedas sin colchón: ojo con la caldera.')
+    :`Te frenan los ahorros. Tu sueldo aguantaría un piso de ${eur(mil(pS))}: para llegar te faltan ${eur(Math.max(0,need(mil(pS))-aho))}.`;
+  const nPct=P?nd/P*100:0;
+  $('rule').innerHTML=[[P>0,dec(Math.round(nPct))+' %','del precio, ahorrado. Es lo que pide este piso'],[P>0&&pc<=30.5,Math.round(pc)+' %','de tus ingresos en cuota y deudas'],[an>=5,dots(an)+(an===1?' año':' años'),an>=5?'en el mismo sitio. Cumples':'es poco: con menos de 5, quizá te conviene alquilar']]
+    .map(([o,b,s])=>`<div class="${o?'ok':'no'}"><b>${b}</b><span>${s}</span></div>`).join('');
+  const mx=Math.max(pS,pA,1);$('vS').textContent=eur(mil(pS));$('vA').textContent=eur(mil(pA));$('fS').style.width=pS/mx*100+'%';$('fA').style.width=pA/mx*100+'%';
+  $('bS').classList.toggle('lim',lim&&P>0);$('bA').classList.toggle('lim',!lim&&P>0);
+  const S=(k,v)=>$(k).textContent=v;
+  S('k0',eur(P));S('k1',eur(P*.2));S('k2l',`1 x ${nv?'IVA Y AJD':'IMPUESTO (ITP)'} (${dec(tp)} %)`);S('k2',eur(tx));S('k3',eur(P?GASTOS:0));S('k4',eur(nd));S('k5l',`1 x HIPOTECA A ${y} AÑOS`);S('k5',eur(hip));S('k6l',`${y*12} x CUOTA`);S('k6',eur(cu));S('k7',eur(Math.max(0,cu*y*12-hip)));S('k8',y);
+  const O=g('ojo'),on=need(O),oc=pmt(O*.8,i,y),op=ing?(oc+deu)/ing*100:0,fa=on-aho;
+  S('ojoB',!O?'Pon un precio':fa<=0&&op<=30?'Te lo puedes permitir':fa<=0&&op<=35?'Llegas, pero justo de cuota':fa>0?`Te faltan ${eur(fa)}`:'La cuota se te va de las manos');
+  S('ojoT',O?`Necesitas ${eur(on)} ahorrados: ${eur(O*.2)} de entrada, ${eur(tax(O))} de impuestos y unos ${eur(GASTOS)} de papeleo.`:'');
+  S('ojoC',O?`La cuota sería de ${eur(oc)} al mes. Con tus otras deudas, el ${Math.round(op)} % de tus ingresos.`:'');
+  $('sc').innerHTML=[-.5,0,.5].map(d=>{const ii=Math.max(0,i+d);return`<div class="${d?'':'now'}"><span>${d?'Si el interés fuera':'Ahora, al'} ${dec(ii)} %</span><b>${eur(pmt(hip,ii,y))}</b><span>al mes por el piso de tu techo</span></div>`}).join('');
+  S('tope',`Con una cuota del 35 % de tus ingresos, tu sueldo daría para un piso de unos ${eur(mil(pv(t35,i,y)/.8))}${lim?'':' (si tuvieras los ahorros)'}. Que el banco te lo preste no significa que debas pedirlo: el banco no sabe que te gusta viajar.`);
+  $('icoN').hidden=!$('ico').checked;
+  S('icoT',`Si cumples los requisitos de ingresos, patrimonio y precio, el banco puede financiarte hasta el 100 % y no necesitas la entrada. Tu techo podría ser de unos ${eur(mil(Math.min(pv(tope,i,y),maxP(aho,p=>tax(p)+GASTOS))))}. Impuestos y notaría los sigues pagando tú, y la cuota será más alta.`);
+  S('sigT',P<=0?'Aún no sale la cuenta, y es mejor saberlo ahora. Los capítulos 2 y 3 del libro explican cómo ajustar los números y qué ayudas mirar.'
+    :nv?'Compras obra nueva: antes de pagar a la promotora, mira qué garantías tiene tu dinero. Está en el capítulo 7 del libro.'
+    :lim?'Te frena el sueldo, así que la hipoteca que consigas pesa mucho. Los capítulos 9 y 10 del libro explican cómo comparar ofertas.'
+    :'Te frenan los ahorros. El capítulo 3 del libro repasa avales y rebajas de impuestos, y el 13 trae la cuenta completa para no quedarte corto.');
+  $('fuente').innerHTML=`Impuestos revisados el ${REV}.`+(c.u?` Fuente para ${c.n}: <a href="${c.u}">web oficial</a>.`:'');
+  last=`Con ${eur(ing)} netos al mes y ${eur(aho)} ahorrados, mi techo para comprar piso en ${c.n.replace(/^.*: /,'')} es de ${eur(P)}: ${eur(nd)} de mi bolsillo y ${eur(cu)} de cuota al mes. Calcula el tuyo: ${PUBLICA}`;
+}
+$('f').addEventListener('submit',e=>e.preventDefault());
+document.addEventListener('input',e=>{const id=e.target.id||'';
+  if(id.endsWith('_r')){const b=id.slice(0,-2);$(b).value=MONEY.includes(b)?dots(e.target.value):dec(+e.target.value);fill(b)}
+  else if(id==='imp')manual=$('imp').value.trim()===''?0:num($('imp').value);
+  else if(id==='ca'||id==='t1'||id==='t2')manual=null;
+  else fill(id);
+  calc()});
+document.addEventListener('change',e=>{const id=e.target.id;if(MONEY.includes(id)){$(id).value=dots(num($(id).value));calc()}});
+for(const b of document.querySelectorAll('[data-p]'))b.onclick=()=>{b.dataset.p.split(',').forEach((v,n)=>{$(MONEY[n]).value=dots(v);fill(MONEY[n])});calc()};
+$('cp').onclick=async()=>{try{await navigator.clipboard.writeText(last);$('ok').textContent='Copiado. Pégalo donde quieras.'}catch{$('ok').textContent=last}};
+/* Aviso del ebook gratis: cambia solo. KDP arranca y cierra a medianoche del Pacífico, las 9:00 en España */
+const now=Date.now(),ini=Date.parse('2027-01-02T09:30:00+01:00'),fin=Date.parse('2027-01-07T00:00:00+01:00');
+if(now<fin)$('promoB').textContent=now>=ini?'El ebook está gratis hasta el 6 de enero; comprueba que marca 0,00 €.':'El ebook estará gratis del 2 al 6 de enero.';
+/* Página para pedir la lista por correo. Vacío = la sección no se muestra */
+const LISTA='';
+if(LISTA){$('lista').hidden=false;$('listaA').href=LISTA}
+ALL.forEach(fill);calc();
+}
+</script>
+<script src="../medir.js" defer></script>
+</body>
+</html>
