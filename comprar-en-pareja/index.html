@@ -92,7 +92,7 @@
 <li><b>Lo que ha puesto cada uno</b> son sus ahorros más su parte de lo ya devuelto al banco. Los intereses, la comunidad y el IBI no cuentan: es lo que cuesta vivir ahí.</li>
 <li><b>La cuota es constante,</b> como en una hipoteca fija, y cada uno paga siempre la misma parte.</li>
 <li><b>No calcula</b> los impuestos de vender ni los de un préstamo o una donación entre vosotros. Los de la venta, sumadlos en su casilla.</li>
-<li><b>En obra nueva,</b> en Canarias y Ceuta tenéis que escribir el impuesto: no hemos podido confirmar el tipo.</li></ul>
+<li><b>En obra nueva,</b> en Ceuta tenéis que escribir el impuesto: no hemos podido confirmar el tipo.</li></ul>
 <h2>Preguntas rápidas</h2>
 <h3>¿Sirve si compro con una hermana o un amigo?</h3><p>Sí. Las cuentas son las mismas. Hablad aún más de cómo sale uno de los dos, porque es más probable que ocurra.</p>
 <h3>¿Y si uno se queda con el piso en vez de venderlo?</h3><p>Usad la misma cuenta con el valor que acordéis en lugar del precio de venta y sin gastos de vender. Lo que le toque al que se va es una primera cifra para hablar. El banco tiene que aceptar que salga de la hipoteca.</p>
@@ -111,10 +111,16 @@
 {
 const $=i=>document.getElementById(i);
 const num=s=>{s=String(s).replace(/[\s€%]/g,'').replace('−','-');if(/,/.test(s))s=s.replace(/\./g,'').replace(',','.');else if(/^-?\d{1,3}(\.\d{3})+$/.test(s))s=s.replace(/\./g,'');const n=parseFloat(s);return isFinite(n)?n:0};
-const g=(i,max=1e9,min=0)=>Math.min(max,Math.max(min,num($(i).value)));
+/* en un porcentaje, el punto es decimal: 3.125 es 3,125 */
+const pct=s=>num(/,/.test(s)?s:String(s).replace('.',','));
+/* al salir de la casilla, queda escrito el número con el que se calcula */
+const pon=n=>{const[a,b]=String(+n.toFixed(3)).split('.');return a.replace(/\B(?=(\d{3})+(?!\d))/g,'.')+(b?','+b:'')};
+const PC=['qa','sa','ti','mi'],usa={};
+const g=(i,max=1e9,min=0,red=x=>x)=>usa[i]=red(Math.min(max,Math.max(min,(PC.includes(i)?pct:num)($(i).value))));
+const mio=()=>/\d/.test($('mi').value)?g('mi',100):usa.mi=null;
 const eur=n=>(Math.round(n)<0?'−':'')+String(Math.abs(Math.round(n))).replace(/\B(?=(\d{3})+(?!\d))/g,'.')+' €',f=(n,d=1)=>String(+n.toFixed(d)).replace('.',',').replace('-','−');
 /* impuesto sobre el precio p; null si no lo sabemos */
-function tax(c,p,nueva,mio){if(mio)return p*mio/100;
+function tax(c,p,nueva,mio){if(mio!==null)return p*mio/100;
   if(nueva){if(c.ajd===null)return null;const a=Array.isArray(c.ajd)?c.ajd.find(([h])=>h===null||p<=h)[1]:c.ajd;return p*((c.iva||10)+a)/100}
   if(c.total)return p*c.total.find(([h])=>h===null||p<=h)[1]/100;
   let t=0,d=0;for(const[h,x]of c.itp){if(h===null||p<=h)return t+(p-d)*x/100;t+=(h-d)*x/100;d=h}}
@@ -122,10 +128,10 @@ const cuota=(L,i,n)=>{i/=1200;return L<=0?0:i?L*i/(1-(1+i)**-n):L/n};
 const deuda=(L,i,n,k)=>{if(k>=n)return 0;const q=cuota(L,i,n),r=i/1200;return r?L*(1+r)**k-q*((1+r)**k-1)/r:L-q*k};
 let texto='';
 function pinta(){
-  const c=CA[$('ca').value],P=g('pr'),a=g('aa'),b=g('ab'),q=g('qa',100)/100,s=g('sa',100)/100,i=g('ti',30),n=Math.max(1,Math.round(g('pl',50)))*12;
+  const c=CA[$('ca').value],P=g('pr'),a=g('aa'),b=g('ab'),q=g('qa',100)/100,s=g('sa',100)/100,i=g('ti',30),n=g('pl',50,1,Math.round)*12;
   const vacio=(x,y)=>{$('gana').textContent=x;$('exp').textContent=y;for(const k of['tb','tv','avi','ven','nota'])$(k).innerHTML='';texto=''};
   if(!P)return vacio('Falta el precio','Poned lo que cuesta el piso.');
-  const im=tax(c,P,$('nu').checked,g('mi',100));
+  const im=tax(c,P,$('nu').checked,mio());
   if(im===null)return vacio('Falta el impuesto','No hemos podido confirmar el de obra nueva en '+c.n+'. Pedidlo a la promotora y escribidlo en «Sueldos, gastos e hipoteca»: la suma de todo lo que se paga por impuestos.');
   const T=P+im+2500,L=T-a-b;
   if(L<0)return vacio('Os sobra dinero',`Con vuestros ahorros pagáis el piso, que sale por ${eur(T)}, sin hipoteca. Bajad lo que pone cada uno hasta que sumen esa cantidad.`);
@@ -145,6 +151,7 @@ function pinta(){
     $('nota').textContent=(Math.abs(di)<1?'Habéis puesto lo mismo: no hay nada que compensar.':`Compensar aquí es que cada uno coja su mitad y ${di>0?'B le pague a A':'A le pague a B'} ${eur(Math.abs(di))}.`)+(R/2-Math.abs(di)<0?' Una cifra en negativo es dinero que esa persona tendría que poner.':'')}
   texto=`Piso de ${eur(P)} en ${c.n}. Con impuesto y papeleo, ${eur(T)}.\nA pone ${eur(a)} y el ${f(q*100)} % de la cuota. B pone ${eur(b)} y el resto.\nPropiedad según lo que paga cada uno: A ${f(pc*100)} %, B ${f(100-+(pc*100).toFixed(1))} %.`+(V?`\nSi se vende en ${f(an)} años por ${eur(V)}: a medias, ${eur(R/2)} cada uno; por porcentaje, A ${eur(R*pc)} y B ${eur(R*(1-pc))}; a medias con compensación, A ${eur(R/2+di)} y B ${eur(R/2-di)}.`:'')+'\nEs una orientación, no un acuerdo.\nHecho con https://alexcantos16.github.io/me-compro-un-piso/comprar-en-pareja/'}
 for(const i of['pr','ca','nu','aa','ab','qa','sa','na','nb','ga','ti','pl','mi','an','ve','gv'])$(i).addEventListener('input',pinta);
+for(const i of['pr','aa','ab','qa','sa','na','nb','ga','ti','pl','mi','an','ve','gv'])$(i).addEventListener('change',()=>{if(i in usa)$(i).value=usa[i]===null?'':pon(usa[i]).replace('-','−')});
 $('cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(texto);$('ok').textContent='Copiado. Pégalo donde quieras.'}catch{$('ok').textContent=texto}});
 $('im').addEventListener('click',()=>print());
 pinta();

@@ -84,7 +84,7 @@
 <li><b>El precio cambia igual todos los años,</b> también después de comprar. Es un supuesto, no una previsión.</li>
 <li><b>Incluye</b> el impuesto general de 2026 de tu comunidad y 2.500 € de papeleo. No incluye los cambios de impuestos que lleguen, reformas, muebles ni rebajas de Hacienda.</li>
 <li><b>No comprueba tu sueldo.</b> Para eso está <a href="../calculadora/">la calculadora de cuánto piso te puedes permitir</a>.</li>
-<li><b>En obra nueva,</b> en Canarias y Ceuta tienes que escribir tú el impuesto: no hemos podido confirmar el tipo.</li></ul>
+<li><b>En obra nueva,</b> en Ceuta tienes que escribir tú el impuesto: no hemos podido confirmar el tipo.</li></ul>
 <h2>Preguntas rápidas</h2>
 <h3>¿Van a bajar los precios en 2027?</h3><p>No lo sé, y quien te lo asegure tampoco. Lo útil es saber cuánto tendrían que bajar para que a ti te compense esperar. Ese número sí sale arriba.</p>
 <h3>¿Y si no me llega para comprar hoy?</h3><p>Entonces la pregunta es otra: cuándo te llegará. Mírala en <a href="../cuando-podre-comprar/">¿Cuándo podré comprar?</a></p>
@@ -103,10 +103,16 @@
 {
 const $=i=>document.getElementById(i);
 const num=s=>{s=String(s).replace(/[\s€%]/g,'').replace('−','-');if(/,/.test(s))s=s.replace(/\./g,'').replace(',','.');else if(/^-?\d{1,3}(\.\d{3})+$/.test(s))s=s.replace(/\./g,'');const n=parseFloat(s);return isFinite(n)?n:0};
-const g=(i,max=1e9,min=0)=>Math.min(max,Math.max(min,num($(i).value)));
+/* en un porcentaje, el punto es decimal: 3.125 es 3,125 */
+const pct=s=>num(/,/.test(s)?s:String(s).replace('.',','));
+/* al salir de la casilla, queda escrito el número con el que se calcula */
+const pon=n=>{const[a,b]=String(+n.toFixed(3)).split('.');return a.replace(/\B(?=(\d{3})+(?!\d))/g,'.')+(b?','+b:'')};
+const PC=['su','i0','i1','fi','re','sa','mi'],usa={};
+const g=(i,max=1e9,min=0,red=x=>x)=>usa[i]=red(Math.min(max,Math.max(min,(PC.includes(i)?pct:num)($(i).value))));
+const mio=()=>/\d/.test($('mi').value)?g('mi',100):usa.mi=null;
 const eur=n=>(Math.round(n)<0?'−':'')+String(Math.abs(Math.round(n))).replace(/\B(?=(\d{3})+(?!\d))/g,'.')+' €',f=(n,d=1)=>String(+n.toFixed(d)).replace('.',',').replace('-','−');
 /* impuesto sobre el precio p; null si no lo sabemos */
-function tax(c,p,nueva,mio){if(mio)return p*mio/100;
+function tax(c,p,nueva,mio){if(mio!==null)return p*mio/100;
   if(nueva){if(c.ajd===null)return null;const a=Array.isArray(c.ajd)?c.ajd.find(([h])=>h===null||p<=h)[1]:c.ajd;return p*((c.iva||10)+a)/100}
   if(c.total)return p*c.total.find(([h])=>h===null||p<=h)[1]/100;
   let t=0,d=0;for(const[h,x]of c.itp){if(h===null||p<=h)return t+(p-d)*x/100;t+=(h-d)*x/100;d=h}}
@@ -126,7 +132,7 @@ const dif=(o,m)=>camino(o,m).fin-camino(o,0).fin;
 function umbral(o,m){let a=-30,b=40;const h=v=>dif({...o,g:v},m);if(h(a)<0||h(b)>0)return null;for(let j=0;j<40;j++){const x=(a+b)/2;h(x)>0?a=x:b=x}return(a+b)/2}
 const signo=n=>(Math.round(n)>0?'+':'')+eur(n);let texto='';
 function pinta(){
-  const o={p:g('pr'),c:CA[$('ca').value],nueva:$('nu').checked,s:g('ah'),me:g('me'),al:g('al'),g:g('su',30,-30),i0:g('i0',30),i1:g('i1',30),fi:g('fi',100),pl:Math.max(1,Math.round(g('pl',50))),re:g('re',15),sa:g('sa',20),du:g('du'),H:Math.max(4,Math.round(g('ho',40))),mio:g('mi',100)};
+  const o={p:g('pr'),c:CA[$('ca').value],nueva:$('nu').checked,s:g('ah'),me:g('me'),al:g('al'),g:g('su',30,-30),i0:g('i0',30),i1:g('i1',30),fi:g('fi',100),pl:g('pl',50,1,Math.round),re:g('re',15),sa:g('sa',20),du:g('du'),H:g('ho',40,4,Math.round),mio:mio()};
   const vacio=(a,b)=>{$('gana').textContent=a;$('exp').textContent=b;for(const k of['t1','t2','t3','nota'])$(k).innerHTML='';texto=''};
   if(!o.p)return vacio('Falta el precio','Pon lo que cuesta hoy el piso.');
   if(tax(o.c,o.p,o.nueva,o.mio)===null)return vacio('Falta el impuesto','No hemos podido confirmar el de obra nueva en '+o.c.n+'. Pídelo a la promotora y escríbelo en «Afinar la cuenta»: la suma de todo lo que se paga por impuestos.');
@@ -143,6 +149,7 @@ function pinta(){
   $('t3').innerHTML=llega[0]?vs.map(v=>{const q={...o,g:v};return`<tr${v===o.g?' class="tot"':''}><th scope="row">${v?(v>0?'+':'')+f(v)+' %':'No cambia'}</th>${MESES.slice(1).map(m=>`<td class="n">${signo(dif(q,m))}</td>`).join('')}</tr>`}).join(''):'<tr><td colspan="4">Sale cuando te llegue para comprar hoy.</td></tr>';
   texto=`Piso de ${eur(o.p)} en ${o.c.n}${o.nueva?', obra nueva':''}. Si el precio cambia un ${f(o.g)} % al año:\n`+r.map((x,j)=>`${NOM[j]}: cuesta ${eur(x.p)}, necesito ${eur(x.nec)} y tendré ${eur(x.tienes)}.${j&&llega[0]&&llega[j]?' Frente a hoy: '+signo(d[j])+'.':''}`).join('\n')+'\nSon supuestos, no una predicción.\nHecho con https://alexcantos16.github.io/me-compro-un-piso/comprar-ahora-o-esperar/'}
 for(const i of['pr','ca','nu','ah','me','al','su','i0','i1','fi','pl','re','sa','du','ho','mi'])$(i).addEventListener('input',pinta);
+for(const i of['pr','ah','me','al','su','i0','i1','fi','pl','re','sa','du','ho','mi'])$(i).addEventListener('change',()=>{if(i in usa)$(i).value=usa[i]===null?'':pon(usa[i]).replace('-','−')});
 $('cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(texto);$('ok').textContent='Copiado. Pégalo donde quieras.'}catch{$('ok').textContent=texto}});
 $('im').addEventListener('click',()=>print());
 pinta();

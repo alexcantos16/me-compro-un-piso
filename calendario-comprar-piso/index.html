@@ -85,25 +85,29 @@ const meses=(d,n)=>{const y=d.getUTCFullYear(),m=d.getUTCMonth()+n,u=new Date(Da
 /* si cae en fin de semana, el viernes anterior */
 const antes=d=>{while(!(d.getUTCDay()%6))d=mas(d,-1);return d};
 const habiles=(d,n)=>{while(n){d=mas(d,1);if(d.getUTCDay()%6)n--}return d};
+/* si cae en fin de semana, el lunes siguiente */
+const despues=d=>{while(!(d.getUTCDay()%6))d=mas(d,1);return d};
 const dias=n=>n+(Math.abs(n)===1?' día':' días');
+const banco=()=>Math.min(365,Math.max(1,Math.round(+$('db').value)||1));
 let hitos=[];
 function pinta(){
-  const A=lee($('fa').value),E=lee($('fe').value),c=CA[$('ca').value],hip=$('hi').checked,b=Math.min(365,Math.max(1,Math.round(+$('db').value)||1)),R=$('res');
+  const A=lee($('fa').value),E=lee($('fe').value),c=CA[$('ca').value],hip=$('hi').checked,b=banco(),R=$('res');
   $('ldb').hidden=$('ndb').hidden=!hip;hitos=[];$('hitos').innerHTML='';$('acc').hidden=true;$('ok').textContent='';
   const di=(cl,t,p)=>{R.className=cl;R.innerHTML=`<p class="an">${t}</p><p>${p}</p>`};
   if(!A||!E){R.className='';R.innerHTML='<p class="sal">Pon las dos fechas para ver tu calendario.</p>';return}
   if(E<=A){di('mal','Revisa las fechas','La escritura tiene que ir después de las arras.');return}
+  if(hip&&!$('db').value){di('','Falta un dato','Pon cuántos días tarda tu banco. Si no lo sabes, pregúntaselo: es lo que más mueve estas fechas.');return}
   const f=c.n==='Cataluña'?14:10,B=mas(A,b),F=mas(E,-f-1),m=Math.round((F-B)/D),T=c.p?(c.p.t==='mes'?meses(E,c.p.n):habiles(E,c.p.n)):null;
   const finde=E.getUTCDay()%6?'':' Además, la escritura te cae en fin de semana: confírmalo con la notaría.';
   if(!hip)di('bien','Tienes '+dias(Math.round((E-A)/D))+' entre firmas','Sin hipoteca no esperas al banco. Quedan los papeles del piso y el impuesto.'+finde);
-  else if(m<0){const N=mas(B,f+1);di('mal','No te da tiempo',`Con esos plazos te faltan ${dias(-m)}. Antes de firmar las arras, pide que la escritura sea, como pronto, el <b>${larga(N)}</b>. Con un colchón de dos semanas, el ${larga(mas(N,14))}.`+finde)}
-  else if(m<14)di('justo','Llegas, pero muy justo',`Solo te sobran ${dias(m)}. Si la tasación o un papel se retrasa, no llegas. Pide la escritura para el <b>${larga(mas(B,f+15))}</b> o más tarde.`+finde);
+  else if(m<0){const N=despues(mas(B,f+1));di('mal','No te da tiempo',`Con esos plazos te faltan ${dias(-m)}. Antes de firmar las arras, pide que la escritura sea, como pronto, el <b>${larga(N)}</b>. Con un colchón de dos semanas, el ${larga(mas(N,14))}.`+finde)}
+  else if(m<14)di('justo','Llegas, pero muy justo',`Solo te sobran ${dias(m)}. Si la tasación o un papel se retrasa, no llegas. Pide la escritura para el <b>${larga(despues(mas(B,f+15)))}</b> o más tarde.`+finde);
   else di('bien','Te da tiempo',`Te sobran ${dias(m)} entre la respuesta del banco y la última fecha para recibir la oferta.`+finde);
   hitos.push([A,'Firma de las arras','Antes, pasa el revisor de arras. Ese día sale la señal de tu cuenta.']);
   if(hip){hitos.push([mas(A,1),'Papeles al banco','Contrato de arras, nota simple y tus ingresos. Pide la tasación cuanto antes.']);
     hitos.push([B,'Respuesta del banco','Es tu cálculo. La cláusula de financiación debería durar, por lo menos, hasta después de este día.']);
     hitos.push([F,'Último día para recibir la FEIN',`Tienen que pasar ${f} días naturales antes de firmar. Sin eso, el notario no puede autorizar la hipoteca.`])}
-  hitos.push([antes(mas(E,-15)),'Pide que encarguen el certificado de la comunidad','Lo solicita quien vende y tardan hasta 7 días naturales. Pregunta también por las derramas aprobadas.']);
+  hitos.push([new Date(Math.max(A,antes(mas(E,-15)))),'Pide que encarguen el certificado de la comunidad','Lo solicita quien vende y tardan hasta 7 días naturales. Pregunta también por las derramas aprobadas.']);
   if(hip)hitos.push([antes(mas(E,-1)),'Último día para la cita previa en la notaría','La ley permite hasta el día antes de firmar. Es gratuita y obligatoria con hipoteca. Mejor la semana antes, con tiempo de corregir.']);
   hitos.push([E,'Escritura y llaves','Antes de pagar, pide una nota simple nueva y comprueba que el piso está vacío.']);
   if(T)hitos.push([T,'Último día para pagar el impuesto',`En ${c.n.replace('País Vasco: ','')}, ${c.p.x} desde la escritura. Suele encargarse la gestoría, pero el dinero lo pones tú. No lo dejes para el último día.`]);
@@ -114,6 +118,7 @@ const enlace=()=>{const u=new URL(location.href);u.search='';u.hash=new URLSearc
 const h=new URLSearchParams(location.hash.slice(1));
 if(lee(h.get('a')||'')&&lee(h.get('e')||'')){$('fa').value=h.get('a');$('fe').value=h.get('e');if(CA[h.get('c')])$('ca').value=h.get('c');$('hi').checked=h.get('h')!=='0';if(+h.get('b')>0)$('db').value=Math.min(365,Math.round(+h.get('b')))}
 for(const i of['fa','fe','ca','hi','db'])$(i).addEventListener('input',pinta);
+$('db').addEventListener('change',()=>{if($('db').value)$('db').value=banco()});
 $('ics').addEventListener('click',()=>{const s=iso(new Date()).replace(/-/g,'')+'T000000Z',q=t=>t.replace(/[\\;,]/g,'\\$&'),d=x=>iso(x).replace(/-/g,'');
   /* el formato pide líneas de 75 octetos como máximo */
   const dobla=l=>{const e=new TextEncoder();let o='',n=0;for(const ch of l){const k=e.encode(ch).length;if(n+k>73){o+='\r\n ';n=1}o+=ch;n+=k}return o};

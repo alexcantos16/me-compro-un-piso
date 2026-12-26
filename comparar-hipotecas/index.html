@@ -106,6 +106,10 @@
 {
 const $=i=>document.getElementById(i);
 const num=s=>{s=String(s).replace(/[\s€%]/g,'');if(/,/.test(s))s=s.replace(/\./g,'').replace(',','.');else if(/^\d{1,3}(\.\d{3})+$/.test(s))s=s.replace(/\./g,'');const n=parseFloat(s);return isFinite(n)&&n>0?n:0};
+/* en un porcentaje, el punto es decimal: 3.125 es 3,125 */
+const pct=s=>num(/,/.test(s)?s:String(s).replace('.',','));
+/* al salir de la casilla, queda escrito el número con el que se calcula */
+const pon=n=>{const[a,b]=String(+n.toFixed(3)).split('.');return a.replace(/\B(?=(\d{3})+(?!\d))/g,'.')+(b?','+b:'')};
 const eur=(n,d=0)=>{const[a,b]=Math.abs(n).toFixed(d).split('.');return a.replace(/\B(?=(\d{3})+(?!\d))/g,'.')+(b?','+b:'')+' €'};
 const anos=n=>n+(n===1?' año':' años');
 /* cuota constante; devuelve cuota, intereses de los primeros h años y deuda media de cada año */
@@ -113,10 +117,10 @@ function ofe(P,i,y,h){const r=i/1200,n=y*12,c=r?P*r/(1-(1+r)**-n):P/n;let b=P,s=
   for(let k=0;k<n;k++){const x=b*r;if(k<h*12)s+=x;if(k%12===0)m.push(0);m[m.length-1]+=b/12;b-=c-x}return{c,s,m}}
 let texto='';
 function pinta(){
-  const g=i=>num($(i).value),P=g('imp'),y=Math.min(50,Math.round(g('pla'))),h=Math.min(y,Math.max(1,Math.round(g('hor'))));
+  const g=i=>num($(i).value),P=g('imp'),y=Math.min(50,Math.round(g('pla'))),h=Math.min(y,Math.max(1,Math.round(g('hor')))),tin=i=>/\d/.test($(i).value);
   const vacia=['a','b'].flatMap(k=>[1,2,3,4,5,6].map(j=>k+j));
-  if(!P||!y){for(const v of vacia)$(v).textContent='';$('gana').textContent='Faltan datos';$('exp').textContent='Pon cuánto pides y a cuántos años.';$('lim').textContent=$('ano').textContent=texto='';return}
-  const ia=g('ia'),ib=g('ib'),pa=g('pa'),pb=g('pb'),A=ofe(P,ia,y,h),B=ofe(P,ib,y,h),ga=g('ga'),gb=g('gb'),ta=A.s+pa*h+ga,tb=B.s+pb*h+gb,d=Math.round(tb)-Math.round(ta);
+  if(!P||!y||!tin('ia')||!tin('ib')){for(const v of vacia)$(v).textContent='';$('gana').textContent='Faltan datos';$('exp').textContent=!P||!y?'Pon cuánto pides y a cuántos años.':'Pon el interés de las dos ofertas. Si una es al 0 %, escribe un 0.';$('lim').textContent=$('ano').textContent=texto='';return}
+  const ia=pct($('ia').value),ib=pct($('ib').value),pa=g('pa'),pb=g('pb'),A=ofe(P,ia,y,h),B=ofe(P,ib,y,h),ga=g('ga'),gb=g('gb'),ta=A.s+pa*h+ga,tb=B.s+pb*h+gb,d=Math.round(tb)-Math.round(ta);
   [[A,pa,ga,ta,'a'],[B,pb,gb,tb,'b']].forEach(([o,p,q,t,k])=>[eur(o.c,2),eur(o.c+p/12,2),eur(o.s),eur(p*h),eur(q),eur(t)].forEach((v,j)=>$(k+(j+1)).textContent=v));
   $('th').textContent=anos(h);
   const empate=Math.abs(d)<100;
@@ -129,6 +133,10 @@ function pinta(){
   const f=n=>String(n).replace('.',',');
   texto=`Hipoteca de ${eur(P)} a ${anos(y)}, mirada a ${anos(h)}.\nOferta A: ${f(ia)} %, ${eur(pa)} al año en productos. Coste: ${eur(ta)}.\nOferta B: ${f(ib)} %, ${eur(pb)} al año en productos. Coste: ${eur(tb)}.\n${$('gana').textContent}. ${$('lim').textContent}\nHecho con https://alexcantos16.github.io/me-compro-un-piso/comparar-hipotecas/`}
 for(const i of['imp','pla','hor','ia','ga','pa','ib','gb','pb'])$(i).addEventListener('input',pinta);
+for(const i of['imp','ga','pa','gb','pb'])$(i).addEventListener('change',()=>{$(i).value=pon(num($(i).value))});
+for(const i of['ia','ib'])$(i).addEventListener('change',()=>{const v=$(i).value;$(i).value=/\d/.test(v)?pon(pct(v)):''});
+$('pla').addEventListener('change',()=>{const n=Math.round(num($('pla').value));$('pla').value=n?Math.min(50,n):''});
+$('hor').addEventListener('change',()=>{$('hor').value=Math.max(1,Math.round(num($('hor').value)))});
 $('cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(texto);$('ok').textContent='Copiado. Pégalo donde quieras.'}catch{$('ok').textContent=texto}});
 $('im').addEventListener('click',()=>print());
 pinta();

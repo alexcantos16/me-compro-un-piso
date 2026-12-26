@@ -78,7 +78,7 @@ function cruce(f,t){if(f(-1)>=t)return -9;if(f(12)<=t)return 99;let a=-1,b=12;fo
 function pinta(){
   const o={};for(const k of['imp','pla','ano','fij','vpr','vdi','mpr','man','mdi','eur'])o[k]=num($(k).value);
   const r=$('res'),l=[],n=Math.round(o.pla),a=Math.round(o.ano),q=Math.round(o.man);
-  if(o.imp<=0||n<1||n>40||a<1||a>n||q<1||q>n||[o.fij,o.vpr,o.mpr].some(x=>x<0||x>15)||[o.vdi,o.mdi].some(x=>x<-1||x>10)||o.eur<-1||o.eur>12){r.className='justo';$('ver').textContent='Revisa los datos';$('det').innerHTML='<li>Los años que la tendrás no pueden pasar del plazo, y los intereses van de 0 a 15.</li>';return}
+  if(o.imp<=0||['fij','vpr','mpr'].some(k=>!/\d/.test($(k).value))||n<1||n>40||a<1||a>n||q<1||q>n||[o.fij,o.vpr,o.mpr].some(x=>x<0||x>15)||[o.vdi,o.mdi].some(x=>x<-1||x>10)||o.eur<-1||o.eur>12){r.className='justo';$('ver').textContent='Revisa los datos';$('det').innerHTML='<li>Los años que la tendrás no pueden pasar del plazo, y los intereses van de 0 a 15.</li>';return}
   const F=inter(o.imp,n,a,()=>o.fij),V=e=>inter(o.imp,n,a,y=>y<1?o.vpr:e+o.vdi),M=e=>inter(o.imp,n,a,y=>y<q?o.mpr:e+o.mdi),v=V(o.eur),m=M(o.eur);
   const t=[['fija',F[0]],['variable',v[0]],['mixta',m[0]]].sort((x,y)=>x[1]-y[1]),años=a===1?'1 año':a+' años';
   r.className='bien';$('ver').textContent=`Con el euríbor al ${pc(o.eur)}, gana la ${t[0][0]}`;

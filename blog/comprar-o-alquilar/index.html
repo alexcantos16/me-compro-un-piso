@@ -81,7 +81,7 @@ function sim(o){
 function pinta(){
   const o={};for(const k of['p','alq','an','itp','r','sub','ent','pl','pap','gp','sa','ah','ve'])o[k]=num($(k).value);
   const r=$('res'),l=[],an=Math.round(o.an);
-  if(o.p<=0||o.alq<=0||an<1||an>50||o.pl<1||o.pl>40||o.ent<0||o.ent>100||o.r<0||o.r>20||Math.abs(o.sub)>20){r.className='justo';$('ver').textContent='Revisa los datos';$('det').innerHTML='<li>Hacen falta un precio, un alquiler y entre 1 y 50 años.</li>';return}
+  if(o.p<=0||o.alq<=0||!/\d/.test($('r').value)||an<1||an>50||o.pl<1||o.pl>40||o.ent<0||o.ent>100||o.r<0||o.r>20||Math.abs(o.sub)>20){r.className='justo';$('ver').textContent='Revisa los datos';$('det').innerHTML='<li>Hacen falta un precio, un alquiler, el interés de la hipoteca y entre 1 y 50 años.</li>';return}
   const s=sim(o),[b,a]=s.out[an-1],k=s.out.findIndex(z=>z[0]>=z[1])+1,años=an===1?'1 año':an+' años';
   r.className=b>=a?'bien':'mal';$('ver').textContent=`En ${años}, mejor ${b>=a?'comprar':'alquilar'}`;
   l.push(`Diferencia a tu favor: ${eur(Math.abs(b-a))}.`);
