@@ -113,7 +113,7 @@ details summary{cursor:pointer;font-weight:600;padding:12px 0;min-height:44px}
 .copy{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
 #ok,.fine{color:var(--mute);font-size:14px}
 .lista{background:var(--y);color:var(--k)}.lista p{max-width:56ch;margin:10px 0 18px;font-size:17px}
-.book{border-top:2px solid var(--line)}
+.book{border-top:2px solid var(--line)}.book .btn{margin:0 8px 8px 0}
 .book .wrap{display:grid;grid-template-columns:110px minmax(0,1fr);gap:clamp(16px,3vw,32px);align-items:center}
 .book img{width:100%;height:auto;display:block;}
 .book p{max-width:60ch;margin:0 0 8px;color:#d9d4c7}
@@ -205,7 +205,7 @@ details summary{cursor:pointer;font-weight:600;padding:12px 0;min-height:44px}
     <div class="note"><h3>Y aparte, el fondo anticaldera</h3><p>Después de pagar entrada y gastos, quédate con un colchón de 3 a 6 meses de gastos. La caldera se estropea el mes en que estrenas hipoteca.</p></div>
     <div class="note"><h3>De dónde sale la regla</h3><p>Es una regla para orientarte, no una norma. El Banco de España recuerda que los bancos <a href="https://clientebancario.bde.es/pcb/es/blog/consejos-para-firmar-tu-primera-hipoteca.html">no suelen prestar más del 80 % de la tasación</a> y que las deudas no deberían pasar del 30-35 % de los ingresos. Los 5 años son un criterio del libro. El 30 % ahorrado cambia con tu comunidad: por eso aquí se calcula con su impuesto.</p></div>
   </div>
-  <div class="sig" id="sig"><p><b>Tu siguiente paso.</b> <span id="sigT"></span></p><a class="btn y" id="sigA" href="https://www.amazon.es/dp/B0HWGYTNNW">El libro, en papel</a><a class="btn" href="https://www.amazon.es/dp/B0HWGVJGDY">En ebook</a><p class="ver"><a href="../ficha-del-libro/#indice">Índice, formatos y para quién es</a></p></div>
+  <div class="sig" id="sig"><p><b>Tu siguiente paso.</b> <span id="sigT"></span></p><a class="btn y" id="sigA" href="https://www.amazon.es/dp/B0HWGYTNNW">En papel, 12,99 €</a><a class="btn" href="https://www.amazon.es/dp/B0HWGVJGDY">En ebook, 8,99 €</a><p class="ver"><a href="../ficha-del-libro/#indice">Índice, formatos y para quién es</a></p></div>
   <!--etapa--><p class="etapa noimp"><b>Etapa 1 de 10: ahorrar y hacer cuentas.</b> <span>Después: <a href="../guias/comprar-primera-vivienda-paso-a-paso/">buscar vivienda</a> · <a href="../guias/#etapa-1">Todo el recorrido</a></span></p><!--/etapa--><p class="fine">¿Aún no llegas? <a href="../cuando-podre-comprar/">Mira en qué fecha podrías comprar</a> con lo que guardas al mes. ¿Compráis dos y no ponéis lo mismo? <a href="../guias/comprar-piso-en-pareja-aportaciones-distintas/">Calculad aquí el reparto</a>. ¿Te toca una rebaja? <a href="../impuestos-comprar-vivienda/">Impuestos y rebajas de cada comunidad</a>. ¿Buscas un libro y no sabes cuál? <a href="../libro-comprar-primera-vivienda/">Seis guías comparadas</a>.</p>
   <div class="copy"><button type="button" class="y" id="cp">Copiar mi resultado</button><span id="ok">Para mandárselo a tu pareja, o a tu cuñado.</span></div>
 </div></section>
@@ -244,14 +244,15 @@ details summary{cursor:pointer;font-weight:600;padding:12px 0;min-height:44px}
   <img src="../portada-480.webp" width="480" height="720" loading="lazy" alt="Portada del libro Me compro un piso (y no muero en el intento)">
   <div><h3>La cuenta sale de un libro</h3>
     <p>«Me compro un piso (y no muero en el intento)» explica lo que viene después del número: arras, hipoteca y notaría. <span id="promoB"></span></p>
-    <p><a href="https://www.amazon.es/dp/B0HWGVJGDY">Verlo en Amazon</a> · <a href="https://www.amazon.es/review/create-review?asin=B0HWGVJGDY">Ya lo he leído: dejar una reseña</a></p></div>
+    <p><a class="btn y" href="https://www.amazon.es/dp/B0HWGYTNNW">En papel, 12,99 €</a> <a class="btn" href="https://www.amazon.es/dp/B0HWGVJGDY">En ebook, 8,99 €</a></p>
+    <p><a href="https://www.amazon.es/review/create-review?asin=B0HWGVJGDY">Ya lo he leído: dejar una reseña</a></p></div>
 </div></section>
 </main>
 <footer class="band"><div class="wrap fine">
   <p>Es una estimación, no asesoramiento financiero ni fiscal. Usa tipos generales, sin rebajas. Notaría, registro, gestoría y tasación se calculan en 2.500 € orientativos. Los impuestos cambian: confirma el tuyo en la web de tu comunidad o en tu notaría antes de firmar. Lo que escribes no se envía a nadie.</p>
   <p id="fuente"></p>
   <p><b>El libro:</b> <a href="../ficha-del-libro/">Ficha y ediciones</a> · <a href="../libro-comprar-primera-vivienda/">Comparado con otras guías</a> · <a href="https://www.amazon.es/dp/B0HWGYTNNW">En papel, en Amazon</a> · <a href="https://www.amazon.es/dp/B0HWGVJGDY">En ebook, en Amazon</a></p>
-  <p><b>Gratis:</b> <a href="../guias/">Guías</a> · <a href="../blog/">Blog</a> · <a href="../calculadora/">Calculadora</a> · <a href="../cuando-podre-comprar/">Cuándo podré comprar</a> · <a href="../comprar-ahora-o-esperar/">Comprar ahora o esperar</a> · <a href="../comprar-en-pareja/">Comprar en pareja</a> · <a href="../observatorio-primera-vivienda/">Observatorio</a> · <a href="../impuestos-comprar-vivienda/">Impuestos por comunidad</a> · <a href="../comparar-hipotecas/">Comparar hipotecas</a> · <a href="../calendario-comprar-piso/">Calendario de la compra</a> · <a href="../radar-vivienda/">Radar de cambios</a> · <a href="../checklist-comprar-piso/">Checklist de un piso</a> · <a href="../revisar-arras/">Revisor de arras</a> · <a href="../barometro-primera-vivienda/">Barómetro</a> · <a href="../hoja-comprar-piso/">Hoja de cálculo</a></p>
+  <p><b>Gratis:</b> <a href="../guias/">Guías</a> · <a href="../blog/">Blog</a> · <a href="../calculadora/">Calculadora</a> · <a href="../cuando-podre-comprar/">Cuándo podré comprar</a> · <a href="../comprar-ahora-o-esperar/">Comprar ahora o esperar</a> · <a href="../comprar-en-pareja/">Comprar en pareja</a> · <a href="../observatorio-primera-vivienda/">Observatorio</a> · <a href="../indice-dificultad-primera-vivienda/">Índice de dificultad</a> · <a href="../impuestos-comprar-vivienda/">Impuestos por comunidad</a> · <a href="../comparar-hipotecas/">Comparar hipotecas</a> · <a href="../calendario-comprar-piso/">Calendario de la compra</a> · <a href="../radar-vivienda/">Radar de cambios</a> · <a href="../checklist-comprar-piso/">Checklist de un piso</a> · <a href="../revisar-arras/">Revisor de arras</a> · <a href="../barometro-primera-vivienda/">Barómetro</a> · <a href="../hoja-comprar-piso/">Hoja de cálculo</a></p>
   <p><b>Quién hay detrás:</b> <a href="../autor/">El autor</a> · <a href="../metodologia-y-fuentes/">Metodología y fuentes</a> · <a href="../prensa/">Prensa</a> · <a href="../colaboradores/">Colaborar</a> · <a href="../privacidad/">Privacidad</a> · <a href="mailto:acantosbenedicto@gmail.com">acantosbenedicto@gmail.com</a></p></div></footer>
 
 <script>

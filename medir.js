@@ -15,7 +15,7 @@ if(utm.length)for(const a of document.querySelectorAll('a[href]')){const u=new U
 const canon=document.querySelector('link[rel=canonical]'),ruta=canon?new URL(canon.href).pathname:location.pathname;
 let de=null;try{de=new URL(document.referrer)}catch{}
 const interna=de&&de.origin===location.origin,origen=q.get('utm_source')||(interna?'otra-pagina-de-la-web':de?de.hostname.replace(/^www\./,''):'directo');
-const pag=ruta.replace(/\/$/,'').split('/').pop(),pagina=pag==='me-compro-un-piso'||!pag?'inicio':pag;
+const pag=ruta.replace(/\/$/,'').split('/').pop(),pagina=!canon?'pagina-404':pag==='me-compro-un-piso'||!pag?'inicio':pag;
 const envia=(p,t,evento)=>{const d={p,t,r:evento?origen:document.referrer,s:screen.width,q:location.search,rnd:Math.random().toString(36).slice(2,7)};
   if(evento)d.e=true;if(navigator.webdriver)d.b=153;
   document.dispatchEvent(new CustomEvent('medir',{detail:d}));
@@ -29,13 +29,13 @@ for(const e of['input','click'])document.addEventListener(e,ev=>{const z=ev.targ
   if(z&&(e==='input'||ev.target.closest('button')))una('uso-'+z.dataset.uso,'Usa: '+z.dataset.uso)});
 document.addEventListener('click',ev=>{const a=ev.target.closest?.('a[href*="amazon.es"]');if(!a)return;
   const f=a.href.includes('create-review')?'resena':a.href.includes('B0HWGYTNNW')?'papel':'ebook';
-  const z=[['footer','pie'],['.hero','cabecera'],['.alhilo','linea'],['.sig','resultado'],['.libro','bloque'],['#comprar','comprar']].find(([s])=>a.closest(s));
+  const z=[['footer','pie'],['.hero','cabecera'],['.alhilo','linea'],['.sig','resultado'],['.libro','bloque'],['.book','bloque'],['#comprar','comprar']].find(([s])=>a.closest(s));
   envia(`amazon-${f}/${pagina}/${z?z[1]:'texto'}`,'Clic a Amazon: '+f,true)});
 document.addEventListener('click',ev=>{const a=ev.target.closest?.('a[download],[data-descarga]');if(!a)return;
   una('descarga/'+(a.dataset.descarga||new URL(a.href).pathname.split('/').pop()),'Descarga')});
 })();
 /* Ebook gratis del 2 al 6 de enero de 2027: avisa en los botones de las páginas interiores y vuelve solo al texto normal */
 if(Date.now()>=Date.parse('2027-01-02T09:30:00+01:00')&&Date.now()<Date.parse('2027-01-07T00:00:00+01:00')){
-  for(const a of document.querySelectorAll('.libro a.btn[href*="B0HWGVJGDY"]'))a.textContent='Ebook gratis hasta el 6 de enero';
+  for(const a of document.querySelectorAll(':is(.libro,.sig,.book) a.btn[href*="B0HWGVJGDY"]'))a.textContent='Ebook gratis hasta el 6 de enero';
   for(const a of document.querySelectorAll('.alhilo a.az')){a.href='https://www.amazon.es/dp/B0HWGVJGDY';a.textContent='Ebook gratis hasta el 6 de enero'}
 }
