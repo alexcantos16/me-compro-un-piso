@@ -49,7 +49,8 @@
 <label for="ti">Tu tipo de impuesto, si te toca una rebaja (%)<input type="text" id="ti" inputmode="decimal" value="" autocomplete="off"></label>
 </details>
 <div aria-live="polite"><div id="res" class="justo"><p id="gana"></p><p id="exp"></p></div></div>
-<div class="tabla" tabindex="0" role="region" aria-label="Fecha según lo que suba el precio"><table><thead><tr><th scope="col">Si el precio</th><th scope="col">Podrías comprar</th><th scope="col" class="n">Ahorros que harán falta</th></tr></thead><tbody id="tb"></tbody></table></div>
+<div class="tabla" tabindex="0" role="region" aria-label="Fecha según lo que suba el precio"><table><thead><tr><th scope="col">El precio</th><th scope="col">Comprarías</th><th scope="col" class="n">Con</th></tr></thead><tbody id="tb"></tbody></table></div>
+<p class="fine">«Con» son los ahorros que necesitarás en esa fecha. «No llegas» es en 40 años.</p>
 <h2 id="hm">Qué te acerca más</h2><ul id="mej"></ul><p id="cuo"></p>
 <div class="cta noimp"><button type="button" class="y" id="cp">Copiar resumen</button><button type="button" id="im">Imprimir o PDF</button></div><p class="fine" id="ok" role="status"></p>
 <p class="fine">Lo que escribes no se envía ni se guarda.</p></div>
@@ -114,7 +115,7 @@ function pinta(){
   $('gana').textContent=!r?'A este ritmo, no llegas':r.m?fecha(r.m).replace(/^./,c=>c.toUpperCase()):'Ya llegas';
   $('exp').textContent=!r?`Hoy necesitas ${eur(hoyN)}. En 40 años tus ahorros no alcanzan lo que hará falta${o.g?': el precio sube más deprisa de lo que guardas':''}.`:r.m?`Tardas ${dura(r.m)}. Ese piso costará unos ${eur(r.p)} y necesitarás ${eur(r.n)}. Hoy serían ${eur(hoyN)}.`:`Necesitas ${eur(hoyN)} y tienes ${eur(o.s)}. Ahora falta que el banco te dé la hipoteca y que te quede un colchón.`;
   const gs=[...new Set([0,3,6,10,o.g])].sort((a,b)=>a-b);
-  $('tb').innerHTML=gs.map(v=>{const q=plan({...o,g:v});return`<tr${v===o.g?' class="tot"':''}><th scope="row">${v?'sube un '+f(v)+' % al año':'no sube'}</th><td>${q?q.m?fecha(q.m):'ya':'no llegas en 40 años'}</td><td class="n">${q?eur(q.n):'–'}</td></tr>`}).join('');
+  $('tb').innerHTML=gs.map(v=>{const q=plan({...o,g:v});return`<tr${v===o.g?' class="tot"':''}><th scope="row">${v?'+'+f(v)+' % al año':'No sube'}</th><td>${q?q.m?fecha(q.m).replace(/^./,c=>c.toUpperCase()):'Ya':'No llegas'}</td><td class="n">${q?eur(q.n):'–'}</td></tr>`}).join('');
   const base=r?r.m:MAX+1,lin=[['Guardar 100 € más al mes',{a:o.a+100}],[`Buscar un piso un 10 % más barato, de ${eur(o.p*.9)}`,{p:o.p*.9}]].map(([t,k])=>{const q=plan({...o,...k});return!q?`<li>${t}: tampoco llegas en 40 años.</li>`:r?`<li><b>${t}:</b> ${base-q.m?'lo adelanta '+dura(base-q.m):'no cambia la fecha'}.</li>`:`<li><b>${t}:</b> llegarías en ${q.m?fecha(q.m):'este mismo mes'}.</li>`});
   $('hm').hidden=!!r&&!r.m;$('mej').innerHTML=r&&!r.m?'':lin.join('');
   const L=r?r.p*o.fi/100:0,i=.03/12;$('cuo').textContent=L?`La cuota de esa hipoteca, a 30 años y al 3 %, sería de unos ${eur(L*i/(1-(1+i)**-360))} al mes. El interés es un supuesto.`:'';
