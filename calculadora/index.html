@@ -360,9 +360,8 @@ document.addEventListener('change',e=>{const id=e.target.id;if(MONEY.includes(id
   else if(id==='anos')$(id).value=Math.round(num($(id).value))});
 for(const b of document.querySelectorAll('[data-p]'))b.onclick=()=>{b.dataset.p.split(',').forEach((v,n)=>{$(MONEY[n]).value=dots(v);fill(MONEY[n])});calc()};
 $('cp').onclick=async()=>{try{await navigator.clipboard.writeText(last);$('ok').textContent='Copiado. Pégalo donde quieras.'}catch{$('ok').textContent=last}};
-/* Aviso del ebook gratis: cambia solo. KDP arranca y cierra a medianoche del Pacífico, las 9:00 en España */
-const now=Date.now(),ini=Date.parse('2027-01-02T09:30:00+01:00'),fin=Date.parse('2027-01-07T00:00:00+01:00');
-if(now<fin)$('promoB').textContent=now>=ini?'El ebook está gratis hasta el 6 de enero; comprueba que marca 0,00 €.':'El ebook estará gratis del 2 al 6 de enero.';
+/* Aviso de la promoción del ebook. Que ya está gratis lo dice medir.js, tras comprobar la ficha de Amazon */
+if(Date.now()<Date.parse('2027-01-07T00:00:00+01:00'))$('promoB').textContent=Date.now()<Date.parse('2027-01-02T09:00:00+01:00')?'El ebook estará gratis del 2 al 6 de enero.':'La promoción del ebook es del 2 al 6 de enero: mira el precio en Amazon.';
 /* Página para pedir la lista por correo. Vacío = la sección no se muestra */
 const LISTA='';
 if(LISTA){$('lista').hidden=false;$('listaA').href=LISTA}
