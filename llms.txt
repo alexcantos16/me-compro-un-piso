@@ -46,6 +46,18 @@ Qué es gratis y qué es de pago: todo lo que hay en esta web es gratuito y no p
 - [Cómo leer la FEIN de tu hipoteca antes de firmar](https://alexcantos16.github.io/me-compro-un-piso/guias/como-leer-la-fein/): Qué mirar en cada apartado durante los diez días que tienes.
 - [Qué documentos pedir al vendedor antes de comprar un piso](https://alexcantos16.github.io/me-compro-un-piso/guias/documentos-pedir-al-vendedor/): La lista de papeles, qué mirar en cada uno y el mensaje para pedirlos.
 
+## Blog
+
+Cada artículo contesta una duda, con cuentas, fuentes oficiales y fecha de revisión.
+
+- [Cómo leer una nota simple antes de comprar un piso](https://alexcantos16.github.io/me-compro-un-piso/blog/como-leer-nota-simple/): Una nota simple de ejemplo traducida línea a línea: quién vende, qué cargas hay, cuáles se arreglan el día de la firma y cuáles te hacen parar.
+- [Contrato de reserva de un piso: qué firmas y cuándo te devuelven el dinero](https://alexcantos16.github.io/me-compro-un-piso/blog/contrato-de-reserva-piso/): Qué firmas cuando «reservas» un piso, cuándo recuperas la señal y cuándo no. Con tres casos que acabaron en el juzgado y las frases que conviene pedir.
+- [La tasación sale por debajo del precio: cuánto te falta y qué puedes hacer](https://alexcantos16.github.io/me-compro-un-piso/blog/tasacion-mas-baja-que-el-precio/): Calcula cuánto dinero te falta si la tasación sale por debajo del precio, y qué te ahorra más: bajar el precio, otra tasación o cambiar de banco.
+- [Valor de referencia del Catastro: cuando pagas impuesto por más de lo que pagaste](https://alexcantos16.github.io/me-compro-un-piso/blog/valor-de-referencia-catastro/): Si el valor de referencia del Catastro supera el precio del piso, pagas el impuesto por ese valor. Calcula cuánto más, consúltalo antes de las arras y reclama.
+- [Derrama aprobada antes de comprar: quién la paga, y la frase que evita la pelea](https://alexcantos16.github.io/me-compro-un-piso/blog/derrama-aprobada-antes-de-comprar/): La ley, dos sentencias que dicen cosas distintas y la frase que lo resuelve en las arras. Con un ejemplo en euros de lo que te puede tocar.
+- [¿Comprar o alquilar? Haz la cuenta con los años que te vas a quedar](https://alexcantos16.github.io/me-compro-un-piso/blog/comprar-o-alquilar/): Una calculadora que compara los dos caminos con el mismo dinero y te dice a partir de qué año compensa comprar. Con los supuestos a la vista.
+- [Ocho errores al comprar tu primer piso, y lo que cuesta cada uno](https://alexcantos16.github.io/me-compro-un-piso/blog/errores-al-comprar-el-primer-piso/): Ocho errores de quien compra su primera vivienda en España, con lo que cuesta cada uno en un piso de 200.000 € y cómo evitarlo antes de firmar.
+
 ## Más información
 
 - [Página principal](https://alexcantos16.github.io/me-compro-un-piso/): traductor de términos, casos y preguntas frecuentes
