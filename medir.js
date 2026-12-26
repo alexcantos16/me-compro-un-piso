@@ -24,3 +24,6 @@ document.addEventListener('click',ev=>{const a=ev.target.closest?.('a[href*="ama
   const pag=ruta.replace(/\/$/,'').split('/').pop();
   envia(`amazon-${f}/${pag==='me-compro-un-piso'?'inicio':pag}`,'Clic a Amazon: '+f,true)});
 })();
+/* Ebook gratis del 2 al 6 de enero de 2027: avisa en los botones de las páginas interiores y vuelve solo al texto normal */
+if(Date.now()>=Date.parse('2027-01-02T09:30:00+01:00')&&Date.now()<Date.parse('2027-01-07T00:00:00+01:00'))
+  for(const a of document.querySelectorAll('.libro a.btn[href*="B0HWGVJGDY"]'))a.textContent='Ebook gratis hasta el 6 de enero';
