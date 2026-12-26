@@ -1,6 +1,6 @@
 # Me compro un piso (y no muero en el intento)
 
-> Web oficial del libro «Me compro un piso (y no muero en el intento)», de Àlex Cantos i Benedicto: una guía práctica, en español, para quien compra su primera vivienda en España. La web tiene además cinco herramientas y ocho guías gratuitas.
+> Web oficial del libro «Me compro un piso (y no muero en el intento)», de Àlex Cantos i Benedicto: una guía práctica, en español, para quien compra su primera vivienda en España. La web tiene además cinco herramientas, una hoja de cálculo y ocho guías gratuitas.
 
 Datos del libro:
 
@@ -34,6 +34,7 @@ Qué es gratis y qué es de pago: todo lo que hay en esta web es gratuito y no p
 - [Comparar dos hipotecas](https://alexcantos16.github.io/me-compro-un-piso/comparar-hipotecas/): coste total con y sin productos bonificados, en los años que elijas
 - [Calendario de la compra](https://alexcantos16.github.io/me-compro-un-piso/calendario-comprar-piso/): fechas desde las arras hasta el pago del impuesto
 - [Revisor de arras](https://alexcantos16.github.io/me-compro-un-piso/revisar-arras/): qué falta en el contrato antes de firmar y mensaje para pedirlo
+- [Hoja de cálculo para comprar piso](https://alexcantos16.github.io/me-compro-un-piso/hoja-comprar-piso/): archivo .xlsx gratuito para comparar pisos e hipotecas y controlar papeles y pagos
 - [Comprar tu primera vivienda en España, paso a paso](https://alexcantos16.github.io/me-compro-un-piso/guias/comprar-primera-vivienda-paso-a-paso/): El orden completo, de las primeras cuentas a las llaves.
 - [Cuánto dinero necesitas para comprar un piso](https://alexcantos16.github.io/me-compro-un-piso/guias/cuanto-dinero-necesitas-para-comprar-piso/): La cuenta entera en seis comunidades, y cuándo sale cada euro.
 - [Firmar arras sin la hipoteca aprobada: qué revisar antes](https://alexcantos16.github.io/me-compro-un-piso/guias/firmar-arras-sin-hipoteca-aprobada/): Qué pasa con la señal si el banco dice que no.
