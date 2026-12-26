@@ -1,6 +1,6 @@
 # Me compro un piso (y no muero en el intento)
 
-> Web oficial del libro «Me compro un piso (y no muero en el intento)», de Àlex Cantos i Benedicto: una guía práctica, en español, para quien compra su primera vivienda en España. La web tiene además seis herramientas, una hoja de cálculo y nueve guías gratuitas.
+> Web oficial del libro «Me compro un piso (y no muero en el intento)», de Àlex Cantos i Benedicto: una guía práctica, en español, para quien compra su primera vivienda en España. La web tiene además seis herramientas, una hoja de cálculo y diez guías gratuitas.
 
 Datos del libro:
 
@@ -42,6 +42,7 @@ Qué es gratis y qué es de pago: todo lo que hay en esta web es gratuito y no p
 - [Firmar arras sin la hipoteca aprobada: qué revisar antes](https://alexcantos16.github.io/me-compro-un-piso/guias/firmar-arras-sin-hipoteca-aprobada/): Qué pasa con la señal si el banco dice que no.
 - [Comprar piso en pareja cuando uno pone más dinero](https://alexcantos16.github.io/me-compro-un-piso/guias/comprar-piso-en-pareja-aportaciones-distintas/): Porcentajes o 50/50 con acuerdo: qué cambia en euros.
 - [Comprar sobre plano: qué garantías pedir antes de pagar](https://alexcantos16.github.io/me-compro-un-piso/guias/comprar-piso-sobre-plano-garantias/): Qué papel pedir antes de cada pago.
+- [Comprar tu primera vivienda en Cataluña: lo que cambia](https://alexcantos16.github.io/me-compro-un-piso/guias/comprar-primera-vivienda-cataluna/): diez reglas distintas, con fuentes
 - [Comprar tu primera vivienda siendo autónomo](https://alexcantos16.github.io/me-compro-un-piso/guias/hipoteca-autonomo-primera-vivienda/): Qué ingresos cuenta el banco y qué papeles llevar.
 - [Cómo leer la FEIN de tu hipoteca antes de firmar](https://alexcantos16.github.io/me-compro-un-piso/guias/como-leer-la-fein/): Qué mirar en cada apartado durante los diez días que tienes.
 - [Qué documentos pedir al vendedor antes de comprar un piso](https://alexcantos16.github.io/me-compro-un-piso/guias/documentos-pedir-al-vendedor/): La lista de papeles, qué mirar en cada uno y el mensaje para pedirlos.
