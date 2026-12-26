@@ -333,7 +333,7 @@ $('pr').addEventListener('input',calc);calc();
 /* Ebook gratis: el aviso cambia solo. KDP arranca y cierra a medianoche del Pacífico, las 9:00 en España */
 const now=Date.now(),ini=Date.parse('2027-01-02T09:30:00+01:00'),fin=Date.parse('2027-01-07T00:00:00+01:00');
 if(now<ini){$('nowT').textContent='Ebook gratis del 2 al 6 de enero';$('nowP').textContent='Cinco días a 0 € en Amazon. Apúntatelo, que en Reyes se olvida todo.';$('promo').textContent='Los dos formatos están en Amazon. El ebook estará gratis del 2 al 6 de enero.'}
-else if(now<fin){$('nowT').textContent='El ebook está gratis';$('nowP').textContent='Hasta el 6 de enero, en Amazon. Comprueba que marca 0,00 € antes de pedirlo.';$('promo').textContent='El ebook está gratis hasta el 6 de enero. Comprueba que marca 0,00 € antes de pedirlo.';$('eb').textContent='0 €';
+else if(now<fin){$('nowT').textContent='El ebook está gratis';$('nowP').textContent='Hasta el 6 de enero, en Amazon. Comprueba que marca 0,00 € antes de pedirlo.';$('promo').textContent='El ebook está gratis hasta el 6 de enero. Comprueba que marca 0,00 € antes de pedirlo.';$('eb').textContent='0 €';document.querySelector('#comprar a[href*="B0HWGVJGDY"]').textContent='Descargar el ebook gratis';
   $('ante').textContent='Ebook gratis en Amazon hasta el 6 de enero';$('hE').textContent='Descargar el ebook gratis';$('hE').className='btn y';$('hP').className='btn';$('hE').after($('hP'))}
 }
 </script>
