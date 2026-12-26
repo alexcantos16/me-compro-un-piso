@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendario para comprar piso: plazos de arras a escritura</title>
+<meta name="description" content="Pon la fecha de las arras y la de la escritura: te dice si al banco le da tiempo, qué fecha pedir y cuándo pagar el impuesto. Descárgalo en tu calendario.">
+<link rel="canonical" href="https://alexcantos16.github.io/me-compro-un-piso/calendario-comprar-piso/">
+<meta property="og:title" content="Calendario para comprar piso: plazos de arras a escritura">
+<meta property="og:description" content="Pon la fecha de las arras y la de la escritura: te dice si al banco le da tiempo, qué fecha pedir y cuándo pagar el impuesto. Descárgalo en tu calendario.">
+<meta property="og:url" content="https://alexcantos16.github.io/me-compro-un-piso/calendario-comprar-piso/">
+<meta property="og:image" content="https://alexcantos16.github.io/me-compro-un-piso/compartir.jpg">
+<meta property="og:locale" content="es_ES">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1e1e1e">
+<link rel="icon" href="../icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../icono-180.png">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+<nav aria-label="Principal"><a class="an" href="../">Me compro un piso</a>
+  <div><a href="../#traductor">Traductor</a><a href="../calculadora/">Calculadora</a><a href="../guias/">Guías</a><a href="../ficha-del-libro/">El libro</a><a href="../#autor">El autor</a></div>
+  <a class="btn y" href="../#comprar">Conseguirlo</a></nav>
+<main>
+<header class="cab"><div class="wrap"><p class="miga"><a href="../">Me compro un piso</a> / <a href="../guias/">Guías y herramientas</a></p><h1>¿Te da tiempo? El calendario de tu compra, de las arras al impuesto</h1><p class="firma">Por Àlex Cantos i Benedicto. Revisado el <time datetime="2026-12-26">26 de diciembre de 2026</time>.</p></div></header>
+<article class="band hoja"><div class="wrap">
+<div class="corta"><b class="t">Para qué sirve</b><p>Pones la fecha de las arras y la de la escritura, y te dice si al banco le da tiempo, cuándo vence cada cosa y qué fecha pedir si no llegas. Mejor saberlo antes de firmar que en la semana 7.</p></div>
+<div class="util cal" data-uso="calendario-compra"><h3>Tus fechas</h3>
+<label for="fa">Firma de las arras<input type="date" id="fa"></label>
+<label for="fe">Escritura (fecha límite del contrato)<input type="date" id="fe"></label>
+<label for="ca">Dónde está el piso<select id="ca"><option value="0">Andalucía</option><option value="1">Aragón</option><option value="2">Asturias</option><option value="3">Illes Balears</option><option value="4">Canarias</option><option value="5">Cantabria</option><option value="6">Castilla y León</option><option value="7">Castilla-La Mancha</option><option value="8" selected>Cataluña</option><option value="9">Ceuta</option><option value="10">Comunitat Valenciana</option><option value="11">Extremadura</option><option value="12">Galicia</option><option value="13">La Rioja</option><option value="14">Madrid</option><option value="15">Melilla</option><option value="16">Murcia</option><option value="17">Navarra</option><option value="18">País Vasco: Álava</option><option value="19">País Vasco: Bizkaia</option><option value="20">País Vasco: Gipuzkoa</option></select></label>
+<label for="hi">Necesito hipoteca<input type="checkbox" id="hi" checked></label>
+<label for="db" id="ldb">Días que tarda tu banco en estudiar, tasar y aprobar<input id="db" type="number" inputmode="numeric" min="1" max="365" value="45"></label>
+<p class="fine" id="ndb">45 días es un número para empezar, no una media oficial. Pregúntaselo a tu banco y cámbialo.</p>
+<div id="res" role="status" aria-live="polite"><p class="sal">Pon las dos fechas para ver tu calendario.</p></div>
+<ol class="hitos" id="hitos"></ol>
+<div class="cta noimp" id="acc" hidden><button type="button" class="btn y" id="ics">Pasarlo a mi calendario</button><button type="button" id="cp">Copiar enlace</button><button type="button" id="im">Imprimir o PDF</button></div><p class="fine" id="ok" role="status"></p></div>
+<p class="fuentes">Las fechas se calculan en tu navegador. No se envían ni se guardan. El enlace que copias lleva las fechas dentro: mándaselo solo a quien quieras que las vea.</p>
+<h2>De dónde sale cada plazo</h2>
+<div class="tabla" tabindex="0" role="region" aria-label="Plazos y su origen"><table><thead><tr><th>Plazo</th><th>Cuánto</th><th>Quién lo dice</th></tr></thead><tbody>
+<tr><td>Recibir la oferta de la hipoteca (FEIN) y el resto de papeles</td><td>10 días naturales antes de firmar, 14 en Cataluña</td><td><a href="https://www.boe.es/buscar/pdf/2019/BOE-A-2019-3814-consolidado.pdf">Ley 5/2019, artículo 14</a>, y <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2010-13115#a2624">Código de consumo de Cataluña, artículo 262-4</a></td></tr>
+<tr><td>Cita previa y gratuita con el notario</td><td>Como tarde, el día anterior a la firma</td><td><a href="https://www.boe.es/buscar/pdf/2019/BOE-A-2019-3814-consolidado.pdf">Ley 5/2019, artículo 15</a></td></tr>
+<tr><td>Certificado de deudas de la comunidad de vecinos</td><td>Lo emiten en 7 días naturales como máximo desde que lo pide el vendedor</td><td><a href="https://iberley.es/legislacion/articulo-9-ley-propiedad-horizontal">Ley de Propiedad Horizontal, artículo 9.1.e</a></td></tr>
+<tr><td>Pagar el impuesto</td><td>Según la comunidad: 30 días hábiles, 1 mes o 2 meses</td><td><a href="../impuestos-comprar-vivienda/">La fuente de cada una, en la tabla de impuestos</a></td></tr>
+<tr><td>Respuesta del banco</td><td>El número que pongas</td><td>Tu banco. No hay un plazo legal</td></tr>
+</tbody></table></div>
+<h2>Cómo contamos los días</h2>
+<ul><li><b>Los 10 o 14 días de la FEIN</b> los contamos completos, sin el día en que la recibes ni el de la firma. Es la lectura prudente.</li><li><b>Los 30 días hábiles</b> los contamos de lunes a viernes, sin descontar festivos. La fecha real puede ser algún día posterior, nunca anterior.</li><li><b>Los meses,</b> de fecha a fecha.</li><li>El margen de 14 días que recomendamos antes de la FEIN es un criterio nuestro, no una norma.</li></ul>
+<h2>Si no te da tiempo</h2>
+<ol><li>Pide otra fecha de escritura antes de firmar las arras. Después, cambiarla depende de que quien vende quiera.</li><li>Adelanta trabajo: lleva al banco la nota simple y tus papeles antes de la señal.</li><li>Que la cláusula de financiación dure más que la respuesta del banco. Si caduca antes, no te cubre justo cuando la necesitas.</li></ol>
+<aside class="libro noimp"><img src="../portada-480.webp" width="480" height="720" alt="Portada de «Me compro un piso (y no muero en el intento)»" loading="lazy"><div><p><b>El orden real de una compra</b></p><p>El libro va de las primeras cuentas a las llaves en dieciséis capítulos cortos. Si ya estás a medias, una tabla inicial te dice por cuál empezar.</p><a class="btn y" href="https://www.amazon.es/dp/B0HWGYTNNW">En papel</a><a class="btn" href="https://www.amazon.es/dp/B0HWGVJGDY">En ebook</a></div></aside>
+<div class="noimp"><h2>Sigue por aquí</h2><ul><li><a href="../calculadora/">Calculadora: cuánto piso te puedes permitir</a></li><li><a href="../impuestos-comprar-vivienda/">Impuestos al comprar vivienda, comunidad por comunidad</a></li><li><a href="../revisar-arras/">Revisor de arras: qué falta antes de firmar</a></li><li><a href="../guias/firmar-arras-sin-hipoteca-aprobada/">Firmar arras sin la hipoteca aprobada</a></li><li><a href="../guias/cuanto-dinero-necesitas-para-comprar-piso/">Cuánto dinero necesitas para comprar un piso</a></li></ul></div>
+<p class="fuentes">Esto es información general, no asesoramiento. No soy abogado ni asesor fiscal: soy un comprador que lo ha estudiado para no liarla. ¿Ves un error? <a href="mailto:acantosbenedicto@gmail.com">Escríbeme</a> y lo corrijo.</p></div></article>
+</main>
+<footer class="band alt"><div class="wrap fine">
+  <p>© 2026 Àlex Cantos i Benedicto. Guía divulgativa: no es asesoramiento legal, fiscal ni financiero. Comprueba los datos vigentes con tu banco, tu notaría o un profesional antes de decidir.</p>
+  <p>Contacto: <a href="mailto:acantosbenedicto@gmail.com">acantosbenedicto@gmail.com</a>. <a href="../ficha-del-libro/">Ficha del libro</a> · <a href="../privacidad/">Privacidad</a></p></div></footer>
+<script>
+{
+const CA=[{"n":"Andalucía","p":{"t":"mes","n":2,"x":"2 meses"}},{"n":"Aragón","p":{"t":"mes","n":1,"x":"1 mes"}},{"n":"Asturias","p":{"t":"hab","n":30,"x":"30 días hábiles"}},{"n":"Illes Balears","p":{"t":"mes","n":1,"x":"1 mes"}},{"n":"Canarias","p":{"t":"mes","n":1,"x":"1 mes"}},{"n":"Cantabria","p":{"t":"hab","n":30,"x":"30 días hábiles"}},{"n":"Castilla y León","p":{"t":"hab","n":30,"x":"30 días hábiles"}},{"n":"Castilla-La Mancha","p":{"t":"mes","n":1,"x":"1 mes"}},{"n":"Cataluña","p":{"t":"mes","n":1,"x":"1 mes"}},{"n":"Ceuta","p":{"t":"hab","n":30,"x":"30 días hábiles"}},{"n":"Comunitat Valenciana","p":{"t":"mes","n":1,"x":"1 mes"}},{"n":"Extremadura","p":{"t":"mes","n":1,"x":"1 mes"}},{"n":"Galicia","p":{"t":"mes","n":1,"x":"1 mes"}},{"n":"La Rioja","p":{"t":"hab","n":30,"x":"30 días hábiles"}},{"n":"Madrid","p":{"t":"hab","n":30,"x":"30 días hábiles"}},{"n":"Melilla","p":{"t":"hab","n":30,"x":"30 días hábiles"}},{"n":"Murcia","p":{"t":"hab","n":30,"x":"30 días hábiles"}},{"n":"Navarra","p":null},{"n":"País Vasco: Álava","p":null},{"n":"País Vasco: Bizkaia","p":null},{"n":"País Vasco: Gipuzkoa","p":{"t":"hab","n":30,"x":"30 días hábiles"}}];
+const $=i=>document.getElementById(i),D=864e5;
+/* Fechas en UTC para que el cambio de hora no mueva un día */
+const lee=s=>{const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(s);if(!m||+m[1]<2000)return null;const d=new Date(Date.UTC(+m[1],m[2]-1,+m[3]));return d.getUTCDate()===+m[3]?d:null};
+const iso=d=>d.toISOString().slice(0,10),mas=(d,n)=>new Date(+d+n*D);
+const larga=d=>d.toLocaleDateString('es-ES',{timeZone:'UTC',weekday:'long',day:'numeric',month:'long',year:'numeric'});
+const meses=(d,n)=>{const y=d.getUTCFullYear(),m=d.getUTCMonth()+n,u=new Date(Date.UTC(y,m+1,0)).getUTCDate();return new Date(Date.UTC(y,m,Math.min(d.getUTCDate(),u)))};
+const habiles=(d,n)=>{while(n){d=mas(d,1);if(d.getUTCDay()%6)n--}return d};
+const dias=n=>n+(Math.abs(n)===1?' día':' días');
+let hitos=[];
+function pinta(){
+  const A=lee($('fa').value),E=lee($('fe').value),c=CA[$('ca').value],hip=$('hi').checked,b=Math.min(365,Math.max(1,Math.round(+$('db').value)||1)),R=$('res');
+  $('ldb').hidden=$('ndb').hidden=!hip;hitos=[];$('hitos').innerHTML='';$('acc').hidden=true;$('ok').textContent='';
+  const di=(cl,t,p)=>{R.className=cl;R.innerHTML=`<p class="an">${t}</p><p>${p}</p>`};
+  if(!A||!E){R.className='';R.innerHTML='<p class="sal">Pon las dos fechas para ver tu calendario.</p>';return}
+  if(E<=A){di('mal','Revisa las fechas','La escritura tiene que ir después de las arras.');return}
+  const f=c.n==='Cataluña'?14:10,B=mas(A,b),F=mas(E,-f-1),m=Math.round((F-B)/D),T=c.p?(c.p.t==='mes'?meses(E,c.p.n):habiles(E,c.p.n)):null;
+  const finde=E.getUTCDay()%6?'':' Además, la escritura te cae en fin de semana: confírmalo con la notaría.';
+  if(!hip)di('bien','Tienes '+dias(Math.round((E-A)/D))+' entre firmas','Sin hipoteca no esperas al banco. Quedan los papeles del piso y el impuesto.'+finde);
+  else if(m<0){const N=mas(B,f+1);di('mal','No te da tiempo',`Con esos plazos te faltan ${dias(-m)}. Antes de firmar las arras, pide que la escritura sea, como pronto, el <b>${larga(N)}</b>. Con un colchón de dos semanas, el ${larga(mas(N,14))}.`+finde)}
+  else if(m<14)di('justo','Llegas, pero muy justo',`Solo te sobran ${dias(m)}. Si la tasación o un papel se retrasa, no llegas. Pide la escritura para el <b>${larga(mas(B,f+15))}</b> o más tarde.`+finde);
+  else di('bien','Te da tiempo',`Te sobran ${dias(m)} entre la respuesta del banco y la última fecha para recibir la oferta.`+finde);
+  hitos.push([A,'Firma de las arras','Antes, pasa el revisor de arras. Ese día sale la señal de tu cuenta.']);
+  if(hip){hitos.push([mas(A,1),'Papeles al banco','Contrato de arras, nota simple y tus ingresos. Pide la tasación cuanto antes.']);
+    hitos.push([B,'Respuesta del banco','Es tu cálculo. La cláusula de financiación debería durar, por lo menos, hasta después de este día.']);
+    hitos.push([F,'Último día para recibir la FEIN',`Tienen que pasar ${f} días naturales antes de firmar. Sin eso, el notario no puede autorizar la hipoteca.`])}
+  hitos.push([mas(E,-15),'Pide que encarguen el certificado de la comunidad','Lo solicita quien vende y tardan hasta 7 días naturales. Pregunta también por las derramas aprobadas.']);
+  if(hip)hitos.push([mas(E,-1),'Último día para la cita previa en la notaría','Es gratuita y obligatoria con hipoteca. Mejor la semana antes, con tiempo de corregir.']);
+  hitos.push([E,'Escritura y llaves','Antes de pagar, pide una nota simple nueva y comprueba que el piso está vacío.']);
+  if(T)hitos.push([T,'Último día para pagar el impuesto',`En ${c.n.replace('País Vasco: ','')}, ${c.p.x} desde la escritura. Suele encargarse la gestoría, pero el dinero lo pones tú. No lo dejes para el último día.`]);
+  hitos.sort((x,y)=>x[0]-y[0]);
+  $('hitos').innerHTML=hitos.map(([d,t,p])=>`<li><time datetime="${iso(d)}">${larga(d)}</time><b>${t}</b><span>${p}</span></li>`).join('')+(T?'':`<li><time>Después de la escritura</time><b>Pagar el impuesto</b><span>No hemos podido confirmar el plazo de ${c.n.replace('País Vasco: ','')} en su web oficial. Pregúntalo en la notaría.</span></li>`);
+  $('acc').hidden=false}
+const enlace=()=>{const u=new URL(location.href);u.search='';u.hash=new URLSearchParams({a:$('fa').value,e:$('fe').value,c:$('ca').value,h:+$('hi').checked,b:$('db').value});return u.href};
+const h=new URLSearchParams(location.hash.slice(1));
+if(lee(h.get('a')||'')&&lee(h.get('e')||'')){$('fa').value=h.get('a');$('fe').value=h.get('e');if(CA[h.get('c')])$('ca').value=h.get('c');$('hi').checked=h.get('h')!=='0';if(+h.get('b')>0)$('db').value=Math.min(365,Math.round(+h.get('b')))}
+for(const i of['fa','fe','ca','hi','db'])$(i).addEventListener('input',pinta);
+$('ics').addEventListener('click',()=>{const s=iso(new Date()).replace(/-/g,'')+'T000000Z',q=t=>t.replace(/[\\;,]/g,'\\$&'),d=x=>iso(x).replace(/-/g,'');
+  /* el formato pide líneas de 75 octetos como máximo */
+  const dobla=l=>{const e=new TextEncoder();let o='',n=0;for(const ch of l){const k=e.encode(ch).length;if(n+k>73){o+='\r\n ';n=1}o+=ch;n+=k}return o};
+  const L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Me compro un piso//Calendario de la compra//ES','CALSCALE:GREGORIAN'];
+  hitos.forEach(([f,t,p],i)=>L.push('BEGIN:VEVENT',`UID:${d(f)}-${i}@me-compro-un-piso`,'DTSTAMP:'+s,'DTSTART;VALUE=DATE:'+d(f),'DTEND;VALUE=DATE:'+d(mas(f,1)),'SUMMARY:'+q('Piso: '+t),'DESCRIPTION:'+q(p+' Fecha orientativa: confírmala.'),'TRANSP:TRANSPARENT','BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+q(t),'TRIGGER:-P2D','END:VALARM','END:VEVENT'));
+  L.push('END:VCALENDAR');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([L.map(dobla).join('\r\n')+'\r\n'],{type:'text/calendar;charset=utf-8'}));a.download='calendario-compra-piso.ics';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);$('ok').textContent='Descargado. Ábrelo y tu calendario te pedirá guardar las fechas, con un aviso dos días antes de cada una.'});
+$('cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(enlace());$('ok').textContent='Enlace copiado. Quien lo abra verá estas mismas fechas.'}catch{$('ok').textContent=enlace()}});
+$('im').addEventListener('click',()=>print());
+pinta();
+}
+</script>
+<script src="../medir.js" defer></script>
+</body>
+</html>
