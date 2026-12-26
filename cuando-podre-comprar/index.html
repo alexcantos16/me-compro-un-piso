@@ -74,7 +74,7 @@
 <li><b>Guardas siempre lo mismo.</b> Si vas a ahorrar más cuando cobres más, llegarás antes de lo que ves.</li>
 <li><b>No comprueba tu sueldo.</b> Tener la entrada no basta: el banco mirará si puedes pagar la cuota. Eso lo ves en <a href="../calculadora/">la calculadora de cuánto piso te puedes permitir</a>.</li>
 <li><b>No incluye</b> muebles, reforma ni colchón, ni los cambios de impuestos que lleguen en 2027 o después.</li>
-<li><b>En obra nueva,</b> en Canarias, Ceuta y Melilla tienes que escribir tú el impuesto: no hemos podido confirmar el tipo.</li></ul>
+<li><b>En obra nueva,</b> en Canarias y Ceuta tienes que escribir tú el impuesto: no hemos podido confirmar el tipo.</li></ul>
 <aside class="libro noimp"><img src="../portada-480.webp" width="480" height="720" alt="Portada de «Me compro un piso (y no muero en el intento)»" loading="lazy"><div><p><b>Capítulos 2 y 3, mientras ahorras</b></p><p>Cuánto necesitas de verdad y qué dinero no sabías que existía. Mejor leerlo ahora que con las arras en la mano.</p><a class="btn y" href="https://www.amazon.es/dp/B0HWGYTNNW">En papel</a><a class="btn" href="https://www.amazon.es/dp/B0HWGVJGDY">En ebook</a><p class="ver"><a href="../ficha-del-libro/#indice">Índice, formatos y para quién es</a></p></div></aside>
 <h2>Preguntas rápidas</h2>
 <h3>¿Me espero a que bajen los precios?</h3><p>Nadie puede asegurarte que bajen, ni cuándo. Lo que sí controlas es lo que guardas, la zona y las ayudas que pides. Decide con tu situación, no con un titular.</p>
@@ -98,7 +98,7 @@ const dura=m=>{const y=Math.floor(m/12),k=m%12;return[y?y+(y>1?' años':' año')
 const hoy=new Date(),fecha=m=>new Date(hoy.getFullYear(),hoy.getMonth()+m,1).toLocaleDateString('es-ES',{month:'long',year:'numeric'});
 /* impuesto sobre el precio p; null si no lo sabemos */
 function tax(c,p,nueva,mio){if(mio)return p*mio/100;
-  if(nueva){if(c.ajd===null)return null;const a=Array.isArray(c.ajd)?c.ajd.find(([h])=>h===null||p<=h)[1]:c.ajd;return p*(10+a)/100}
+  if(nueva){if(c.ajd===null)return null;const a=Array.isArray(c.ajd)?c.ajd.find(([h])=>h===null||p<=h)[1]:c.ajd;return p*((c.iva||10)+a)/100}
   if(c.total)return p*c.total.find(([h])=>h===null||p<=h)[1]/100;
   let t=0,d=0;for(const[h,x]of c.itp){if(h===null||p<=h)return t+(p-d)*x/100;t+=(h-d)*x/100;d=h}}
 const MAX=480;

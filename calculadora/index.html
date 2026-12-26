@@ -279,7 +279,7 @@ const CA=[
 {n:'Galicia',itp:T(8),ajd:1.5,r:'7 % para vivienda habitual y 3 % para menores de 36 años, con límite de 240.000 € (más 30.000 € por cada familiar adicional).',u:'https://www.atriga.gal/es_ES/informacion-tributaria/tributos/transmisions-patrimoniais-e-actos-xuridicos-documentados/informacion-del-tributo/compra-de-vivenda-usada-ou-de-segunda-man'},
 {n:'La Rioja',itp:T(7),ajd:1,r:'4 % para menores de 40 años en su primera vivienda habitual.',u:H},
 {n:'Madrid',itp:T(6),ajd:P=>P<=120000?.4:P<=180000?.5:.75,r:'10 % de descuento en la cuota si es tu vivienda habitual y vale hasta 250.000 €; 4 % para familias numerosas.',u:'https://www.comunidad.madrid/atencion-contribuyente/transmisiones-patrimoniales-onerosas'},
-{n:'Melilla',itp:T(3),ajd:.25,pa:1,igic:1,u:'https://sede.agenciatributaria.gob.es/Sede/declaraciones-informativas-otros-impuestos-tasas/impuesto-sobre-transmisiones-patrimoniales-actos-juridicos/itp-ajd-transmisiones-derechos-reales-fianzas/base-imponible-tipos-ceuta-melilla.html'},
+{n:'Melilla',itp:T(3),ajd:.25,iva:4,igic:1,u:'https://sede.agenciatributaria.gob.es/Sede/declaraciones-informativas-otros-impuestos-tasas/impuesto-sobre-transmisiones-patrimoniales-actos-juridicos/itp-ajd-transmisiones-derechos-reales-fianzas/base-imponible-tipos-ceuta-melilla.html'},
 {n:'Murcia',itp:T(7.75),ajd:1.5,r:'3 % para vivienda habitual si tienes 40 años o menos, con límite de ingresos.',u:'https://agenciatributaria.carm.es/documents/20632/1675724/TRIBUTOS+CEDIDOS+Y+PROPIOS.pdf/be1014f0-3bcb-4759-9cdf-f3a15d80c2be'},
 {n:'Navarra',itp:T(6),ajd:.5,r:'5 % para vivienda habitual de familias con dos o más hijos, con requisitos.',u:'https://www.boe.es/buscar/pdf/1999/BON-n-1999-90001-consolidado.pdf'},
 {n:'País Vasco: Araba/Álava',itp:T(4),ajd:0,r:'2,5 % para vivienda habitual de hasta 120 m², con requisitos.',u:'https://web.araba.eus/es/hacienda/impuestos/preguntas-frecuentes-impuesto-transmisiones-y-actos-juridicos-documentados'},
@@ -297,7 +297,7 @@ const nueva=()=>$('t1').checked;
 function tax(P){
   if(manual!==null)return P*manual/100;
   const c=CA[$('ca').value];
-  if(nueva())return P*(10+(typeof c.ajd==='function'?c.ajd(P):c.ajd))/100;
+  if(nueva())return P*((c.iva||10)+(typeof c.ajd==='function'?c.ajd(P):c.ajd))/100;
   if(typeof c.itp==='function')return P*c.itp(P)/100;
   let t=0,a=0;for(const[h,p]of c.itp){t+=(Math.min(P,h)-a)*p/100;if(P<=h)break;a=h}return t}
 const need=P=>P>0?P*.2+tax(P)+GASTOS:0;
@@ -314,7 +314,7 @@ function calc(){
   $('imph').className=pend?'warn':'';
   $('imph').textContent=manual!==null?'Estás usando tu propio porcentaje. Cambia de comunidad para volver al automático.'
     :pend?'Porcentaje de partida: el de tu comunidad está por confirmar. Míralo en su web y cámbialo aquí.'
-    :nv?`IVA del 10 % más AJD del ${dec(tp-10)} %.`:c.itp.length>1?'ITP general por tramos: sube con el precio.':'ITP general, sin rebajas.';
+    :nv?`${c.iva?'IPSI':'IVA'} del ${c.iva||10} % más AJD del ${dec(tp-(c.iva||10))} %.`:c.itp.length>1?'ITP general por tramos: sube con el precio.':'ITP general, sin rebajas.';
   if(manual===null&&!nv&&c.x)$('imph').textContent+=c.x;
   $('impr').textContent=nv?(c.rn?'Puede que pagues menos: '+c.rn:''):c.r?'Puede que pagues menos: '+c.r+' Si te toca, escribe tu porcentaje arriba.':'';
   $('ins').textContent=P<=0?'Con estos números todavía no sale un piso. Prueba a mover los ahorros o las deudas.'
@@ -326,7 +326,7 @@ function calc(){
   const mx=Math.max(pS,pA,1);$('vS').textContent=eur(mil(pS));$('vA').textContent=eur(mil(pA));$('fS').style.width=pS/mx*100+'%';$('fA').style.width=pA/mx*100+'%';
   $('bS').classList.toggle('lim',lim&&P>0);$('bA').classList.toggle('lim',!lim&&P>0);
   const S=(k,v)=>$(k).textContent=v;
-  S('k0',eur(P));S('k1',eur(P*.2));S('k2l',`1 x ${nv?'IVA Y AJD':'IMPUESTO (ITP)'} (${dec(tp)} %)`);S('k2',eur(tx));S('k3',eur(P?GASTOS:0));S('k4',eur(nd));S('k5l',`1 x HIPOTECA A ${y} AÑOS`);S('k5',eur(hip));S('k6l',`${y*12} x CUOTA`);S('k6',eur(cu));S('k7',eur(Math.max(0,cu*y*12-hip)));S('k8',y);
+  S('k0',eur(P));S('k1',eur(P*.2));S('k2l',`1 x ${nv?(c.iva?'IPSI Y AJD':'IVA Y AJD'):'IMPUESTO (ITP)'} (${dec(tp)} %)`);S('k2',eur(tx));S('k3',eur(P?GASTOS:0));S('k4',eur(nd));S('k5l',`1 x HIPOTECA A ${y} AÑOS`);S('k5',eur(hip));S('k6l',`${y*12} x CUOTA`);S('k6',eur(cu));S('k7',eur(Math.max(0,cu*y*12-hip)));S('k8',y);
   const O=g('ojo'),on=need(O),oc=pmt(O*.8,i,y),op=ing?(oc+deu)/ing*100:0,fa=on-aho;
   S('ojoB',!O?'Pon un precio':fa<=0&&op<=30?'Te lo puedes permitir':fa<=0&&op<=35?'Llegas, pero justo de cuota':fa>0?`Te faltan ${eur(fa)}`:'La cuota se te va de las manos');
   S('ojoT',O?`Necesitas ${eur(on)} ahorrados: ${eur(O*.2)} de entrada, ${eur(tax(O))} de impuestos y unos ${eur(GASTOS)} de papeleo.`:'');

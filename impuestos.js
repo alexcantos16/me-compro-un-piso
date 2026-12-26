@@ -1,5 +1,5 @@
 /* Tipos generales de 2026 al comprar vivienda. Única copia: la leen /impuestos-comprar-vivienda/, /cuando-podre-comprar/, /comprar-en-pareja/ y /comprar-ahora-o-esperar/.
-   itp: tramos [hasta, %], cada uno sobre su parte · total: el % se aplica a todo el precio · ajd: % en obra nueva; null, sin confirmar · igic: 1, no hay IVA (Canarias, Ceuta y Melilla)
+   itp: tramos [hasta, %], cada uno sobre su parte · total: el % se aplica a todo el precio · ajd: % en obra nueva; null, sin confirmar · iva: % del impuesto principal en obra nueva si no es el 10 (Melilla, IPSI) · igic: 1, no hay IVA (Canarias, Ceuta y Melilla)
    Fuentes, una a una, en /impuestos-comprar-vivienda/. La calculadora tiene además las rebajas en su propia tabla: si cambia un tipo aquí, cambiarlo también allí y en el CSV. */
 const CA=[
 {"n":"Andalucía","itp":[[null,7]],"total":null,"ajd":1.2,"igic":null},
@@ -17,7 +17,7 @@ const CA=[
 {"n":"Galicia","itp":[[null,8]],"total":null,"ajd":1.5,"igic":null},
 {"n":"La Rioja","itp":[[null,7]],"total":null,"ajd":1,"igic":null},
 {"n":"Madrid","itp":[[null,6]],"total":null,"ajd":[[120000,0.4],[180000,0.5],[null,0.75]],"igic":null},
-{"n":"Melilla","itp":[[null,3]],"total":null,"ajd":null,"igic":1},
+{"n":"Melilla","itp":[[null,3]],"total":null,"ajd":0.25,"iva":4,"igic":1},
 {"n":"Murcia","itp":[[null,7.75]],"total":null,"ajd":1.5,"igic":null},
 {"n":"Navarra","itp":[[null,6]],"total":null,"ajd":0.5,"igic":null},
 {"n":"País Vasco: Álava","itp":[[null,4]],"total":null,"ajd":0,"igic":null},
