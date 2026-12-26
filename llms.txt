@@ -1,6 +1,6 @@
 # Me compro un piso (y no muero en el intento)
 
-> Web oficial del libro «Me compro un piso (y no muero en el intento)», de Àlex Cantos i Benedicto: una guía práctica, en español, para quien compra su primera vivienda en España. La web tiene además seis herramientas, una hoja de cálculo y nueve guías gratuitas.
+> Web oficial del libro «Me compro un piso (y no muero en el intento)», de Àlex Cantos i Benedicto: una guía práctica, en español, para quien compra su primera vivienda en España. La web tiene además seis herramientas, una hoja de cálculo y diez guías gratuitas.
 
 Datos del libro:
 
@@ -44,9 +44,15 @@ Qué es gratis y qué es de pago: todo lo que hay en esta web es gratuito y no p
 - [Firmar arras sin la hipoteca aprobada: qué revisar antes](https://alexcantos16.github.io/me-compro-un-piso/guias/firmar-arras-sin-hipoteca-aprobada/): Qué pasa con la señal si el banco dice que no.
 - [Comprar piso en pareja cuando uno pone más dinero](https://alexcantos16.github.io/me-compro-un-piso/guias/comprar-piso-en-pareja-aportaciones-distintas/): Porcentajes o 50/50 con acuerdo: qué cambia en euros.
 - [Comprar sobre plano: qué garantías pedir antes de pagar](https://alexcantos16.github.io/me-compro-un-piso/guias/comprar-piso-sobre-plano-garantias/): Qué papel pedir antes de cada pago.
+- [Comprar tu primera vivienda en Cataluña: lo que cambia](https://alexcantos16.github.io/me-compro-un-piso/guias/comprar-primera-vivienda-cataluna/): diez reglas distintas, con fuentes
 - [Comprar tu primera vivienda siendo autónomo](https://alexcantos16.github.io/me-compro-un-piso/guias/hipoteca-autonomo-primera-vivienda/): Qué ingresos cuenta el banco y qué papeles llevar.
 - [Cómo leer la FEIN de tu hipoteca antes de firmar](https://alexcantos16.github.io/me-compro-un-piso/guias/como-leer-la-fein/): Qué mirar en cada apartado durante los diez días que tienes.
 - [Qué documentos pedir al vendedor antes de comprar un piso](https://alexcantos16.github.io/me-compro-un-piso/guias/documentos-pedir-al-vendedor/): La lista de papeles, qué mirar en cada uno y el mensaje para pedirlos.
+
+## Datos e investigaciones propias
+
+- [Observatorio de la Primera Vivienda](https://alexcantos16.github.io/me-compro-un-piso/observatorio-primera-vivienda/): ahorro necesario, impuesto, años y cuota para tres precios, obra nueva y segunda mano, y tres perfiles de comprador, en 17 comunidades, Ceuta y Melilla; impuestos de 2026, método y CSV
+- [Índice de dificultad de acceso a la primera vivienda](https://alexcantos16.github.io/me-compro-un-piso/indice-dificultad-primera-vivienda/): indicador propio, no oficial, que compara las 17 comunidades con el ahorro inicial y el peso de la hipoteca sobre el sueldo joven; método y CSV
 
 ## Blog
 
@@ -71,7 +77,8 @@ Cada artículo contesta una duda, con cuentas, fuentes oficiales y fecha de revi
 - [Página principal](https://alexcantos16.github.io/me-compro-un-piso/): traductor de términos, casos y preguntas frecuentes
 - [El autor](https://alexcantos16.github.io/me-compro-un-piso/autor/): quién es, qué ha publicado y cómo contactar
 - [Metodología y fuentes](https://alexcantos16.github.io/me-compro-un-piso/metodologia-y-fuentes/): qué fuentes usa cada tema, qué da por supuesto cada calculadora, cuándo se revisa y errores corregidos
-- [Material para prensa](https://alexcantos16.github.io/me-compro-un-piso/prensa/)
+- [Sala de prensa](https://alexcantos16.github.io/me-compro-un-piso/prensa/): autor, libro, portada y contacto editorial
+- [Datos para prensa](https://alexcantos16.github.io/me-compro-un-piso/prensa/datos/): seis infografías y sus tablas CSV sobre lo que cuesta comprar una primera vivienda, con método y fuentes
 - [Entrevista al autor en el Diari de Terrassa](https://www.diarideterrassa.com/gent-de-terrassa/alex-cantos-autor-de-me-compro-un-piso-y-no-muero-en-el-intento-comprar-un-pis-es-una-decisio-mes-important-del-que-pensem.html): 24 de diciembre de 2026, en catalán
 - [Goodreads](https://www.goodreads.com/book/show/269790396)
 - [Escritores.org](https://www.escritores.org/libros/index.php/item/me-compro-un-piso-y-no-muero-en-el-intento)
