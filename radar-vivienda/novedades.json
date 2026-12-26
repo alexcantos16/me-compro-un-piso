@@ -1,0 +1,441 @@
+{
+ "titulo": "Radar de vivienda: qué cambia al comprar piso en 2027",
+ "autor": "Àlex Cantos i Benedicto",
+ "pagina": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/",
+ "revisado": "2026-12-26",
+ "aviso": "Información general, no asesoramiento. Comprueba la fuente oficial antes de decidir.",
+ "novedades": [
+  {
+   "id": "plan-vivienda-ayuda-compra-pueblos-2026",
+   "titulo": "Hasta 15.000 € para comprar en un pueblo si tienes 35 años o menos",
+   "situacion": "Todavía no se puede pedir",
+   "tema": "Ayudas y avales",
+   "territorio": "España",
+   "publicacion": "2026-12-26",
+   "publicacion_detalle": "convenios con Aragón, La Rioja, Castilla y León y la Comunitat Valenciana",
+   "aplicacion": null,
+   "aplicacion_detalle": "La norma, desde el 24 de abril de 2026. Para pedirla hace falta la convocatoria de tu comunidad",
+   "a_quien": "Personas de hasta 35 años, sin otra vivienda y con rentas de hasta 5 veces el IPREM, que compran para vivir en un municipio de 10.000 habitantes o menos.",
+   "que_cambia": "El Plan Estatal de Vivienda 2026-2030 paga hasta 15.000 €, con el límite del 20 % del precio. Hay que vivir allí cinco años y el piso no puede pasar de un precio máximo: de 200.000 € en Extremadura a 325.000 € en Madrid. Cubre compras firmadas desde el 1 de enero de 2026. El BOE del 26 de diciembre publica cuatro convenios más con comunidades: es el paso previo a convocar, no la convocatoria.",
+   "ejemplo": "Casa de 90.000 €: hasta 15.000 €, porque el 20 % serían 18.000 € y manda el tope. Casa de 60.000 €: hasta 12.000 €.",
+   "que_hacer": "Pregunta en la web de vivienda de tu comunidad si ha abierto plazo. No cuentes con ese dinero para las arras: se cobra después.",
+   "fuentes_oficiales": [
+    {
+     "nombre": "Real Decreto 326/2026, artículos 140 a 144 y anexo IV",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-8872"
+    },
+    {
+     "nombre": "convenio con Aragón",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27307"
+    },
+    {
+     "nombre": "con La Rioja",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27309"
+    },
+    {
+     "nombre": "con Castilla y León",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27310"
+    },
+    {
+     "nombre": "con la Comunitat Valenciana",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27311"
+    }
+   ],
+   "otras_fuentes": [],
+   "revisado": "2026-12-26",
+   "url": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/#plan-vivienda-ayuda-compra-pueblos-2026"
+  },
+  {
+   "id": "itp-andalucia-2027",
+   "titulo": "Andalucía baja el ITP al 6,75 % y sube a 200.000 € el tope de las rebajas",
+   "situacion": "Aprobado, sin aplicar aún",
+   "tema": "Impuestos",
+   "territorio": "Andalucía",
+   "publicacion": "2026-12-22",
+   "publicacion_detalle": "aprobado por el Parlamento",
+   "aplicacion": "2027-01-01",
+   "aplicacion_detalle": "Prevista. A 26 de diciembre no la hemos visto en el BOJA",
+   "a_quien": "Quien compra vivienda usada en Andalucía. Sobre todo, para vivir y por entre 150.000 y 200.000 €, que hasta ahora se quedaba sin rebaja.",
+   "que_cambia": "El tipo general pasa del 7 al 6,75 %. El tope de precio para los tipos reducidos de vivienda habitual sube de 150.000 a 200.000 €, y de 250.000 a 300.000 € para familias numerosas y personas con discapacidad.",
+   "ejemplo": "Piso usado de 180.000 € para vivir: de 12.600 € a 10.800 €, al pasar del 7 al 6 %. Con menos de 35 años, 6.300 €, al 3,5 %.",
+   "que_hacer": "Si firmas en enero, comprueba antes en el BOJA que está publicada. Cuenta la fecha de la escritura, no la de las arras.",
+   "fuentes_oficiales": [
+    {
+     "nombre": "proyecto de ley del Presupuesto de 2027, exposición de motivos",
+     "url": "https://www.juntadeandalucia.es/sites/default/files/2026-10/Proy_Ley_Presupuesto2027.pdf"
+    },
+    {
+     "nombre": "tipos vigentes en 2026, Hacienda",
+     "url": "https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2026.pdf"
+    }
+   ],
+   "otras_fuentes": [
+    {
+     "nombre": "la votación, en Última Hora",
+     "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/22/2775201/aprobado-presupuesto-andaluz-2027-primero-del-gobierno-vox-rechazo-izquierda.html"
+    }
+   ],
+   "revisado": "2026-12-26",
+   "url": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/#itp-andalucia-2027"
+  },
+  {
+   "id": "itp-ajd-madrid-menores-40-2027",
+   "titulo": "Madrid: 4 % de ITP para comprar tu vivienda habitual antes de los 40",
+   "situacion": "Aprobado, sin aplicar aún",
+   "tema": "Impuestos",
+   "territorio": "Madrid",
+   "publicacion": "2026-12-18",
+   "publicacion_detalle": "aprobado por la Asamblea",
+   "aplicacion": "2027-01-01",
+   "aplicacion_detalle": "Prevista. A 26 de diciembre no la hemos visto en el BOCM",
+   "a_quien": "Menores de 40 años que compran su vivienda habitual en la Comunidad de Madrid por menos de 450.000 €.",
+   "que_cambia": "En vivienda usada, el ITP baja del 6 al 4 %. En vivienda nueva, el AJD baja del 0,75 al 0,4 %.",
+   "ejemplo": "Piso usado de 300.000 €: de 18.000 € a 12.000 €. Piso nuevo de 300.000 €: el AJD baja de 2.250 € a 1.200 €, y el IVA del 10 % sigue igual.",
+   "que_hacer": "Si puedes elegir fecha de notaría, espera a verla publicada. Si uno de los dos ya tiene 40, pregunta cómo se reparte la rebaja antes de firmar.",
+   "fuentes_oficiales": [
+    {
+     "nombre": "Comunidad de Madrid, aprobación del 18 de diciembre",
+     "url": "https://www.comunidad.madrid/noticias/2026/12/18/comunidad-madrid-culmina-legislatura-mayores-presupuestos-su-historia-5350-millones-euros-2024"
+    },
+    {
+     "nombre": "tipos vigentes en 2026, Hacienda",
+     "url": "https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2026.pdf"
+    }
+   ],
+   "otras_fuentes": [],
+   "revisado": "2026-12-26",
+   "url": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/#itp-ajd-madrid-menores-40-2027"
+  },
+  {
+   "id": "itp-irpf-navarra-2027",
+   "titulo": "Navarra deja el ITP de la vivienda en el 3 % y recupera la deducción por comprar",
+   "situacion": "Aprobado, sin aplicar aún",
+   "tema": "Impuestos",
+   "territorio": "Navarra",
+   "publicacion": "2026-12-17",
+   "publicacion_detalle": "aprobada por el Parlamento",
+   "aplicacion": null,
+   "aplicacion_detalle": "El día siguiente a salir en el BON. A 26 de diciembre no la hemos visto publicada",
+   "a_quien": "Quien compra vivienda usada para vivir en Navarra y, en el IRPF, menores de 35 años con su primera vivienda.",
+   "que_cambia": "El ITP, que era del 6 %, baja al 3 %, y al 2 % en zonas en riesgo de despoblación. Vuelve la deducción del 15 % en la renta por comprar la primera vivienda habitual y quedan exentas las donaciones de la familia para ese fin. Hay topes de precio e ingresos que aún no hemos leído en el boletín.",
+   "ejemplo": "Piso usado de 200.000 €: de 12.000 € a 6.000 €, si cumples los requisitos finales.",
+   "que_hacer": "Antes de poner fecha, busca la ley en el BON y mira el precio máximo de tu zona. Si te ayudan en casa, espera también a leer la parte de donaciones.",
+   "fuentes_oficiales": [
+    {
+     "nombre": "Parlamento de Navarra, ley aprobada el 17 de diciembre",
+     "url": "https://parlamentodenavarra.es/es/noticias/aprobada-la-ley-foral-de-modificaci%C3%B3n-de-diversos-impuestos-y-otras-medidas-tributarias-9"
+    }
+   ],
+   "otras_fuentes": [],
+   "revisado": "2026-12-26",
+   "url": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/#itp-irpf-navarra-2027"
+  },
+  {
+   "id": "itp-castilla-y-leon-2027",
+   "titulo": "Castilla y León baja del 4 al 3,75 % el ITP reducido de la vivienda habitual",
+   "situacion": "Aprobado, sin aplicar aún",
+   "tema": "Impuestos",
+   "territorio": "Castilla y León",
+   "publicacion": "2026-12-16",
+   "publicacion_detalle": "aprobada por las Cortes",
+   "aplicacion": "2027-01-01",
+   "aplicacion_detalle": "Prevista. A 26 de diciembre no la hemos visto en el BOCYL",
+   "a_quien": "Jóvenes, familias numerosas, personas con discapacidad y otros casos que ya tenían el tipo reducido. El general sigue en el 8 %.",
+   "que_cambia": "El tipo reducido pasa del 4 al 3,75 %. En el medio rural, el proyecto casi elimina el impuesto por la vivienda habitual: 0,01 %. La Junta anunció que esa ventaja llegaría a municipios de hasta 20.000 habitantes y casas de hasta 200.000 €.",
+   "ejemplo": "Piso usado de 180.000 € con el tipo reducido: de 7.200 € a 6.750 €. Son 450 €.",
+   "que_hacer": "Si miras casa en un pueblo, pregunta por el tipo rural: ahí está el ahorro grande.",
+   "fuentes_oficiales": [
+    {
+     "nombre": "Junta de Castilla y León, proyecto de ley de medidas 2027",
+     "url": "https://hacienda.jcyl.es/web/es/proyecto-medidas-2027.html"
+    },
+    {
+     "nombre": "nota de la Junta",
+     "url": "https://comunicacion.jcyl.es/web/jcyl/Comunicacion/es/Plantilla100Detalle/1284721199092/NotaPrensa/1285675269817/Comunicacion"
+    }
+   ],
+   "otras_fuentes": [
+    {
+     "nombre": "resumen de Cuatrecasas",
+     "url": "https://www.cuatrecasas.com/es/spain/fiscalidad/art/castilla-leon-novedades-tributarias-2027"
+    },
+    {
+     "nombre": "la votación, en El Español",
+     "url": "https://www.elespanol.com/castilla-y-leon/region/20261216/pp-vox-aprueban-cortes-presupuestos-altos-historia-castilla-leon-primeros/1003744497399_0.html"
+    }
+   ],
+   "revisado": "2026-12-26",
+   "url": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/#itp-castilla-y-leon-2027"
+  },
+  {
+   "id": "ajd-galicia-2027",
+   "titulo": "Galicia baja al 1,2 % el AJD, salvo en pisos de más de 350.000 €",
+   "situacion": "Aprobado, sin aplicar aún",
+   "tema": "Impuestos",
+   "territorio": "Galicia",
+   "publicacion": "2026-12-14",
+   "publicacion_detalle": "aprobada por el Parlamento",
+   "aplicacion": null,
+   "aplicacion_detalle": "Prevista para 2027. A 26 de diciembre no la hemos visto en el DOG",
+   "a_quien": "Quien compra vivienda nueva en Galicia y no llega a los tipos reducidos que ya había.",
+   "que_cambia": "El tipo general pasa del 1,5 al 1,2 %. Se queda en el 1,5 % si el piso cuesta más de 350.000 €, si ya tienes otra vivienda, con excepciones, o si la promotora no te traslada la rebaja.",
+   "ejemplo": "Piso nuevo de 250.000 €: de 3.750 € a 3.000 €. Son 750 €.",
+   "que_hacer": "Mira antes los reducidos de vivienda habitual, del 1 % y del 0,5 % para menores de 36 años: si entras, pagas menos que con el nuevo general.",
+   "fuentes_oficiales": [
+    {
+     "nombre": "Xunta, proyecto de ley de medidas fiscales 2027, artículo 6",
+     "url": "https://ficheiros-web.xunta.gal/transparencia/normativa-tramitacion/facenda-administracion-publica/FAC-proxecto-lei-medidas-fiscais-2027-cas.pdf"
+    },
+    {
+     "nombre": "tipos vigentes en 2026, Hacienda",
+     "url": "https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2026.pdf"
+    }
+   ],
+   "otras_fuentes": [
+    {
+     "nombre": "la votación, en Galiciapress",
+     "url": "https://www.galiciapress.es/articulo/politica-galicia/2026-12-14/6131757-parlamento-gallego-aprueba-ley-acompanamiento-2027"
+    }
+   ],
+   "revisado": "2026-12-26",
+   "url": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/#ajd-galicia-2027"
+  },
+  {
+   "id": "nota-simple-precio-2026",
+   "titulo": "La nota simple por internet cuesta 9,02 € más IVA, y ahora por norma",
+   "situacion": "Ya se aplica",
+   "tema": "Gastos",
+   "territorio": "España",
+   "publicacion": "2026-12-12",
+   "publicacion_detalle": "Real Decreto 1092/2026",
+   "aplicacion": "2026-12-13",
+   "aplicacion_detalle": null,
+   "a_quien": "Quien pide la nota simple de un piso en la web de los registradores.",
+   "que_cambia": "El precio entra en el arancel: 9,02 € por finca, con todo incluido salvo impuestos. Seguir los cambios de una finca durante un plazo cuesta 12,03 €. Antes de confirmar tienen que enseñarte el total.",
+   "ejemplo": "Una nota: 10,91 € con el 21 % de IVA. Piso, garaje y trastero en tres fincas: 32,74 €.",
+   "que_hacer": "Pídela tú antes de dar la señal, y pregunta si el garaje y el trastero van en fincas aparte.",
+   "fuentes_oficiales": [
+    {
+     "nombre": "Real Decreto 1092/2026",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26109"
+    }
+   ],
+   "otras_fuentes": [],
+   "revisado": "2026-12-26",
+   "url": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/#nota-simple-precio-2026"
+  },
+  {
+   "id": "euribor-noviembre-2026",
+   "titulo": "El euríbor sube al 3,314 %: así se nota en una hipoteca variable",
+   "situacion": "Ya se aplica",
+   "tema": "Hipotecas",
+   "territorio": "España",
+   "publicacion": "2026-12-02",
+   "publicacion_detalle": "dato oficial de noviembre",
+   "aplicacion": "2026-12-02",
+   "aplicacion_detalle": "Sirve para las hipotecas que se revisan con el dato de noviembre",
+   "a_quien": "Quien tiene una hipoteca variable que se revisa ahora, o está comparando fija, mixta y variable.",
+   "que_cambia": "El euríbor a un año cerró noviembre en el 3,314 %. Son 1,097 puntos más que un año antes.",
+   "ejemplo": "160.000 € pendientes, 25 años y euríbor + 0,60: la cuota pasa de unos 744 € a unos 837 € al mes. Son 93 € más.",
+   "que_hacer": "No elijas por el dato de un mes. Haz la cuenta de tu cuota con dos puntos más y mira si la aguantas.",
+   "fuentes_oficiales": [
+    {
+     "nombre": "Resolución del Banco de España de 1 de diciembre",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25354"
+    },
+    {
+     "nombre": "nota del Banco de España",
+     "url": "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/NotasInformativas/26/presbe2026-115.pdf"
+    }
+   ],
+   "otras_fuentes": [],
+   "revisado": "2026-12-26",
+   "url": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/#euribor-noviembre-2026"
+  },
+  {
+   "id": "iva-4-vivienda-protegida-2026",
+   "titulo": "IVA del 4 % para más viviendas protegidas nuevas",
+   "situacion": "Ya se aplica",
+   "tema": "Impuestos",
+   "territorio": "España",
+   "publicacion": "2026-10-07",
+   "publicacion_detalle": "Real Decreto-ley 29/2026",
+   "aplicacion": "2026-12-01",
+   "aplicacion_detalle": null,
+   "a_quien": "Quien compra a la promotora una vivienda protegida cuya calificación es permanente o indefinida.",
+   "que_cambia": "Pasan al 4 % de IVA, con garaje y trastero si van en el mismo edificio y a la vez (dos plazas como máximo). La vivienda libre nueva sigue al 10 %. En Canarias, Ceuta y Melilla no hay IVA.",
+   "ejemplo": "Vivienda protegida de 180.000 €: 7.200 € de IVA en lugar de 18.000 €.",
+   "que_hacer": "Pide la cédula de calificación y busca la palabra «permanente» o «indefinida». Si la protección caduca, este 4 % no va contigo.",
+   "fuentes_oficiales": [
+    {
+     "nombre": "Real Decreto-ley 29/2026, artículo 7",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-20823"
+    }
+   ],
+   "otras_fuentes": [],
+   "revisado": "2026-12-26",
+   "url": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/#iva-4-vivienda-protegida-2026"
+  },
+  {
+   "id": "prestamo-tu-casa-2026",
+   "titulo": "Préstamo Tu Casa: hasta 50.000 € al 0 %, pero todavía no se puede pedir",
+   "situacion": "Todavía no se puede pedir",
+   "tema": "Ayudas y avales",
+   "territorio": "España",
+   "publicacion": "2026-10-07",
+   "publicacion_detalle": "Real Decreto-ley 29/2026, convalidado el 12 de noviembre",
+   "aplicacion": null,
+   "aplicacion_detalle": "La norma, desde el 8 de octubre de 2026. Falta el acuerdo del Consejo de Ministros que abra la línea",
+   "a_quien": "Quien compre su primera vivienda habitual con hipoteca, sin límite de edad. Los demás requisitos están por fijar.",
+   "que_cambia": "Presta lo menor entre el 20 % del valor del piso y 50.000 €, sin intereses ni comisiones. Se devuelve en hasta diez años, después de la hipoteca. A cambio, el piso queda para siempre con un precio máximo de venta: lo que pagaste, más el IPC.",
+   "ejemplo": "Piso de 200.000 €: 40.000 € al 0 %. Devueltos en diez años, 333 € al mes cuando acabe la hipoteca.",
+   "que_hacer": "No firmes arras contando con él. Si alguien te cobra por reservarlo, sal de ahí.",
+   "fuentes_oficiales": [
+    {
+     "nombre": "Real Decreto-ley 29/2026, artículo 19",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-20823"
+    },
+    {
+     "nombre": "acuerdo de convalidación",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23755"
+    }
+   ],
+   "otras_fuentes": [],
+   "revisado": "2026-12-26",
+   "url": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/#prestamo-tu-casa-2026"
+  },
+  {
+   "id": "cesion-hipoteca-2026",
+   "titulo": "Si el banco vende tu hipoteca, conservas tus defensas",
+   "situacion": "Ya se aplica",
+   "tema": "Hipotecas",
+   "territorio": "España",
+   "publicacion": "2026-10-07",
+   "publicacion_detalle": "Real Decreto-ley 29/2026",
+   "aplicacion": "2026-10-08",
+   "aplicacion_detalle": "Vale para ventas hechas desde ese día, aunque la hipoteca sea anterior",
+   "a_quien": "Quien tiene una hipoteca, sobre todo si ha dejado de pagar alguna cuota.",
+   "que_cambia": "Puedes oponer al comprador del crédito lo mismo que al banco, y tienen que avisarte de la venta, salvo que el banco siga llevando el préstamo. No se pueden vender préstamos vencidos de quien ya está acogido a la protección de deudores sin recursos.",
+   "ejemplo": "No cambia la cuota ni el interés. Lo que está en juego es poder pedir una reestructuración.",
+   "que_hacer": "Guarda la carta y no tires los plazos: si cumples los requisitos de esa protección, hay seis meses desde el aviso para acreditarlo.",
+   "fuentes_oficiales": [
+    {
+     "nombre": "Real Decreto-ley 29/2026, disposición final primera",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-20823"
+    }
+   ],
+   "otras_fuentes": [],
+   "revisado": "2026-12-26",
+   "url": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/#cesion-hipoteca-2026"
+  },
+  {
+   "id": "valor-referencia-2027",
+   "titulo": "El 1 de enero cambia el valor de referencia con el que se calcula el ITP",
+   "situacion": "Aprobado, sin aplicar aún",
+   "tema": "Impuestos",
+   "territorio": "España",
+   "publicacion": "2026-09-24",
+   "publicacion_detalle": "trámite de los valores de 2027",
+   "aplicacion": "2027-01-01",
+   "aplicacion_detalle": "No se aplica en País Vasco ni Navarra",
+   "a_quien": "Quien firma la compra de una vivienda usada desde el 1 de enero de 2027.",
+   "que_cambia": "El Catastro pone un valor nuevo a cada piso cada año. Si es mayor que el precio que pagas, el impuesto se calcula sobre ese valor.",
+   "ejemplo": "Compras por 180.000 € y el valor de referencia es de 195.000 €. Con un ITP del 8 %, pagas 15.600 € en lugar de 14.400 €: 1.200 € más.",
+   "que_hacer": "Si diste la señal en 2026 y firmas en 2027, vuelve a consultarlo en la sede del Catastro antes de ir a la notaría.",
+   "fuentes_oficiales": [
+    {
+     "nombre": "Dirección General del Catastro, anuncio en el BOE",
+     "url": "https://www.boe.es/boe/dias/2026/09/24/pdfs/BOE-B-2026-30837.pdf"
+    },
+    {
+     "nombre": "preguntas frecuentes del Catastro",
+     "url": "https://www.catastro.hacienda.gob.es/es-ES/faqs.html"
+    }
+   ],
+   "otras_fuentes": [],
+   "revisado": "2026-12-26",
+   "url": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/#valor-referencia-2027"
+  },
+  {
+   "id": "aval-ico-2027",
+   "titulo": "El aval del ICO se alarga hasta finales de 2027 y admite más ingresos",
+   "situacion": "Ya se aplica",
+   "tema": "Ayudas y avales",
+   "territorio": "España",
+   "publicacion": "2026-07-02",
+   "publicacion_detalle": "adenda del convenio",
+   "aplicacion": "2026-06-19",
+   "aplicacion_detalle": "Para los límites de ingresos nuevos. La hipoteca debe firmarse antes del 31 de diciembre de 2027",
+   "a_quien": "Jóvenes de hasta 35 años y familias con menores a cargo que compran su primera vivienda y no llegan a la entrada.",
+   "que_cambia": "El límite de ingresos ya no es igual en toda España: depende de la provincia y puede llegar a 7,5 veces el IPREM por persona. El aval cubre hasta el 20 % del préstamo, o el 25 % con certificado energético D o mejor.",
+   "ejemplo": "Con 7,5 veces el IPREM (14 pagas, 8.400 € al año), el tope es de 63.000 € una persona y 126.000 € dos.",
+   "que_hacer": "Comprueba tu provincia y el precio máximo de tu comunidad. El aval no paga los impuestos ni la notaría.",
+   "fuentes_oficiales": [
+    {
+     "nombre": "adenda, BOE del 2 de julio",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-14404"
+    },
+    {
+     "nombre": "requisitos en la web del ICO",
+     "url": "https://www.ico.es/en/linea-avales-hipoteca-primera-vivienda"
+    }
+   ],
+   "otras_fuentes": [],
+   "revisado": "2026-12-26",
+   "url": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/#aval-ico-2027"
+  },
+  {
+   "id": "itp-baleares-topes-2026",
+   "titulo": "Illes Balears: el tope de las rebajas del ITP ya depende de la isla",
+   "situacion": "Ya se aplica",
+   "tema": "Impuestos",
+   "territorio": "Illes Balears",
+   "publicacion": "2026-06-22",
+   "publicacion_detalle": "fecha de la Orden 13/2026",
+   "aplicacion": "2026-06-14",
+   "aplicacion_detalle": null,
+   "a_quien": "Quien compra su vivienda habitual en Balears, y menores de 36 años en su primera vivienda.",
+   "que_cambia": "El piso puede valer hasta 331.859,70 € en Mallorca y Menorca, y hasta 378.211,68 € en Ibiza y Formentera. El tipo reducido se aplica solo a los primeros 270.151,20 €.",
+   "ejemplo": "Piso de 300.000 € en Mallorca, para vivir: 4 % de los primeros 270.151,20 € y 8 % del resto. Son 13.194 €, frente a 24.000 € sin rebaja.",
+   "que_hacer": "Mira el valor de referencia, además del precio, antes de dar por hecho que entras.",
+   "fuentes_oficiales": [
+    {
+     "nombre": "Ministerio de Hacienda, tributación autonómica 2026, capítulo IV",
+     "url": "https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2026.pdf"
+    }
+   ],
+   "otras_fuentes": [],
+   "revisado": "2026-12-26",
+   "url": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/#itp-baleares-topes-2026"
+  },
+  {
+   "id": "supremo-arras-538-2026",
+   "titulo": "El Supremo: si las arras son penitenciales, la promotora también puede echarse atrás",
+   "situacion": "Ya se aplica",
+   "tema": "Arras y contratos",
+   "territorio": "España",
+   "publicacion": "2026-04-09",
+   "publicacion_detalle": "sentencia 538/2026",
+   "aplicacion": null,
+   "aplicacion_detalle": "Es un criterio de los tribunales, no una ley nueva",
+   "a_quien": "Quien firma una reserva o unas arras que citan el artículo 1454 del Código Civil. En Cataluña hay norma propia.",
+   "que_cambia": "Una promotora no construyó y devolvió el doble de la señal. Quienes habían reservado pedían más. El Supremo dice que no: el contrato hablaba de arras penitenciales, la salida era igual para las dos partes y la cláusula no era abusiva.",
+   "ejemplo": "Habían entregado 6.000 € por vivienda, en la mayoría de los casos. Recibieron el doble, y la mayoría reclamaba más de 100.000 €.",
+   "que_hacer": "Si te hundiría que quien vende se eche atrás, no firmes penitenciales por inercia. Pregunta a un abogado por otras arras.",
+   "fuentes_oficiales": [
+    {
+     "nombre": "Código Civil, artículo 1454",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763"
+    }
+   ],
+   "otras_fuentes": [
+    {
+     "nombre": "texto de la sentencia (ECLI:ES:TS:2026:1558), en vLex",
+     "url": "https://vlex.es/vid/1117927551"
+    }
+   ],
+   "revisado": "2026-12-26",
+   "url": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/#supremo-arras-538-2026"
+  }
+ ]
+}

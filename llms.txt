@@ -36,6 +36,8 @@ Qué es gratis y qué es de pago: todo lo que hay en esta web es gratuito y no p
 - [Calendario de la compra](https://alexcantos16.github.io/me-compro-un-piso/calendario-comprar-piso/): fechas desde las arras hasta el pago del impuesto
 - [Revisor de arras](https://alexcantos16.github.io/me-compro-un-piso/revisar-arras/): qué falta en el contrato antes de firmar y mensaje para pedirlo
 - [Hoja de cálculo para comprar piso](https://alexcantos16.github.io/me-compro-un-piso/hoja-comprar-piso/): archivo .xlsx gratuito para comparar pisos e hipotecas y controlar papeles y pagos
+- [Radar de cambios para comprar vivienda](https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/): cambios de impuestos, ayudas, avales, hipotecas y contratos, con fecha de publicación, entrada en vigor y fuente oficial
+- [Barómetro de la primera vivienda](https://alexcantos16.github.io/me-compro-un-piso/barometro-primera-vivienda/): encuesta anónima abierta; todavía sin resultados
 - [Comprar tu primera vivienda en España, paso a paso](https://alexcantos16.github.io/me-compro-un-piso/guias/comprar-primera-vivienda-paso-a-paso/): El orden completo, de las primeras cuentas a las llaves.
 - [Cuánto dinero necesitas para comprar un piso](https://alexcantos16.github.io/me-compro-un-piso/guias/cuanto-dinero-necesitas-para-comprar-piso/): La cuenta entera en seis comunidades, y cuándo sale cada euro.
 - [Aval ICO y préstamo Tu Casa: qué son, si entras y qué te cuestan](https://alexcantos16.github.io/me-compro-un-piso/guias/aval-ico-primera-vivienda/): Límites de edad, ingresos y precio por comunidad, y la cuota al financiar el 100 %.
