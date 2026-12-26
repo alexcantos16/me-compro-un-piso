@@ -123,6 +123,7 @@ details summary{cursor:pointer;font-weight:600;padding:12px 0;min-height:44px}
 @media(max-width:620px){.sc{grid-template-columns:minmax(0,1fr)}.book .wrap{grid-template-columns:76px minmax(0,1fr)}.rule div{padding:10px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 .vuelve{padding:14px max(5vw,16px) 0;font-weight:600}.vuelve a{display:inline-block;padding:10px 0}.vuelve+main>header{padding-top:18px}.sig{margin-top:26px;border:2px solid var(--y);border-radius:18px;padding:clamp(18px,2.6vw,28px)}.sig p{margin:0 0 14px;max-width:66ch}.sig .btn{margin:0 8px 8px 0}
+.met{max-width:820px}.met h3{margin:26px 0 8px;font-size:20px}.met p,.met li{color:#d9d4c7}.met ul{padding-left:20px;margin:0}.met li{margin-bottom:8px}.tb{overflow-x:auto;margin:14px 0}.tb table{border-collapse:collapse;width:100%;font-size:16px}.tb caption{text-align:left;color:var(--mute);padding-bottom:8px}.tb th,.tb td{padding:9px 12px 9px 0;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}.tb th:first-child{text-align:left;white-space:normal}
 </style>
 </head>
 <body>
@@ -137,24 +138,24 @@ details summary{cursor:pointer;font-weight:600;padding:12px 0;min-height:44px}
   <div class="tool">
     <div class="mini" aria-hidden="true"><span>Tu techo</span><b id="techo2"></b></div>
     <form id="f" data-uso="calculadora" autocomplete="off">
-      <div class="fld"><label for="ing">Ingresos netos al mes en casa</label><div class="val"><input id="ing" inputmode="numeric" value="2.800"><span>€</span></div>
+      <div class="fld"><label for="ing">Ingresos netos al mes en casa</label><div class="val"><input type="text" id="ing" inputmode="numeric" value="2.800"><span>€</span></div>
         <input type="range" id="ing_r" min="800" max="8000" step="50" aria-label="Ingresos netos al mes"><small>Si compráis dos, sumad los dos sueldos.</small></div>
-      <div class="fld"><label for="deu">Otras deudas al mes</label><div class="val"><input id="deu" inputmode="numeric" value="0"><span>€</span></div>
+      <div class="fld"><label for="deu">Otras deudas al mes</label><div class="val"><input type="text" id="deu" inputmode="numeric" value="0"><span>€</span></div>
         <input type="range" id="deu_r" min="0" max="1500" step="10" aria-label="Otras deudas al mes"><small>Préstamo del coche, financiaciones… Si no tienes, 0.</small></div>
-      <div class="fld"><label for="aho">Ahorros para el piso</label><div class="val"><input id="aho" inputmode="numeric" value="60.000"><span>€</span></div>
+      <div class="fld"><label for="aho">Ahorros para el piso</label><div class="val"><input type="text" id="aho" inputmode="numeric" value="60.000"><span>€</span></div>
         <input type="range" id="aho_r" min="0" max="250000" step="1000" aria-label="Ahorros para el piso"><small>Sin contar el colchón para imprevistos.</small></div>
       <div class="fld"><label for="ca">¿Dónde compras?</label><select id="ca"></select></div>
       <div class="seg" role="radiogroup" aria-label="Tipo de vivienda">
         <input type="radio" name="tipo" id="t2" checked><label for="t2">Segunda mano</label>
         <input type="radio" name="tipo" id="t1"><label for="t1">Obra nueva</label></div>
-      <div class="fld"><label for="imp">Impuesto de la compra</label><div class="val"><input id="imp" inputmode="decimal" value="10"><span>%</span></div>
+      <div class="fld"><label for="imp">Impuesto de la compra</label><div class="val"><input type="text" id="imp" inputmode="decimal" value="10"><span>%</span></div>
         <small id="imph"></small><small id="impr"></small></div>
-      <div class="fld"><label for="anos">¿Cuántos años te ves viviendo ahí?</label><div class="val"><input id="anos" inputmode="numeric" value="7"><span>años</span></div>
+      <div class="fld"><label for="anos">¿Cuántos años te ves viviendo ahí?</label><div class="val"><input type="text" id="anos" inputmode="numeric" value="7"><span>años</span></div>
         <input type="range" id="anos_r" min="0" max="15" step="1" aria-label="Años que piensas quedarte"></div>
       <details><summary>Interés, plazo y aval ICO</summary>
-        <div class="fld"><label for="int">Interés</label><div class="val"><input id="int" inputmode="decimal" value="3"><span>%</span></div>
+        <div class="fld"><label for="int">Interés</label><div class="val"><input type="text" id="int" inputmode="decimal" value="3"><span>%</span></div>
           <input type="range" id="int_r" min="0.5" max="7" step="0.1" aria-label="Interés"></div>
-        <div class="fld"><label for="pla">Plazo</label><div class="val"><input id="pla" inputmode="numeric" value="30"><span>años</span></div>
+        <div class="fld"><label for="pla">Plazo</label><div class="val"><input type="text" id="pla" inputmode="numeric" value="30"><span>años</span></div>
           <input type="range" id="pla_r" min="10" max="40" step="1" aria-label="Plazo en años"></div>
         <label class="chk" for="ico"><input type="checkbox" id="ico">Tengo 35 años o menos, o menores a cargo</label></details>
     </form>
@@ -188,7 +189,7 @@ details summary{cursor:pointer;font-weight:600;padding:12px 0;min-height:44px}
       <p class="c">CONSERVE ESTE TICKET <span id="k8"></span> AÑOS</p></div>
     <div class="see">
       <h3>¿Ya le has echado el ojo a uno?</h3>
-      <div class="fld"><label for="ojo">Precio del anuncio</label><div class="val"><input id="ojo" inputmode="numeric" value="220.000"><span>€</span></div>
+      <div class="fld"><label for="ojo">Precio del anuncio</label><div class="val"><input type="text" id="ojo" inputmode="numeric" value="220.000"><span>€</span></div>
         <input type="range" id="ojo_r" min="50000" max="600000" step="1000" aria-label="Precio del piso que has visto"></div>
       <div class="big" id="ojoB"></div><p id="ojoT"></p><p id="ojoC"></p>
     </div>
@@ -208,6 +209,24 @@ details summary{cursor:pointer;font-weight:600;padding:12px 0;min-height:44px}
   <div class="copy"><button type="button" class="y" id="cp">Copiar mi resultado</button><span id="ok">Para mandárselo a tu pareja, o a tu cuñado.</span></div>
 </div></section>
 
+<section class="band" style="background:#181818"><div class="wrap met">
+  <h2>Qué calcula y qué no</h2>
+  <h3>Un ejemplo: 2.800 € al mes y 60.000 € ahorrados</h3>
+  <p>Pareja inventada, sin deudas, piso de segunda mano, hipoteca a 30 años al 3 %. El techo cambia casi 50.000 € según dónde compren, solo por el impuesto.</p>
+  <div class="tb" tabindex="0" role="region" aria-label="Techo de precio en seis territorios"><table><caption>Tipos generales de 2026, sin rebajas</caption><thead><tr><th scope="col">Dónde</th><th scope="col">Techo</th><th scope="col">Impuesto</th><th scope="col">De tu bolsillo</th><th scope="col">Cuota al mes</th></tr></thead><tbody><tr><th scope="row">Andalucía</th><td>212.000 €</td><td>14.840 €</td><td>59.740 €</td><td>715 €</td></tr><tr><th scope="row">Cataluña</th><td>191.000 €</td><td>19.100 €</td><td>59.800 €</td><td>644 €</td></tr><tr><th scope="row">Comunitat Valenciana</th><td>198.000 €</td><td>17.820 €</td><td>59.920 €</td><td>668 €</td></tr><tr><th scope="row">Galicia</th><td>205.000 €</td><td>16.400 €</td><td>59.900 €</td><td>691 €</td></tr><tr><th scope="row">Gipuzkoa</th><td>239.000 €</td><td>9.560 €</td><td>59.860 €</td><td>806 €</td></tr><tr><th scope="row">Madrid</th><td>221.000 €</td><td>13.260 €</td><td>59.960 €</td><td>745 €</td></tr></tbody></table></div>
+  <h3>Cómo sale tu techo</h3>
+  <ul><li><b>Por el sueldo:</b> el precio cuya cuota, sumada a tus otras deudas, no pasa del 30 % de lo que entra en casa, con una hipoteca del 80 % del precio.</li>
+  <li><b>Por los ahorros:</b> el precio en el que te llegan para el 20 % de entrada, el impuesto de tu comunidad y 2.500 € de papeleo.</li>
+  <li><b>Tu techo es el más bajo de los dos,</b> redondeado hacia abajo a miles de euros.</li></ul>
+  <h3>Qué no tiene en cuenta</h3>
+  <ul><li>Las rebajas del impuesto por edad, familia o vivienda habitual. Si te toca una, cambia el porcentaje a mano.</li>
+  <li>Que la tasación salga más baja que el precio, o que el Catastro valore el piso por encima. En los dos casos necesitas más dinero.</li>
+  <li>Muebles, reforma, comunidad, IBI y seguros. Tampoco tu colchón para imprevistos.</li>
+  <li>Los criterios de cada banco: estabilidad, edad, tipo de contrato. No es una aprobación.</li>
+  <li>Las subidas del interés, si eliges una hipoteca variable.</li></ul>
+  <p>¿Tienes ya dos ofertas sobre la mesa? <a href="../comparar-hipotecas/">Compáralas con los seguros y los gastos dentro</a>.</p>
+</div></section>
+
 <section class="band lista" id="lista" hidden><div class="wrap">
   <h2>¿Vas a ver alguno?</h2>
   <p>Llévate la lista de qué mirar antes de comprar un piso: la visita, las preguntas y los papeles. Dos páginas, gratis, a cambio de tu correo si te apetece dejarlo.</p>
@@ -225,7 +244,7 @@ details summary{cursor:pointer;font-weight:600;padding:12px 0;min-height:44px}
   <p>Es una estimación, no asesoramiento financiero ni fiscal. Usa tipos generales, sin rebajas. Notaría, registro, gestoría y tasación se calculan en 2.500 € orientativos. Los impuestos cambian: confirma el tuyo en la web de tu comunidad o en tu notaría antes de firmar. Lo que escribes no se envía a nadie.</p>
   <p id="fuente"></p>
   <p><b>El libro:</b> <a href="../ficha-del-libro/">Ficha y ediciones</a> · <a href="../libro-comprar-primera-vivienda/">Comparado con otras guías</a> · <a href="https://www.amazon.es/dp/B0HWGYTNNW">En papel, en Amazon</a> · <a href="https://www.amazon.es/dp/B0HWGVJGDY">En ebook, en Amazon</a></p>
-  <p><b>Gratis:</b> <a href="../guias/">Guías</a> · <a href="../calculadora/">Calculadora</a> · <a href="../impuestos-comprar-vivienda/">Impuestos por comunidad</a> · <a href="../calendario-comprar-piso/">Calendario de la compra</a> · <a href="../revisar-arras/">Revisor de arras</a></p>
+  <p><b>Gratis:</b> <a href="../guias/">Guías</a> · <a href="../calculadora/">Calculadora</a> · <a href="../impuestos-comprar-vivienda/">Impuestos por comunidad</a> · <a href="../comparar-hipotecas/">Comparar hipotecas</a> · <a href="../calendario-comprar-piso/">Calendario de la compra</a> · <a href="../revisar-arras/">Revisor de arras</a></p>
   <p><b>Quién hay detrás:</b> <a href="../autor/">El autor</a> · <a href="../prensa/">Prensa</a> · <a href="../privacidad/">Privacidad</a> · <a href="mailto:acantosbenedicto@gmail.com">acantosbenedicto@gmail.com</a></p></div></footer>
 
 <script>

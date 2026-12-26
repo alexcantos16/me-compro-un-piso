@@ -36,10 +36,10 @@
 <h2>Cómo se calcula el porcentaje de cada uno</h2>
 <p>Sumad lo que pone cada uno de su bolsillo y la parte de hipoteca que va a pagar. Dividid cada total entre la suma de los dos. Probadlo con vuestros números:</p>
 <div class="util" data-uso="reparto-pareja"><h3>Calculadora de reparto</h3>
-<label>Ahorros que pone A (€)<input id="a" inputmode="numeric" value="55000"></label>
-<label>Ahorros que pone B (€)<input id="b" inputmode="numeric" value="19400"></label>
-<label>Hipoteca que pedís (€)<input id="h" inputmode="numeric" value="192000"></label>
-<label>Parte de la cuota que pagará A (%)<input id="c" inputmode="numeric" value="50"></label>
+<label>Ahorros que pone A (€)<input type="text" id="a" inputmode="numeric" value="55000"></label>
+<label>Ahorros que pone B (€)<input type="text" id="b" inputmode="numeric" value="19400"></label>
+<label>Hipoteca que pedís (€)<input type="text" id="h" inputmode="numeric" value="192000"></label>
+<label>Parte de la cuota que pagará A (%)<input type="text" id="c" inputmode="numeric" value="50"></label>
 <div aria-live="polite"><div class="par"><div id="pa">56,7 %</div><div id="pb">43,3 %</div></div><p class="sal" id="tx">Si preferís ir al 50 %, A habría adelantado 17.800 € por B.</p></div>
 <p class="fine" style="margin:0">Los números no salen de tu pantalla. Es una orientación para hablarlo, no un cálculo legal ni fiscal.</p></div>
 <h2>El mismo piso, tres repartos</h2>
@@ -92,7 +92,7 @@ for(const i of['a','b','h','c'])$(i).addEventListener('input',f);f()}
 <footer class="band alt"><div class="wrap fine">
   <p>© 2026 Àlex Cantos i Benedicto. Guía divulgativa: no es asesoramiento legal, fiscal ni financiero. Comprueba los datos vigentes con tu banco, tu notaría o un profesional antes de decidir.</p>
   <p><b>El libro:</b> <a href="../../ficha-del-libro/">Ficha y ediciones</a> · <a href="../../libro-comprar-primera-vivienda/">Comparado con otras guías</a> · <a href="https://www.amazon.es/dp/B0HWGYTNNW">En papel, en Amazon</a> · <a href="https://www.amazon.es/dp/B0HWGVJGDY">En ebook, en Amazon</a></p>
-  <p><b>Gratis:</b> <a href="../../guias/">Guías</a> · <a href="../../calculadora/">Calculadora</a> · <a href="../../impuestos-comprar-vivienda/">Impuestos por comunidad</a> · <a href="../../calendario-comprar-piso/">Calendario de la compra</a> · <a href="../../revisar-arras/">Revisor de arras</a></p>
+  <p><b>Gratis:</b> <a href="../../guias/">Guías</a> · <a href="../../calculadora/">Calculadora</a> · <a href="../../impuestos-comprar-vivienda/">Impuestos por comunidad</a> · <a href="../../comparar-hipotecas/">Comparar hipotecas</a> · <a href="../../calendario-comprar-piso/">Calendario de la compra</a> · <a href="../../revisar-arras/">Revisor de arras</a></p>
   <p><b>Quién hay detrás:</b> <a href="../../autor/">El autor</a> · <a href="../../prensa/">Prensa</a> · <a href="../../privacidad/">Privacidad</a> · <a href="mailto:acantosbenedicto@gmail.com">acantosbenedicto@gmail.com</a></p></div></footer>
 <script src="../../medir.js" defer></script>
 </body>
