@@ -3,20 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Calculadora: cuánto piso te puedes permitir según tu sueldo y tus ahorros</title>
+<title>Calculadora: cuánto piso te puedes permitir con tu sueldo</title>
 <meta name="description" content="Calcula gratis tu precio máximo con la regla 30-30-5 y los impuestos de tu comunidad autónoma. Ves la entrada, los gastos y la cuota. Sin registro.">
 <link rel="canonical" href="https://alexcantos16.github.io/me-compro-un-piso/calculadora/">
-<meta property="og:title" content="Calculadora: cuánto piso te puedes permitir según tu sueldo y tus ahorros">
+<meta property="og:title" content="Calculadora: cuánto piso te puedes permitir con tu sueldo">
 <meta property="og:description" content="Calcula gratis tu precio máximo con la regla 30-30-5 y los impuestos de tu comunidad autónoma. Ves la entrada, los gastos y la cuota. Sin registro.">
 <meta property="og:url" content="https://alexcantos16.github.io/me-compro-un-piso/calculadora/">
+<meta property="og:site_name" content="Me compro un piso">
 <meta property="og:image" content="https://alexcantos16.github.io/me-compro-un-piso/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Portada del libro «Me compro un piso (y no muero en el intento)», de Àlex Cantos i Benedicto">
 <meta property="og:locale" content="es_ES">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1e1e1e">
 <link rel="icon" href="../icono.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../icono-180.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora: cuánto piso te puedes permitir", "url": "https://alexcantos16.github.io/me-compro-un-piso/calculadora/", "description": "Calcula gratis tu precio máximo con la regla 30-30-5 y los impuestos de tu comunidad autónoma. Ves la entrada, los gastos y la cuota. Sin registro.", "inLanguage": "es", "applicationCategory": "FinanceApplication", "operatingSystem": "Cualquiera", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "author": {"@type": "Person", "@id": "https://alexcantos16.github.io/me-compro-un-piso/#autor", "name": "Àlex Cantos i Benedicto", "url": "https://alexcantos16.github.io/me-compro-un-piso/#autor"}, "dateModified": "2026-12-25"}</script>
+<link rel="preload" href="../fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/fira-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Calculadora: cuánto piso te puedes permitir", "url": "https://alexcantos16.github.io/me-compro-un-piso/calculadora/", "description": "Calcula gratis tu precio máximo con la regla 30-30-5 y los impuestos de tu comunidad autónoma. Ves la entrada, los gastos y la cuota. Sin registro.", "inLanguage": "es", "applicationCategory": "FinanceApplication", "operatingSystem": "Cualquiera", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "author": {"@type": "Person", "@id": "https://alexcantos16.github.io/me-compro-un-piso/#autor", "name": "Àlex Cantos i Benedicto", "url": "https://alexcantos16.github.io/me-compro-un-piso/autor/"}, "dateModified": "2026-12-25", "isPartOf": {"@type": "WebSite", "@id": "https://alexcantos16.github.io/me-compro-un-piso/#web", "name": "Me compro un piso", "url": "https://alexcantos16.github.io/me-compro-un-piso/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Me compro un piso", "item": "https://alexcantos16.github.io/me-compro-un-piso/"}, {"@type": "ListItem", "position": 2, "name": "Guías y herramientas", "item": "https://alexcantos16.github.io/me-compro-un-piso/guias/"}, {"@type": "ListItem", "position": 3, "name": "Calculadora", "item": "https://alexcantos16.github.io/me-compro-un-piso/calculadora/"}]}]}</script>
 <style>
 @font-face{font-family:"Anton";src:url(../fonts/anton-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:"Crimson Text";src:url(../fonts/crimson-text-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
@@ -27,9 +33,12 @@
 @font-face{font-family:"Courier Prime";src:url(../fonts/courier-prime-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:"Courier Prime";src:url(../fonts/courier-prime-latin-700-normal.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
 
+/* Letras de reserva con las medidas de las definitivas: el texto no salta al cargar */
+@font-face{font-family:"Anton R";src:local("Arial"),local("Liberation Sans"),local("Roboto");size-adjust:70.4%;ascent-override:167%;descent-override:46.7%;line-gap-override:0%}
+@font-face{font-family:"Fira R";src:local("Arial"),local("Liberation Sans"),local("Roboto");size-adjust:101.5%;ascent-override:92.2%;descent-override:26.1%;line-gap-override:0%}
 :root{color-scheme:dark;--bg:#1f1f1f;--ink:#faf5e8;--y:#f7c92e;--mute:#b3aea2;--line:#4a4a46;--card:#2a2a28;--red:#e5412d;--paper:#fbf7ea;--k:#1f1f1f}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Fira Sans",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Fira Sans","Fira R",system-ui,sans-serif;overflow-x:clip}
 h1,h2,.an{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;line-height:1.05;margin:0}
 h1{font-size:clamp(34px,6vw,52px);text-transform:uppercase}
 h2{font-size:clamp(28px,4.4vw,44px);text-transform:uppercase}
@@ -38,7 +47,7 @@ a{color:var(--y)}
 .band{padding-block:clamp(26px,4vw,56px);padding-inline:max(5vw,16px)}
 .wrap{max-width:1200px;margin:0 auto}
 .lead{color:var(--mute);max-width:62ch;margin:8px 0 0}
-button,.btn{font:700 16px "Fira Sans",sans-serif;cursor:pointer;min-height:44px;border-radius:999px;border:2px solid var(--line);background:none;color:var(--ink);padding:9px 18px;text-decoration:none;display:inline-block}
+button,.btn{font:700 16px "Fira Sans","Fira R",sans-serif;cursor:pointer;min-height:44px;border-radius:999px;border:2px solid var(--line);background:none;color:var(--ink);padding:9px 18px;text-decoration:none;display:inline-block}
 button:hover{border-color:var(--y)}
 .btn.y,button.y{background:var(--y);color:var(--k);border-color:var(--y)}
 .btn.k{background:var(--k);color:var(--y);border-color:var(--k);font-size:18px;padding:13px 26px}
@@ -52,7 +61,7 @@ form{display:grid;gap:4px;background:var(--card);border-radius:18px;padding:clam
 .fld small{grid-column:1/-1;color:var(--mute);font-size:14px;line-height:1.4}
 .val{display:flex;align-items:baseline;gap:4px;border-bottom:2px solid var(--line)}
 .val:focus-within{border-color:var(--y)}
-.val input{width:5.2em;background:none;border:0;color:var(--y);font:400 26px Anton,Impact,sans-serif;text-align:right;padding:2px 0;outline:none}
+.val input{width:5.2em;background:none;border:0;color:var(--y);font:400 26px Anton,"Anton R",Impact,sans-serif;text-align:right;padding:2px 0;outline:none}
 .val span{color:var(--mute);font-size:14px}
 input[type=range]{grid-column:1/-1;-webkit-appearance:none;appearance:none;width:100%;height:36px;background:none;margin:0;cursor:pointer}
 input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:linear-gradient(to right,var(--y) var(--p,50%),var(--line) var(--p,50%))}
@@ -60,7 +69,7 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;heigh
 input[type=range]::-moz-range-track{height:8px;border-radius:4px;background:var(--line)}
 input[type=range]::-moz-range-progress{height:8px;border-radius:4px;background:var(--y)}
 input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--y);border:5px solid var(--k);box-shadow:0 0 0 2px var(--y)}
-select{width:100%;grid-column:1/-1;min-height:48px;font:600 17px "Fira Sans",sans-serif;background:var(--k);color:var(--y);border:2px solid var(--line);border-radius:12px;padding:8px 12px}
+select{width:100%;grid-column:1/-1;min-height:48px;font:600 17px "Fira Sans","Fira R",sans-serif;background:var(--k);color:var(--y);border:2px solid var(--line);border-radius:12px;padding:8px 12px}
 .seg{display:grid;grid-template-columns:1fr 1fr;background:var(--k);border-radius:12px;padding:4px;gap:4px;margin:6px 0}
 .seg input{position:absolute;opacity:0}
 .seg label{text-align:center;padding:10px 6px;border-radius:9px;cursor:pointer;font-weight:600}
@@ -75,7 +84,7 @@ details summary{cursor:pointer;font-weight:600;padding:12px 0;min-height:44px}
 .ins{margin:0;font-weight:600;font-size:17px;max-width:48ch}
 .rule{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:20px}
 .rule div{background:var(--k);color:var(--ink);border-radius:14px;padding:12px 14px}
-.rule b{font:400 clamp(24px,3.4vw,38px) Anton,Impact,sans-serif;display:block;line-height:1.1}
+.rule b{font:400 clamp(24px,3.4vw,38px) Anton,"Anton R",Impact,sans-serif;display:block;line-height:1.1}
 .rule span{font-size:14px;line-height:1.35;display:block}
 .rule .ok b{color:var(--y)}.rule .no{background:var(--red);color:#fff}
 .duel{display:grid;gap:12px;margin-top:20px}
@@ -94,11 +103,11 @@ details summary{cursor:pointer;font-weight:600;padding:12px 0;min-height:44px}
 .ln{display:flex;gap:8px;align-items:baseline}.ln span:first-child{flex:1}.ln span:last-child{white-space:nowrap;font-weight:700}
 .ln.tot{font-size:18px;font-weight:700}.ln.tot span:last-child{background:var(--y);padding:0 6px}
 .see{background:var(--card);border-radius:18px;padding:clamp(18px,2.6vw,28px)}
-.see .big{font:400 clamp(28px,4vw,44px) Anton,Impact,sans-serif;line-height:1.1;color:var(--y);margin:12px 0 6px}
+.see .big{font:400 clamp(28px,4vw,44px) Anton,"Anton R",Impact,sans-serif;line-height:1.1;color:var(--y);margin:12px 0 6px}
 .see p{margin:0 0 8px}
 .sc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px}
 .sc div{background:var(--card);border-radius:14px;padding:14px 16px;border:2px solid transparent}.sc div.now{border-color:var(--y)}
-.sc b{font:400 clamp(22px,3.2vw,32px) Anton,Impact,sans-serif;display:block}.sc span{color:var(--mute);font-size:14px;display:block}
+.sc b{font:400 clamp(22px,3.2vw,32px) Anton,"Anton R",Impact,sans-serif;display:block}.sc span{color:var(--mute);font-size:14px;display:block}
 .notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:16px}
 .note{border:2px solid var(--line);border-radius:16px;padding:18px 20px}.note p{margin:0;color:#d9d4c7}
 .copy{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
@@ -110,7 +119,7 @@ details summary{cursor:pointer;font-weight:600;padding:12px 0;min-height:44px}
 .book p{max-width:60ch;margin:0 0 8px;color:#d9d4c7}
 @media(max-width:880px){
 .tool,.two{grid-template-columns:minmax(0,1fr)}.res{position:static}
-.mini{display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:5;background:var(--y);color:var(--k);border-radius:0 0 14px 14px;padding:8px 16px;font-weight:700;box-shadow:0 8px 20px rgba(0,0,0,.4)}.mini b{font:400 28px Anton,Impact,sans-serif}}
+.mini{display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:5;background:var(--y);color:var(--k);border-radius:0 0 14px 14px;padding:8px 16px;font-weight:700;box-shadow:0 8px 20px rgba(0,0,0,.4)}.mini b{font:400 28px Anton,"Anton R",Impact,sans-serif}}
 @media(max-width:620px){.sc{grid-template-columns:minmax(0,1fr)}.book .wrap{grid-template-columns:76px minmax(0,1fr)}.rule div{padding:10px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 .vuelve{padding:14px max(5vw,16px) 0;font-weight:600}.vuelve a{display:inline-block;padding:10px 0}.vuelve+main>header{padding-top:18px}.sig{margin-top:26px;border:2px solid var(--y);border-radius:18px;padding:clamp(18px,2.6vw,28px)}.sig p{margin:0 0 14px;max-width:66ch}.sig .btn{margin:0 8px 8px 0}
@@ -213,8 +222,11 @@ details summary{cursor:pointer;font-weight:600;padding:12px 0;min-height:44px}
 </div></section>
 </main>
 <footer class="band"><div class="wrap fine">
-  <p>Es una estimación, no asesoramiento financiero ni fiscal. Usa tipos generales, sin rebajas. Notaría, registro, gestoría y tasación se calculan en 2.500 € orientativos. Los impuestos cambian: confirma el tuyo en la web de tu comunidad o en tu notaría antes de firmar. Lo que escribes no se envía a nadie. <a href="../privacidad/">Privacidad</a></p>
-  <p id="fuente"></p></div></footer>
+  <p>Es una estimación, no asesoramiento financiero ni fiscal. Usa tipos generales, sin rebajas. Notaría, registro, gestoría y tasación se calculan en 2.500 € orientativos. Los impuestos cambian: confirma el tuyo en la web de tu comunidad o en tu notaría antes de firmar. Lo que escribes no se envía a nadie.</p>
+  <p id="fuente"></p>
+  <p><b>El libro:</b> <a href="../ficha-del-libro/">Ficha y ediciones</a> · <a href="../libro-comprar-primera-vivienda/">Comparado con otras guías</a> · <a href="https://www.amazon.es/dp/B0HWGYTNNW">En papel, en Amazon</a> · <a href="https://www.amazon.es/dp/B0HWGVJGDY">En ebook, en Amazon</a></p>
+  <p><b>Gratis:</b> <a href="../guias/">Guías</a> · <a href="../calculadora/">Calculadora</a> · <a href="../impuestos-comprar-vivienda/">Impuestos por comunidad</a> · <a href="../calendario-comprar-piso/">Calendario de la compra</a> · <a href="../revisar-arras/">Revisor de arras</a></p>
+  <p><b>Quién hay detrás:</b> <a href="../autor/">El autor</a> · <a href="../prensa/">Prensa</a> · <a href="../privacidad/">Privacidad</a> · <a href="mailto:acantosbenedicto@gmail.com">acantosbenedicto@gmail.com</a></p></div></footer>
 
 <script>
 {
