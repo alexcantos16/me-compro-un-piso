@@ -1,0 +1,43 @@
+name: Comprobar enlaces externos
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 1 * *"
+permissions:
+  contents: read
+jobs:
+  enlaces:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pedir cada enlace una vez
+        run: |
+          cat > /tmp/e.py <<'P'
+          import glob, html, re, ssl, urllib.request, urllib.error
+          from concurrent.futures import ThreadPoolExecutor
+          enlaces = {}
+          for f in glob.glob('**/*.html', recursive=True):
+              for u in re.findall(r'<a [^>]*href="(https?://[^"]+)"', open(f).read()):
+                  u = html.unescape(u).split('#')[0]
+                  if 'alexcantos16.github.io' not in u:
+                      enlaces.setdefault(u, set()).add(f)
+          def pide(u):
+              p = urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36', 'Accept-Language': 'es'})
+              for intento in range(2):
+                  try:
+                      r = urllib.request.urlopen(p, timeout=25)
+                      return str(r.status), r.geturl()
+                  except urllib.error.HTTPError as e:
+                      return str(e.code), ''
+                  except Exception as e:
+                      fallo = type(e).__name__ + ' ' + str(e)[:80]
+              return fallo, ''
+          with ThreadPoolExecutor(8) as x:
+              res = list(zip(enlaces, x.map(pide, enlaces)))
+          print(len(res), 'enlaces;', sum(r[0] == '200' for _, r in res), 'responden 200')
+          for u, (c, fin) in sorted(res, key=lambda x: x[1][0]):
+              if c != '200' or fin.split('#')[0].rstrip('/') != u.rstrip('/'):
+                  print(c, '|', u, '|', fin, '|', ', '.join(sorted(enlaces[u])))
+          P
+          python3 /tmp/e.py
