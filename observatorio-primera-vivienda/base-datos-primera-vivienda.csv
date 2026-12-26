@@ -511,19 +511,10 @@ codigo_ine,territorio,indicador,valor,unidad,periodo,clase,precio_vivienda,tipo_
 05,Canarias,anos_de_ahorro,11.01,años,2026,cálculo propio,150000,segunda mano,Una persona de 41 a 44 años,PROPIO
 05,Canarias,cuota_mensual,570.93,EUR/mes,2026,cálculo propio,150000,segunda mano,Una persona de 41 a 44 años,PROPIO
 05,Canarias,cuota_sobre_bruto,28.3,%,2026,cálculo propio,150000,segunda mano,Una persona de 41 a 44 años,PROPIO
-05,Canarias,impuesto,6000,EUR,2026,cálculo propio con tipos oficiales,150000,obra nueva,Una persona de 30 a 34 años,HAC
-05,Canarias,ahorro_necesario,38500,EUR,2026,cálculo propio,150000,obra nueva,Una persona de 30 a 34 años,PROPIO
-05,Canarias,anos_de_ahorro,12.48,años,2026,cálculo propio,150000,obra nueva,Una persona de 30 a 34 años,PROPIO
 05,Canarias,cuota_mensual,570.93,EUR/mes,2026,cálculo propio,150000,obra nueva,Una persona de 30 a 34 años,PROPIO
 05,Canarias,cuota_sobre_bruto,33.3,%,2026,cálculo propio,150000,obra nueva,Una persona de 30 a 34 años,PROPIO
-05,Canarias,impuesto,6000,EUR,2026,cálculo propio con tipos oficiales,150000,obra nueva,"Una pareja, los dos de 30 a 34 años",HAC
-05,Canarias,ahorro_necesario,38500,EUR,2026,cálculo propio,150000,obra nueva,"Una pareja, los dos de 30 a 34 años",PROPIO
-05,Canarias,anos_de_ahorro,6.24,años,2026,cálculo propio,150000,obra nueva,"Una pareja, los dos de 30 a 34 años",PROPIO
 05,Canarias,cuota_mensual,570.93,EUR/mes,2026,cálculo propio,150000,obra nueva,"Una pareja, los dos de 30 a 34 años",PROPIO
 05,Canarias,cuota_sobre_bruto,16.65,%,2026,cálculo propio,150000,obra nueva,"Una pareja, los dos de 30 a 34 años",PROPIO
-05,Canarias,impuesto,9000,EUR,2026,cálculo propio con tipos oficiales,150000,obra nueva,Una persona de 41 a 44 años,HAC
-05,Canarias,ahorro_necesario,41500,EUR,2026,cálculo propio,150000,obra nueva,Una persona de 41 a 44 años,PROPIO
-05,Canarias,anos_de_ahorro,11.43,años,2026,cálculo propio,150000,obra nueva,Una persona de 41 a 44 años,PROPIO
 05,Canarias,cuota_mensual,570.93,EUR/mes,2026,cálculo propio,150000,obra nueva,Una persona de 41 a 44 años,PROPIO
 05,Canarias,cuota_sobre_bruto,28.3,%,2026,cálculo propio,150000,obra nueva,Una persona de 41 a 44 años,PROPIO
 05,Canarias,impuesto,8000,EUR,2026,cálculo propio con tipos oficiales,200000,segunda mano,Una persona de 30 a 34 años,HAC
@@ -541,19 +532,10 @@ codigo_ine,territorio,indicador,valor,unidad,periodo,clase,precio_vivienda,tipo_
 05,Canarias,anos_de_ahorro,14.46,años,2026,cálculo propio,200000,segunda mano,Una persona de 41 a 44 años,PROPIO
 05,Canarias,cuota_mensual,761.24,EUR/mes,2026,cálculo propio,200000,segunda mano,Una persona de 41 a 44 años,PROPIO
 05,Canarias,cuota_sobre_bruto,37.73,%,2026,cálculo propio,200000,segunda mano,Una persona de 41 a 44 años,PROPIO
-05,Canarias,impuesto,8000,EUR,2026,cálculo propio con tipos oficiales,200000,obra nueva,Una persona de 30 a 34 años,HAC
-05,Canarias,ahorro_necesario,50500,EUR,2026,cálculo propio,200000,obra nueva,Una persona de 30 a 34 años,PROPIO
-05,Canarias,anos_de_ahorro,16.36,años,2026,cálculo propio,200000,obra nueva,Una persona de 30 a 34 años,PROPIO
 05,Canarias,cuota_mensual,761.24,EUR/mes,2026,cálculo propio,200000,obra nueva,Una persona de 30 a 34 años,PROPIO
 05,Canarias,cuota_sobre_bruto,44.4,%,2026,cálculo propio,200000,obra nueva,Una persona de 30 a 34 años,PROPIO
-05,Canarias,impuesto,8000,EUR,2026,cálculo propio con tipos oficiales,200000,obra nueva,"Una pareja, los dos de 30 a 34 años",HAC
-05,Canarias,ahorro_necesario,50500,EUR,2026,cálculo propio,200000,obra nueva,"Una pareja, los dos de 30 a 34 años",PROPIO
-05,Canarias,anos_de_ahorro,8.18,años,2026,cálculo propio,200000,obra nueva,"Una pareja, los dos de 30 a 34 años",PROPIO
 05,Canarias,cuota_mensual,761.24,EUR/mes,2026,cálculo propio,200000,obra nueva,"Una pareja, los dos de 30 a 34 años",PROPIO
 05,Canarias,cuota_sobre_bruto,22.2,%,2026,cálculo propio,200000,obra nueva,"Una pareja, los dos de 30 a 34 años",PROPIO
-05,Canarias,impuesto,12000,EUR,2026,cálculo propio con tipos oficiales,200000,obra nueva,Una persona de 41 a 44 años,HAC
-05,Canarias,ahorro_necesario,54500,EUR,2026,cálculo propio,200000,obra nueva,Una persona de 41 a 44 años,PROPIO
-05,Canarias,anos_de_ahorro,15.01,años,2026,cálculo propio,200000,obra nueva,Una persona de 41 a 44 años,PROPIO
 05,Canarias,cuota_mensual,761.24,EUR/mes,2026,cálculo propio,200000,obra nueva,Una persona de 41 a 44 años,PROPIO
 05,Canarias,cuota_sobre_bruto,37.73,%,2026,cálculo propio,200000,obra nueva,Una persona de 41 a 44 años,PROPIO
 05,Canarias,impuesto,16250,EUR,2026,cálculo propio con tipos oficiales,250000,segunda mano,Una persona de 30 a 34 años,HAC
@@ -571,19 +553,10 @@ codigo_ine,territorio,indicador,valor,unidad,periodo,clase,precio_vivienda,tipo_
 05,Canarias,anos_de_ahorro,18.93,años,2026,cálculo propio,250000,segunda mano,Una persona de 41 a 44 años,PROPIO
 05,Canarias,cuota_mensual,951.55,EUR/mes,2026,cálculo propio,250000,segunda mano,Una persona de 41 a 44 años,PROPIO
 05,Canarias,cuota_sobre_bruto,47.16,%,2026,cálculo propio,250000,segunda mano,Una persona de 41 a 44 años,PROPIO
-05,Canarias,impuesto,20000,EUR,2026,cálculo propio con tipos oficiales,250000,obra nueva,Una persona de 30 a 34 años,HAC
-05,Canarias,ahorro_necesario,72500,EUR,2026,cálculo propio,250000,obra nueva,Una persona de 30 a 34 años,PROPIO
-05,Canarias,anos_de_ahorro,23.49,años,2026,cálculo propio,250000,obra nueva,Una persona de 30 a 34 años,PROPIO
 05,Canarias,cuota_mensual,951.55,EUR/mes,2026,cálculo propio,250000,obra nueva,Una persona de 30 a 34 años,PROPIO
 05,Canarias,cuota_sobre_bruto,55.5,%,2026,cálculo propio,250000,obra nueva,Una persona de 30 a 34 años,PROPIO
-05,Canarias,impuesto,20000,EUR,2026,cálculo propio con tipos oficiales,250000,obra nueva,"Una pareja, los dos de 30 a 34 años",HAC
-05,Canarias,ahorro_necesario,72500,EUR,2026,cálculo propio,250000,obra nueva,"Una pareja, los dos de 30 a 34 años",PROPIO
-05,Canarias,anos_de_ahorro,11.75,años,2026,cálculo propio,250000,obra nueva,"Una pareja, los dos de 30 a 34 años",PROPIO
 05,Canarias,cuota_mensual,951.55,EUR/mes,2026,cálculo propio,250000,obra nueva,"Una pareja, los dos de 30 a 34 años",PROPIO
 05,Canarias,cuota_sobre_bruto,27.75,%,2026,cálculo propio,250000,obra nueva,"Una pareja, los dos de 30 a 34 años",PROPIO
-05,Canarias,impuesto,20000,EUR,2026,cálculo propio con tipos oficiales,250000,obra nueva,Una persona de 41 a 44 años,HAC
-05,Canarias,ahorro_necesario,72500,EUR,2026,cálculo propio,250000,obra nueva,Una persona de 41 a 44 años,PROPIO
-05,Canarias,anos_de_ahorro,19.96,años,2026,cálculo propio,250000,obra nueva,Una persona de 41 a 44 años,PROPIO
 05,Canarias,cuota_mensual,951.55,EUR/mes,2026,cálculo propio,250000,obra nueva,Una persona de 41 a 44 años,PROPIO
 05,Canarias,cuota_sobre_bruto,47.16,%,2026,cálculo propio,250000,obra nueva,Una persona de 41 a 44 años,PROPIO
 06,Cantabria,impuesto,6000,EUR,2026,cálculo propio con tipos oficiales,150000,segunda mano,Una persona de 30 a 34 años,HAC
