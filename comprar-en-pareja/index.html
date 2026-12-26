@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comprar piso en pareja: simulador de aportaciones y reparto</title>
+<meta name="description" content="Calcula qué pone cada uno, qué porcentaje le toca, cuánto pagáis al mes y qué se lleva cada parte si vendéis el piso. Gratis y sin registro.">
+<link rel="canonical" href="https://alexcantos16.github.io/me-compro-un-piso/comprar-en-pareja/">
+<meta property="og:title" content="Comprar piso en pareja: simulador de aportaciones y reparto">
+<meta property="og:description" content="Calcula qué pone cada uno, qué porcentaje le toca, cuánto pagáis al mes y qué se lleva cada parte si vendéis el piso. Gratis y sin registro.">
+<meta property="og:url" content="https://alexcantos16.github.io/me-compro-un-piso/comprar-en-pareja/">
+<meta property="og:site_name" content="Me compro un piso">
+<meta property="og:image" content="https://alexcantos16.github.io/me-compro-un-piso/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Portada del libro «Me compro un piso (y no muero en el intento)», de Àlex Cantos i Benedicto">
+<meta property="og:locale" content="es_ES">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1e1e1e">
+<link rel="icon" href="../icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../icono-180.png">
+<link rel="preload" href="../fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/fira-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../estilo.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Comprar en pareja: qué pone cada uno y qué se lleva si vendéis", "url": "https://alexcantos16.github.io/me-compro-un-piso/comprar-en-pareja/", "description": "Calcula qué pone cada uno, qué porcentaje le toca, cuánto pagáis al mes y qué se lleva cada parte si vendéis el piso. Gratis y sin registro.", "inLanguage": "es", "isAccessibleForFree": true, "author": {"@type": "Person", "@id": "https://alexcantos16.github.io/me-compro-un-piso/#autor", "name": "Àlex Cantos i Benedicto", "url": "https://alexcantos16.github.io/me-compro-un-piso/autor/"}, "isPartOf": {"@type": "WebSite", "@id": "https://alexcantos16.github.io/me-compro-un-piso/#web", "name": "Me compro un piso", "url": "https://alexcantos16.github.io/me-compro-un-piso/"}, "dateModified": "2026-12-26", "applicationCategory": "FinanceApplication", "operatingSystem": "Cualquiera", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Me compro un piso", "item": "https://alexcantos16.github.io/me-compro-un-piso/"}, {"@type": "ListItem", "position": 2, "name": "Guías y herramientas", "item": "https://alexcantos16.github.io/me-compro-un-piso/guias/"}, {"@type": "ListItem", "position": 3, "name": "Comprar en pareja", "item": "https://alexcantos16.github.io/me-compro-un-piso/comprar-en-pareja/"}]}]}</script>
+<style>.hoja .util h2.sep{margin-top:28px}#gana{font:400 clamp(26px,5vw,36px)/1.15 Anton,"Anton R",Impact,sans-serif;text-transform:uppercase;margin:0 0 8px}.util .tabla th,.util .tabla td{color:var(--ink);border-color:var(--line)}.util .tabla tr.tot th,.util .tabla tr.tot td{border-bottom:3px solid var(--y);font-weight:700}.util details{margin:14px 0}.util details summary{padding:10px 0;cursor:pointer}.util #avi{margin:14px 0}@media(max-width:480px){.tabla th,.tabla td{font-size:15px;padding-right:8px}.hoja>.wrap>.tabla th,.hoja>.wrap>.tabla td{font-size:14px;padding-right:6px}.tabla thead .n{white-space:normal}}</style>
+</head>
+<body>
+<nav aria-label="Principal"><a class="an" href="../">Me compro un piso</a>
+  <div><a href="../#traductor">Traductor</a><a href="../calculadora/">Calculadora</a><a href="../guias/">Guías</a><a href="../blog/">Blog</a><a href="../ficha-del-libro/">El libro</a><a href="../autor/">El autor</a></div>
+  <a class="btn y" href="../#comprar">Conseguirlo</a></nav>
+<main>
+<header class="cab"><div class="wrap"><p class="miga"><a href="../">Me compro un piso</a> / <a href="../guias/">Guías y herramientas</a></p><h1>Comprar en pareja: qué pone cada uno y qué se lleva si vendéis</h1><p class="firma">Por <a href="../autor/">Àlex Cantos i Benedicto</a>. Revisado el <time datetime="2026-12-26">26 de diciembre de 2026</time>.</p></div></header>
+<article class="band hoja"><div class="wrap">
+<div class="corta"><b class="t">Respuesta corta</b><p>Si uno pone más, hay dos formas de que conste: un porcentaje de propiedad que lo refleje, o ir al 50 % y dejar escrito que hay que compensar la diferencia. No dan el mismo dinero si vendéis.</p><p>Aquí ves las dos con vuestros números, y qué pasa si firmáis a medias sin escribir nada.</p></div>
+<div class="util" data-uso="comprar-en-pareja"><h2>El piso</h2>
+<p class="fine">Lo que veis es un ejemplo inventado. Cambiadlo por lo vuestro.</p>
+<label for="pr">Precio del piso (€)<input type="text" id="pr" inputmode="decimal" value="240.000" autocomplete="off"></label>
+<label for="ca">Dónde<select id="ca"><option value="0">Andalucía</option><option value="1">Aragón</option><option value="2">Asturias</option><option value="3">Illes Balears</option><option value="4">Canarias</option><option value="5">Cantabria</option><option value="6">Castilla y León</option><option value="7">Castilla-La Mancha</option><option value="8" selected>Cataluña</option><option value="9">Ceuta</option><option value="10">Comunitat Valenciana</option><option value="11">Extremadura</option><option value="12">Galicia</option><option value="13">La Rioja</option><option value="14">Madrid</option><option value="15">Melilla</option><option value="16">Murcia</option><option value="17">Navarra</option><option value="18">País Vasco: Álava</option><option value="19">País Vasco: Bizkaia</option><option value="20">País Vasco: Gipuzkoa</option></select></label>
+<label for="nu">Es obra nueva<input type="checkbox" id="nu"></label>
+<h2 class="sep">Lo que pone cada uno</h2>
+<label for="aa">Ahorros que pone A (€)<input type="text" id="aa" inputmode="decimal" value="55.000" autocomplete="off"></label>
+<label for="ab">Ahorros que pone B (€)<input type="text" id="ab" inputmode="decimal" value="19.500" autocomplete="off"></label>
+<label for="qa">Parte de la cuota que pagará A (%)<input type="text" id="qa" inputmode="decimal" value="50" autocomplete="off"></label>
+<label for="sa">Propiedad de A que queréis estudiar (%)<input type="text" id="sa" inputmode="decimal" value="50" autocomplete="off"></label>
+<details><summary>Sueldos, gastos e hipoteca</summary>
+<label for="na">Sueldo neto al mes de A (€)<input type="text" id="na" inputmode="decimal" value="2.000" autocomplete="off"></label>
+<label for="nb">Sueldo neto al mes de B (€)<input type="text" id="nb" inputmode="decimal" value="1.600" autocomplete="off"></label>
+<label for="ga">Comunidad, IBI y seguro, al mes (€)<input type="text" id="ga" inputmode="decimal" value="150" autocomplete="off"></label>
+<label for="ti">Interés de la hipoteca (%)<input type="text" id="ti" inputmode="decimal" value="3" autocomplete="off"></label>
+<label for="pl">Plazo (años)<input type="text" id="pl" inputmode="decimal" value="30" autocomplete="off"></label>
+<label for="mi">Vuestro tipo de impuesto, si os toca una rebaja (%)<input type="text" id="mi" inputmode="decimal" value="" autocomplete="off"></label>
+</details>
+<div aria-live="polite"><div id="res" class="justo"><p id="gana"></p><p id="exp"></p></div></div>
+<div class="tabla" tabindex="0" role="region" aria-label="Lo que paga cada uno"><table><thead><tr><th scope="col">Qué pone</th><th scope="col" class="n">A</th><th scope="col" class="n">B</th></tr></thead><tbody id="tb"></tbody></table></div>
+<ul id="avi"></ul>
+<h2 class="sep">¿Y si vendéis?</h2>
+<label for="an">Dentro de cuántos años<input type="text" id="an" inputmode="decimal" value="8" autocomplete="off"></label>
+<label for="ve">Precio de venta (€)<input type="text" id="ve" inputmode="decimal" value="280.000" autocomplete="off"></label>
+<label for="gv">Gastos e impuestos de vender (€)<input type="text" id="gv" inputmode="decimal" value="8.000" autocomplete="off"></label>
+<p id="ven"></p>
+<div class="tabla" tabindex="0" role="region" aria-label="Lo que se lleva cada uno al vender"><table><thead><tr><th scope="col">Qué firmasteis</th><th scope="col" class="n">A</th><th scope="col" class="n">B</th></tr></thead><tbody id="tv"></tbody></table></div>
+<p class="fine" id="nota"></p>
+<div class="cta noimp"><button type="button" class="btn y" id="cp">Copiar resumen</button><button type="button" id="im">Imprimir o PDF</button></div><p class="fine" id="ok" role="status"></p>
+<p class="fine">Lo que escribes no se envía ni se guarda.</p></div>
+<p class="alhilo noimp"><b>En el libro:</b> el capítulo 11 trata las cuatro conversaciones que conviene tener antes de firmar, y el papel trae una plantilla para el acuerdo.<span><a href="../ficha-del-libro/#indice">Ver el índice</a> · <a class="az" href="https://www.amazon.es/dp/B0HWGYTNNW">Verlo en Amazon</a></span></p>
+<h2>Un ejemplo: A pone 55.000 € y B, 19.500 €</h2>
+<p>Un piso de segunda mano de 240.000 € en Cataluña. Con el impuesto y 2.500 € de papeleo son 266.500 €. Pedís 192.000 € de hipoteca y pagáis la cuota a medias. Contando su mitad de la hipoteca, A pondrá 151.000 € y B, 115.500 €: un 56,7 % y un 43,3 %.</p>
+<p>Vendéis a los ocho años, con 8.000 € de gastos. Esto es lo que se lleva A:</p>
+<div class="tabla" tabindex="0" role="region" aria-label="Lo que se lleva A según lo que se firmó"><table><thead><tr><th scope="col">Precio de venta</th><th scope="col" class="n">Queda</th><th scope="col" class="n">A medias</th><th scope="col" class="n">Por porcentaje</th><th scope="col" class="n">Con devolución</th></tr></thead><tbody><tr><th scope="row">240.000 €</th><td class="n">75.698 €</td><td class="n">37.849 €</td><td class="n">42.891 €</td><td class="n">55.599 €</td></tr><tr><th scope="row">280.000 €</th><td class="n">115.698 €</td><td class="n">57.849 €</td><td class="n">65.555 €</td><td class="n">75.599 €</td></tr><tr><th scope="row">340.000 €</th><td class="n">175.698 €</td><td class="n">87.849 €</td><td class="n">99.551 €</td><td class="n">105.599 €</td></tr></tbody></table></div>
+<p>«Queda» es lo que sobra tras cancelar la hipoteca y pagar los gastos. Firmar a medias sin escribir nada le cuesta a A 17.750 € en los tres casos. Es justo la mitad de la diferencia entre lo que puso cada uno.</p>
+<h2>El porcentaje no siempre devuelve lo que pusiste</h2>
+<p>Con la venta a 280.000 €, A ha puesto 72.849 € hasta ese día: sus ahorros y su mitad de lo que ya se ha devuelto al banco. Con el 56,7 % se lleva 65.555 €. Menos de lo que puso, aunque el piso se haya vendido más caro.</p>
+<p>No es un error. El porcentaje cuenta la hipoteca entera, como si la hubierais pagado hasta el final. Si vendéis pronto, la mayor parte sigue sin pagar y lo que de verdad ha salido de los bolsillos son los ahorros. Ahí la devolución protege mejor a quien puso más.</p>
+<p>Al revés también pasa: si el piso sube mucho o lo vendéis casi pagado, el porcentaje puede darle más a A. Por eso conviene probar varias ventas y no una.</p>
+<h2>La trampa de «primero recupero lo mío»</h2>
+<p>En el ejemplo, A puso 35.500 € más que B. Ir al 50 % significa que ha adelantado la mitad, 17.750 €. Aquí es fácil equivocarse al escribirlo:</p>
+<ul><li><b>Bien:</b> cada uno coge su mitad y B le paga 17.750 € a A.</li><li><b>Bien:</b> del dinero común salen primero 35.500 € para A, y el resto se reparte a medias.</li><li><b>Mal:</b> del dinero común salen 17.750 € para A, y el resto a medias. Como la mitad de ese dinero ya era suyo, solo recupera 8.875 €.</li></ul>
+<p>Poned la cifra, de qué bolsillo sale y un ejemplo con números en el propio acuerdo. Es más difícil discutir con un ejemplo.</p>
+<h2>¿Y si pagáis la cuota según lo que gana cada uno?</h2>
+<p>Es otra forma razonable de hacerlo, pero cambia el reparto. Si A pagara el 60 % de la cuota, su porcentaje subiría del 56,7 % al 63,9 %. Si B paga menos porque gana menos y no queréis que eso le quite propiedad, también vale: escribid que la cuota va por sueldos y la propiedad, por otro lado. Y preguntad en la notaría si ese acuerdo tiene impuestos.</p>
+<h2>Antes de firmar</h2>
+<ul><li><b>El banco va aparte.</b> Lo habitual es que os pueda reclamar la cuota entera a cualquiera de los dos, sea cual sea el porcentaje.</li>
+<li><b>Hacienda también mira.</b> Tributos analizó a una pareja que compraba al 50 % con entradas distintas (consulta V0663-25). Si la diferencia es un préstamo, está exento, pero hay que declararlo. Si no se va a devolver, es una donación.</li>
+<li><b>Si estáis casados,</b> manda además vuestro régimen económico. Llevad a la notaría de dónde sale el dinero de cada uno.</li>
+<li><b>El acuerdo, por escrito y revisado.</b> Esto es una calculadora: no sustituye a un abogado ni a la notaría.</li></ul>
+<p>La parte legal, con los artículos y las preguntas de siempre, está en <a href="../guias/comprar-piso-en-pareja-aportaciones-distintas/">la guía de comprar en pareja con aportaciones distintas</a>.</p>
+<aside class="libro noimp"><img src="../portada-480.webp" width="480" height="720" alt="Portada de «Me compro un piso (y no muero en el intento)»" loading="lazy"><div><p><b>Capítulo 11, comprar en pareja</b></p><p>Qué hablar antes, qué meter en el acuerdo y qué pasa si un día queréis cosas distintas. Mejor ahora que os queréis.</p><a class="btn y" href="https://www.amazon.es/dp/B0HWGYTNNW">En papel</a><a class="btn" href="https://www.amazon.es/dp/B0HWGVJGDY">En ebook</a><p class="ver"><a href="../ficha-del-libro/#indice">Índice, formatos y para quién es</a></p></div></aside>
+<h2>Qué calcula y qué no</h2>
+<ul><li><b>Calcula</b> el precio más el impuesto general de 2026 de vuestra comunidad y 2.500 € de notaría, registro, gestoría y tasación. La hipoteca es lo que falta después de vuestros ahorros.</li>
+<li><b>Lo que ha puesto cada uno</b> son sus ahorros más su parte de lo ya devuelto al banco. Los intereses, la comunidad y el IBI no cuentan: es lo que cuesta vivir ahí.</li>
+<li><b>La cuota es constante,</b> como en una hipoteca fija, y cada uno paga siempre la misma parte.</li>
+<li><b>No calcula</b> los impuestos de vender ni los de un préstamo o una donación entre vosotros. Los de la venta, sumadlos en su casilla.</li>
+<li><b>En obra nueva,</b> en Canarias, Ceuta y Melilla tenéis que escribir el impuesto: no hemos podido confirmar el tipo.</li></ul>
+<h2>Preguntas rápidas</h2>
+<h3>¿Sirve si compro con una hermana o un amigo?</h3><p>Sí. Las cuentas son las mismas. Hablad aún más de cómo sale uno de los dos, porque es más probable que ocurra.</p>
+<h3>¿Y si uno se queda con el piso en vez de venderlo?</h3><p>Usad la misma cuenta con el valor que acordéis en lugar del precio de venta y sin gastos de vender. Lo que le toque al que se va es una primera cifra para hablar. El banco tiene que aceptar que salga de la hipoteca.</p>
+<h3>¿Qué porcentaje ponemos en las arras?</h3><p>El mismo que en la escritura. Si los números aún se mueven, cerradlo antes de firmar y que figure igual en todos los papeles.</p>
+<h2>Fuentes</h2><ul class="fuentes"><li>Impuestos: <a href="https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2026.pdf">Ministerio de Hacienda, tributación autonómica 2026</a>, y las haciendas forales. Están una a una en <a href="../impuestos-comprar-vivienda/">la tabla de impuestos</a>.</li><li>Dirección General de Tributos, consulta vinculante V0663-25, de 14 de abril de 2025 (<a href="https://primeralecturaediciones.com/consultas/archivo/compra-al-50-por-una-pareja-con-aportacion-desigual-prestamo-itp-exento-o-donacion-isd/">resumen</a>).</li><li><a href="https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763">Código Civil</a>, artículos 392 a 406, sobre la propiedad compartida.</li><li>Los ejemplos son inventados y los repartos, cálculos propios.</li></ul>
+<div class="noimp"><!--etapa--><p class="etapa noimp"><b>Etapa 2 de 10: buscar vivienda.</b> <span>Antes: <a href="../calculadora/">las cuentas</a> · Después: <a href="../checklist-comprar-piso/">visitar</a> · <a href="../guias/#etapa-2">Todo el recorrido</a></span></p><!--/etapa--><h2>Sigue por aquí</h2><ul><li><a href="../guias/comprar-piso-en-pareja-aportaciones-distintas/">Comprar en pareja cuando uno pone más: la guía</a></li><li><a href="../blog/dinero-de-los-padres-para-comprar-piso/">Tus padres te ayudan con la entrada: ¿donación o préstamo?</a></li><li><a href="../comprar-ahora-o-esperar/">¿Compráis ahora o esperáis? La cuenta a 12, 24 y 36 meses</a></li><li><a href="../calculadora/">Calculadora: cuánto piso os podéis permitir</a></li><li><a href="../checklist-comprar-piso/">La lista de comprobaciones de un piso, según el caso</a></li></ul></div>
+<p class="fuentes">Esto es información general, no asesoramiento. No soy abogado ni asesor fiscal: soy un comprador que lo ha estudiado para no liarla. ¿Ves un error? <a href="mailto:acantosbenedicto@gmail.com">Escríbeme</a> y lo corrijo.</p></div></article>
+</main>
+<footer class="band alt"><div class="wrap fine">
+  <p>© 2026 Àlex Cantos i Benedicto. Guía divulgativa: no es asesoramiento legal, fiscal ni financiero. Comprueba los datos vigentes con tu banco, tu notaría o un profesional antes de decidir.</p>
+  <p><b>El libro:</b> <a href="../ficha-del-libro/">Ficha y ediciones</a> · <a href="../libro-comprar-primera-vivienda/">Comparado con otras guías</a> · <a href="https://www.amazon.es/dp/B0HWGYTNNW">En papel, en Amazon</a> · <a href="https://www.amazon.es/dp/B0HWGVJGDY">En ebook, en Amazon</a></p>
+  <p><b>Gratis:</b> <a href="../guias/">Guías</a> · <a href="../blog/">Blog</a> · <a href="../calculadora/">Calculadora</a> · <a href="../cuando-podre-comprar/">Cuándo podré comprar</a> · <a href="../comprar-ahora-o-esperar/">Comprar ahora o esperar</a> · <a href="../comprar-en-pareja/">Comprar en pareja</a> · <a href="../observatorio-primera-vivienda/">Observatorio</a> · <a href="../impuestos-comprar-vivienda/">Impuestos por comunidad</a> · <a href="../comparar-hipotecas/">Comparar hipotecas</a> · <a href="../calendario-comprar-piso/">Calendario de la compra</a> · <a href="../radar-vivienda/">Radar de cambios</a> · <a href="../checklist-comprar-piso/">Checklist de un piso</a> · <a href="../revisar-arras/">Revisor de arras</a> · <a href="../barometro-primera-vivienda/">Barómetro</a> · <a href="../hoja-comprar-piso/">Hoja de cálculo</a></p>
+  <p><b>Quién hay detrás:</b> <a href="../autor/">El autor</a> · <a href="../metodologia-y-fuentes/">Metodología y fuentes</a> · <a href="../prensa/">Prensa</a> · <a href="../privacidad/">Privacidad</a> · <a href="mailto:acantosbenedicto@gmail.com">acantosbenedicto@gmail.com</a></p></div></footer>
+<script src="../impuestos.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i);
+const num=s=>{s=String(s).replace(/[\s€%]/g,'').replace('−','-');if(/,/.test(s))s=s.replace(/\./g,'').replace(',','.');else if(/^-?\d{1,3}(\.\d{3})+$/.test(s))s=s.replace(/\./g,'');const n=parseFloat(s);return isFinite(n)?n:0};
+const g=(i,max=1e9,min=0)=>Math.min(max,Math.max(min,num($(i).value)));
+const eur=n=>(Math.round(n)<0?'−':'')+String(Math.abs(Math.round(n))).replace(/\B(?=(\d{3})+(?!\d))/g,'.')+' €',f=(n,d=1)=>String(+n.toFixed(d)).replace('.',',').replace('-','−');
+/* impuesto sobre el precio p; null si no lo sabemos */
+function tax(c,p,nueva,mio){if(mio)return p*mio/100;
+  if(nueva){if(c.ajd===null)return null;const a=Array.isArray(c.ajd)?c.ajd.find(([h])=>h===null||p<=h)[1]:c.ajd;return p*(10+a)/100}
+  if(c.total)return p*c.total.find(([h])=>h===null||p<=h)[1]/100;
+  let t=0,d=0;for(const[h,x]of c.itp){if(h===null||p<=h)return t+(p-d)*x/100;t+=(h-d)*x/100;d=h}}
+const cuota=(L,i,n)=>{i/=1200;return L<=0?0:i?L*i/(1-(1+i)**-n):L/n};
+const deuda=(L,i,n,k)=>{if(k>=n)return 0;const q=cuota(L,i,n),r=i/1200;return r?L*(1+r)**k-q*((1+r)**k-1)/r:L-q*k};
+let texto='';
+function pinta(){
+  const c=CA[$('ca').value],P=g('pr'),a=g('aa'),b=g('ab'),q=g('qa',100)/100,s=g('sa',100)/100,i=g('ti',30),n=Math.max(1,Math.round(g('pl',50)))*12;
+  const vacio=(x,y)=>{$('gana').textContent=x;$('exp').textContent=y;for(const k of['tb','tv','avi','ven','nota'])$(k).innerHTML='';texto=''};
+  if(!P)return vacio('Falta el precio','Poned lo que cuesta el piso.');
+  const im=tax(c,P,$('nu').checked,g('mi',100));
+  if(im===null)return vacio('Falta el impuesto','No hemos podido confirmar el de obra nueva en '+c.n+'. Pedidlo a la promotora y escribidlo en «Sueldos, gastos e hipoteca»: la suma de todo lo que se paga por impuestos.');
+  const T=P+im+2500,L=T-a-b;
+  if(L<0)return vacio('Os sobra dinero',`Con vuestros ahorros pagáis el piso, que sale por ${eur(T)}, sin hipoteca. Bajad lo que pone cada uno hasta que sumen esa cantidad.`);
+  const k=cuota(L,i,n),A=a+L*q,B=b+L*(1-q),pc=A/T,de=A-s*T,ga=g('ga');
+  $('gana').textContent=`${f(pc*100)} % y ${f(100-+(pc*100).toFixed(1))} %`;
+  $('exp').textContent=`Es la propiedad que refleja lo que pagará cada uno: ${eur(A)} A y ${eur(B)} B. `+(Math.abs(de)<1?`El ${f(s*100)} % que queréis estudiar para A cuadra con lo que pone.`:`Si escrituráis un ${f(s*100)} % para A, ${de>0?'A':'B'} habrá puesto ${eur(Math.abs(de))} más de lo que le toca.`);
+  const fila=(t,x,y,z='')=>`<tr${z}><th scope="row">${t}</th><td class="n">${x}</td><td class="n">${y}</td></tr>`,tot=' class="tot"';
+  $('tb').innerHTML=fila('Ahorros',eur(a),eur(b))+fila('Hipoteca que pagará',eur(L*q),eur(L*(1-q)))+fila('Total',eur(A),eur(B),tot)+fila('Cuota al mes',eur(k*q),eur(k*(1-q)))+(ga?fila('Con los gastos de la casa',eur((k+ga)*q),eur((k+ga)*(1-q))):'');
+  const na=g('na'),nb=g('nb'),av=[`Pedís ${eur(L)}, el ${f(L/P*100)} % del precio, y pagáis ${eur(k)} al mes.${L/P>.805?' Muchos bancos no pasan del 80 %: preguntad antes de dar una señal.':''}`];
+  if(na&&nb){const w=na/(na+nb);av.push(`En proporción a los sueldos, A pagaría el ${f(w*100)} % de la cuota: ${eur(k*w)} A y ${eur(k*(1-w))} B.`);const ea=(k+ga)*q/na,eb=(k+ga)*(1-q)/nb;av.push(`La casa se lleva el ${f(ea*100,0)} % del sueldo de A y el ${f(eb*100,0)} % del de B.${Math.max(ea,eb)>.35?' Por encima del 35 %, el mes se hace largo.':''}`)}
+  $('avi').innerHTML=av.map(x=>`<li>${x}</li>`).join('');
+  const an=g('an',60),V=g('ve'),d=deuda(L,i,n,Math.round(an*12)),am=L-d,pa=a+am*q,pb=b+am*(1-q),R=V-g('gv')-d,di=(pa-pb)/2;
+  if(!V){$('ven').textContent='Poned un precio de venta para ver el reparto.';$('tv').innerHTML=$('nota').textContent=''}
+  else{
+    $('ven').textContent=`Al banco le deberíais ${eur(d)}. Después de pagarlo y de los gastos, ${R>=0?'quedan '+eur(R):'faltan '+eur(-R)+', que tendríais que poner entre los dos'}.`;
+    $('tv').innerHTML=fila('Hasta ese día ha puesto',eur(pa),eur(pb),tot)+fila('A medias, sin escribir nada',eur(R/2),eur(R/2))+fila(`Según lo que ponéis, ${f(pc*100)} %`,eur(R*pc),eur(R*(1-pc)))+fila('A medias, compensando la diferencia',eur(R/2+di),eur(R/2-di))+(Math.abs(s-.5)>.0005?fila(`Vuestro ${f(s*100)} %`,eur(R*s),eur(R*(1-s))):'');
+    $('nota').textContent=(Math.abs(di)<1?'Habéis puesto lo mismo: no hay nada que compensar.':`Compensar aquí es que cada uno coja su mitad y ${di>0?'B le pague a A':'A le pague a B'} ${eur(Math.abs(di))}.`)+(R/2-Math.abs(di)<0?' Una cifra en negativo es dinero que esa persona tendría que poner.':'')}
+  texto=`Piso de ${eur(P)} en ${c.n}. Con impuesto y papeleo, ${eur(T)}.\nA pone ${eur(a)} y el ${f(q*100)} % de la cuota. B pone ${eur(b)} y el resto.\nPropiedad según lo que paga cada uno: A ${f(pc*100)} %, B ${f(100-+(pc*100).toFixed(1))} %.`+(V?`\nSi se vende en ${f(an)} años por ${eur(V)}: a medias, ${eur(R/2)} cada uno; por porcentaje, A ${eur(R*pc)} y B ${eur(R*(1-pc))}; a medias con compensación, A ${eur(R/2+di)} y B ${eur(R/2-di)}.`:'')+'\nEs una orientación, no un acuerdo.\nHecho con https://alexcantos16.github.io/me-compro-un-piso/comprar-en-pareja/'}
+for(const i of['pr','ca','nu','aa','ab','qa','sa','na','nb','ga','ti','pl','mi','an','ve','gv'])$(i).addEventListener('input',pinta);
+$('cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(texto);$('ok').textContent='Copiado. Pégalo donde quieras.'}catch{$('ok').textContent=texto}});
+$('im').addEventListener('click',()=>print());
+pinta();
+}
+</script>
+<script src="../medir.js" defer></script>
+</body>
+</html>
