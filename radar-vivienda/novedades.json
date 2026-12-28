@@ -2,23 +2,23 @@
  "titulo": "Radar de vivienda: qué cambia al comprar piso en 2027",
  "autor": "Àlex Cantos i Benedicto",
  "pagina": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/",
- "revisado": "2026-12-26",
+ "revisado": "2026-12-28",
  "aviso": "Información general, no asesoramiento. Comprueba la fuente oficial antes de decidir.",
  "novedades": [
   {
    "id": "plan-vivienda-ayuda-compra-pueblos-2026",
    "titulo": "Hasta 15.000 € para comprar en un pueblo si tienes 35 años o menos",
-   "situacion": "Todavía no se puede pedir",
+   "situacion": "Según el plazo de tu comunidad",
    "tema": "Ayudas y avales",
    "territorio": "España",
    "publicacion": "2026-12-26",
    "publicacion_detalle": "convenios con Aragón, La Rioja, Castilla y León y la Comunitat Valenciana",
    "aplicacion": null,
-   "aplicacion_detalle": "La norma, desde el 24 de abril de 2026. Para pedirla hace falta la convocatoria de tu comunidad",
+   "aplicacion_detalle": "La norma, desde el 24 de abril de 2026. Cada comunidad abre su plazo: en Galicia y la Comunitat Valenciana, el de 2026 se cerró el 16 de noviembre",
    "a_quien": "Personas de hasta 35 años, sin otra vivienda y con rentas de hasta 5 veces el IPREM, que compran para vivir en un municipio de 10.000 habitantes o menos.",
-   "que_cambia": "El Plan Estatal de Vivienda 2026-2030 paga hasta 15.000 €, con el límite del 20 % del precio. Hay que vivir allí cinco años y el piso no puede pasar de un precio máximo: de 200.000 € en Extremadura a 325.000 € en Madrid. Cubre compras firmadas desde el 1 de enero de 2026. El BOE del 26 de diciembre publica cuatro convenios más con comunidades: es el paso previo a convocar, no la convocatoria.",
+   "que_cambia": "El Plan Estatal de Vivienda 2026-2030 paga hasta 15.000 €, con el límite del 20 % del precio. Hay que vivir allí cinco años y el piso no puede pasar de un precio máximo: de 200.000 € en Extremadura a 325.000 € en Madrid. Cubre compras firmadas desde el 1 de enero de 2026. Galicia y la Comunitat Valenciana ya convocaron en 2026, con un precio máximo de 250.000 €; Galicia bajó el límite de renta a 4,5 veces el IPREM. No hemos revisado las convocatorias de las demás comunidades.",
    "ejemplo": "Casa de 90.000 €: hasta 15.000 €, porque el 20 % serían 18.000 € y manda el tope. Casa de 60.000 €: hasta 12.000 €.",
-   "que_hacer": "Pregunta en la web de vivienda de tu comunidad si ha abierto plazo. No cuentes con ese dinero para las arras: se cobra después.",
+   "que_hacer": "Mira en la web de vivienda de tu comunidad si hay plazo, y ten los papeles listos: el valenciano duró diez días hábiles. No cuentes con ese dinero para las arras.",
    "fuentes_oficiales": [
     {
      "nombre": "Real Decreto 326/2026, artículos 140 a 144 y anexo IV",
@@ -39,10 +39,19 @@
     {
      "nombre": "con la Comunitat Valenciana",
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27311"
+    },
+    {
+     "nombre": "convocatoria valenciana, DOGV del 2 de noviembre",
+     "url": "https://dogv.gva.es/dogv-portal/export/disposicion/xml/dinamico/495349?lang=es_es"
     }
    ],
-   "otras_fuentes": [],
-   "revisado": "2026-12-26",
+   "otras_fuentes": [
+    {
+     "nombre": "bases gallegas, DOG del 19 de agosto, copia en Asemega",
+     "url": "https://asemega.es/wp-content/uploads/2026/08/DOG156-ADQUISICION-VIVIENDA-JOVENES.pdf"
+    }
+   ],
+   "revisado": "2026-12-28",
    "url": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/#plan-vivienda-ayuda-compra-pueblos-2026"
   },
   {
@@ -54,7 +63,7 @@
    "publicacion": "2026-12-22",
    "publicacion_detalle": "aprobado por el Parlamento",
    "aplicacion": "2027-01-01",
-   "aplicacion_detalle": "Prevista. A 26 de diciembre no la hemos visto en el BOJA",
+   "aplicacion_detalle": "Prevista. A 28 de diciembre no ha salido en el BOJA",
    "a_quien": "Quien compra vivienda usada en Andalucía. Sobre todo, para vivir y por entre 150.000 y 200.000 €, que hasta ahora se quedaba sin rebaja.",
    "que_cambia": "El tipo general pasa del 7 al 6,75 %. El tope de precio para los tipos reducidos de vivienda habitual sube de 150.000 a 200.000 €, y de 250.000 a 300.000 € para familias numerosas y personas con discapacidad.",
    "ejemplo": "Piso usado de 180.000 € para vivir: de 12.600 € a 10.800 €, al pasar del 7 al 6 %. Con menos de 35 años, 6.300 €, al 3,5 %.",
@@ -87,7 +96,7 @@
    "publicacion": "2026-12-18",
    "publicacion_detalle": "aprobado por la Asamblea",
    "aplicacion": "2027-01-01",
-   "aplicacion_detalle": "Prevista. A 26 de diciembre no la hemos visto en el BOCM",
+   "aplicacion_detalle": "Prevista. A 28 de diciembre no ha salido en el BOCM",
    "a_quien": "Menores de 40 años que compran su vivienda habitual en la Comunidad de Madrid por menos de 450.000 €.",
    "que_cambia": "En vivienda usada, el ITP baja del 6 al 4 %. En vivienda nueva, el AJD baja del 0,75 al 0,4 %.",
    "ejemplo": "Piso usado de 300.000 €: de 18.000 € a 12.000 €. Piso nuevo de 300.000 €: el AJD baja de 2.250 € a 1.200 €, y el IVA del 10 % sigue igual.",
@@ -115,7 +124,7 @@
    "publicacion": "2026-12-17",
    "publicacion_detalle": "aprobada por el Parlamento",
    "aplicacion": null,
-   "aplicacion_detalle": "El día siguiente a salir en el BON. A 26 de diciembre no la hemos visto publicada",
+   "aplicacion_detalle": "El día siguiente a salir en el BON. El 28 de diciembre no pudimos abrir el BON: compruébalo allí",
    "a_quien": "Quien compra vivienda usada para vivir en Navarra y, en el IRPF, menores de 35 años con su primera vivienda.",
    "que_cambia": "El ITP, que era del 6 %, baja al 3 %, y al 2 % en zonas en riesgo de despoblación. Vuelve la deducción del 15 % en la renta por comprar la primera vivienda habitual y quedan exentas las donaciones de la familia para ese fin. Hay topes de precio e ingresos que aún no hemos leído en el boletín.",
    "ejemplo": "Piso usado de 200.000 €: de 12.000 € a 6.000 €, si cumples los requisitos finales.",
@@ -139,7 +148,7 @@
    "publicacion": "2026-12-16",
    "publicacion_detalle": "aprobada por las Cortes",
    "aplicacion": "2027-01-01",
-   "aplicacion_detalle": "Prevista. A 26 de diciembre no la hemos visto en el BOCYL",
+   "aplicacion_detalle": "Prevista. A 28 de diciembre no ha salido en el BOCYL",
    "a_quien": "Jóvenes, familias numerosas, personas con discapacidad y otros casos que ya tenían el tipo reducido. El general sigue en el 8 %.",
    "que_cambia": "El tipo reducido pasa del 4 al 3,75 %. En el medio rural, el proyecto casi elimina el impuesto por la vivienda habitual: 0,01 %. La Junta anunció que esa ventaja llegaría a municipios de hasta 20.000 habitantes y casas de hasta 200.000 €.",
    "ejemplo": "Piso usado de 180.000 € con el tipo reducido: de 7.200 € a 6.750 €. Son 450 €.",
@@ -176,7 +185,7 @@
    "publicacion": "2026-12-14",
    "publicacion_detalle": "aprobada por el Parlamento",
    "aplicacion": null,
-   "aplicacion_detalle": "Prevista para 2027. A 26 de diciembre no la hemos visto en el DOG",
+   "aplicacion_detalle": "Prevista para 2027. El 28 de diciembre no pudimos abrir el DOG: compruébalo allí",
    "a_quien": "Quien compra vivienda nueva en Galicia y no llega a los tipos reducidos que ya había.",
    "que_cambia": "El tipo general pasa del 1,5 al 1,2 %. Se queda en el 1,5 % si el piso cuesta más de 350.000 €, si ya tienes otra vivienda, con excepciones, o si la promotora no te traslada la rebaja.",
    "ejemplo": "Piso nuevo de 250.000 €: de 3.750 € a 3.000 €. Son 750 €.",
