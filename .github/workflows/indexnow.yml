@@ -1,0 +1,57 @@
+# Avisa a Bing y a los demás buscadores de IndexNow de las páginas que cambian. Gratis y sin claves secretas:
+# la clave de IndexNow es pública por diseño (archivo .txt de la raíz).
+name: Avisar a IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ['**.html']
+  workflow_dispatch:
+    inputs:
+      todas:
+        description: 'Enviar todas las páginas del mapa del sitio'
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  avisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      BASE: https://alexcantos16.github.io/me-compro-un-piso/
+      CLAVE: f45721ccf8e14a58f922232c1853382a
+      ANTES: ${{ github.event.before }}
+      TODAS: ${{ inputs.todas }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Preparar la lista
+        run: |
+          python3 - <<'PY'
+          import json, os, re, subprocess
+          base, clave = os.environ['BASE'], os.environ['CLAVE']
+          mapa = re.findall(r'<loc>([^<]+)</loc>', open('sitemap.xml').read())
+          antes = os.environ.get('ANTES', '')
+          if os.environ.get('TODAS') == 'true':
+              urls = mapa
+          else:
+              rango = antes if re.fullmatch(r'(?!0+$)[0-9a-f]{40}', antes) else 'HEAD~1'
+              cambios = subprocess.run(['git', 'diff', '--name-only', rango, 'HEAD'], capture_output=True, text=True, check=True).stdout.split('\n')
+              tocadas = {base + c[:-len('index.html')] for c in cambios if c.endswith('index.html')}
+              urls = [u for u in mapa if u in tocadas]
+          json.dump({'host': 'alexcantos16.github.io', 'key': clave, 'keyLocation': f'{base}{clave}.txt', 'urlList': urls}, open('/tmp/lista.json', 'w'))
+          open(os.environ['GITHUB_ENV'], 'a').write(f'CUANTAS={len(urls)}\n')
+          print(len(urls), 'páginas'); print('\n'.join(urls))
+          PY
+      - name: Esperar a que la web esté publicada y avisar
+        if: env.CUANTAS != '0'
+        run: |
+          sleep 120
+          curl -fsS "$BASE$CLAVE.txt" | grep -qx "$CLAVE"
+          for sitio in www.bing.com api.indexnow.org; do
+            codigo=$(curl -sS -o /tmp/r -w '%{http_code}' -H 'Content-Type: application/json; charset=utf-8' --data @/tmp/lista.json "https://$sitio/indexnow")
+            echo "$sitio: $codigo $(head -c 300 /tmp/r)"
+            case "$codigo" in 200|202) exit 0;; esac
+          done
+          exit 1
