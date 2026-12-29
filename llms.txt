@@ -74,6 +74,9 @@ Cada artículo contesta una duda, con cuentas, fuentes oficiales y fecha de revi
 - [Notaría y registro: cuánto cuesta escriturar un piso y cómo leer la factura](https://alexcantos16.github.io/me-compro-un-piso/blog/gastos-notaria-y-registro/): Calculadora con las tarifas oficiales de notarios y registradores. Un piso del doble de precio apenas sube la factura: qué la hincha y cómo revisarla.
 - [El día de la firma: quién cobra, qué llevas y qué miras antes](https://alexcantos16.github.io/me-compro-un-piso/blog/dia-de-la-firma-notaria/): Calcula cómo se reparte el dinero el día de la escritura, cuánto IBI te toca y qué comprobar esa mañana, antes de firmar la compra de tu piso.
 - [Fija, variable o mixta: cuánto tendría que bajar el euríbor](https://alexcantos16.github.io/me-compro-un-piso/blog/hipoteca-fija-variable-o-mixta/): Con el euríbor en el 3,31 %, calcula cuánto tendría que bajar para que una variable o una mixta te salgan mejor que la fija. Con tus ofertas y tus años.
+- [Entras a vivir y salen humedades: qué plazo tienes para reclamar](https://alexcantos16.github.io/me-compro-un-piso/blog/defectos-ocultos-piso-segunda-mano/): Calcula tu último día para reclamar humedades y otros defectos ocultos: seis meses en casi toda España, años en Cataluña. Con dos sentencias y qué firmar.
+- [¿Me desgravo la compra del piso? En la renta estatal, no. En tu comunidad, quizá](https://alexcantos16.github.io/me-compro-un-piso/blog/desgravar-compra-primera-vivienda/): La deducción estatal acabó en 2013, pero diez comunidades y las haciendas vascas dan la suya. Tabla de 2026 con edad, renta y máximo, y el truco del año.
+- [Ya tienes las llaves: qué hacer la primera semana](https://alexcantos16.github.io/me-compro-un-piso/blog/primera-semana-con-las-llaves/): Luz, gas, agua, comunidad, seguro e impuestos al estrenar piso: qué hacer cada día, qué es gratis y por qué no heredas la deuda de luz de quien vendió.
 
 ## Más información
 
