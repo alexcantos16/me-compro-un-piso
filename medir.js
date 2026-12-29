@@ -44,6 +44,7 @@ if(GRATIS&&Date.now()>=Date.parse('2027-01-02T09:00:00+01:00')&&Date.now()<Date.
   for(const a of document.querySelectorAll('.alhilo a.az')){a.href='https://www.amazon.es/dp/B0HWGVJGDY';a.textContent=hasta}
   const aviso='El ebook está gratis hasta el 6 de enero. Comprueba que marca 0,00 € antes de pedirlo.';
   pon('promoB',aviso);
+  if($('promoTicket'))$('promoTicket').hidden=false;
   /* Portada */
   if($('nowT')){
     pon('nowT','El ebook está gratis');pon('nowP','Hasta el 6 de enero, en Amazon. Comprueba que marca 0,00 € antes de pedirlo.');pon('promo',aviso);pon('eb','0 €');
