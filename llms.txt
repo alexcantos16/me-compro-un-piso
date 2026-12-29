@@ -56,6 +56,7 @@ Qué es gratis y qué es de pago: todo lo que hay en esta web es gratuito y no p
 
 ## Datos e investigaciones propias
 
+- [Informe del primer comprador de vivienda en España](https://alexcantos16.github.io/me-compro-un-piso/informe-primer-comprador/): etapas, gastos y quién los paga, reglas por comunidad, arras, derechos en la hipoteca, doce riesgos, documentos y 25 preguntas, con la norma del BOE en cada fila; impuestos de 2026, versión y fecha; también en PDF
 - [Observatorio de la Primera Vivienda](https://alexcantos16.github.io/me-compro-un-piso/observatorio-primera-vivienda/): ahorro necesario, impuesto, años y cuota para tres precios, obra nueva y segunda mano, y tres perfiles de comprador, en 17 comunidades, Ceuta y Melilla; impuestos de 2026, método, contraste con Registradores y Banco de España, y base de datos en Excel y CSV
 - [Índice de dificultad de acceso a la primera vivienda](https://alexcantos16.github.io/me-compro-un-piso/indice-dificultad-primera-vivienda/): indicador propio, no oficial, que compara las 17 comunidades con el ahorro inicial y el peso de la hipoteca sobre el sueldo joven; método y CSV
 
