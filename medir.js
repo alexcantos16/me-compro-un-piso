@@ -5,6 +5,7 @@ const CODIGO='mecomprounpiso';
    entrada/PAGINA                   se llega a la web por esa página, desde fuera. Es lo más parecido a una visita completa
    uso-HERRAMIENTA                  una vez por carga de la página
    descarga/ARCHIVO                 hoja de cálculo, tabla CSV o calendario
+   video/NOMBRE                     se pone en marcha un vídeo, una vez por carga de la página
    amazon-FORMATO/PAGINA/POSICION   clic, no venta. Posición: cabecera, linea, resultado, bloque, comprar, pie o texto
    Nunca envía lo que se escribe en las herramientas. No guarda nada en el navegador. */
 (()=>{
@@ -31,6 +32,7 @@ document.addEventListener('click',ev=>{const a=ev.target.closest?.('a[href*="ama
   const f=a.href.includes('create-review')?'resena':a.href.includes('B0HWGYTNNW')?'papel':'ebook';
   const z=[['footer','pie'],['.hero','cabecera'],['.alhilo','linea'],['.sig','resultado'],['.libro','bloque'],['.book','bloque'],['#comprar','comprar']].find(([s])=>a.closest(s));
   envia(`amazon-${f}/${pagina}/${z?z[1]:'texto'}`,'Clic a Amazon: '+f,true)});
+document.addEventListener('play',ev=>{const n=ev.target.dataset?.video;if(n)una('video/'+n,'Ve el vídeo: '+n)},true);
 document.addEventListener('click',ev=>{const a=ev.target.closest?.('a[download],[data-descarga]');if(!a)return;
   una('descarga/'+(a.dataset.descarga||new URL(a.href).pathname.split('/').pop()),'Descarga')});
 })();
