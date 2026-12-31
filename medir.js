@@ -3,10 +3,11 @@
 const CODIGO='mecomprounpiso';
 /* Qué cuenta, además de las páginas vistas:
    entrada/PAGINA                   se llega a la web por esa página, desde fuera. Es lo más parecido a una visita completa
-   uso-HERRAMIENTA                  una vez por carga de la página
+   uso-HERRAMIENTA                  una vez por carga de la página. La calculadora añade -termina, -ve-libro, -comparte y -copia: son pasos del mismo uso, no se suman
    descarga/ARCHIVO                 hoja de cálculo, tabla CSV o calendario
    video/NOMBRE                     se pone en marcha un vídeo, una vez por carga de la página
    amazon-FORMATO/PAGINA/POSICION   clic, no venta. Posición: cabecera, linea, resultado, bloque, comprar, pie o texto
+   Origen de los eventos: utm_source o la web que enlaza. Las variantes de LinkedIn, Google e Instagram se juntan en un solo nombre.
    Nunca envía lo que se escribe en las herramientas. No guarda nada en el navegador. */
 (()=>{
 const q=new URLSearchParams(location.search),utm=['utm_source','utm_medium','utm_campaign'].filter(k=>q.get(k));
@@ -15,7 +16,8 @@ if(utm.length)for(const a of document.querySelectorAll('a[href]')){const u=new U
   if(u.origin===location.origin&&!a.getAttribute('href').startsWith('#')){for(const k of utm)u.searchParams.set(k,q.get(k));a.href=u}}
 const canon=document.querySelector('link[rel=canonical]'),ruta=canon?new URL(canon.href).pathname:location.pathname;
 let de=null;try{de=new URL(document.referrer)}catch{}
-const interna=de&&de.origin===location.origin,origen=q.get('utm_source')||(interna?'otra-pagina-de-la-web':de?de.hostname.replace(/^www\./,''):'directo');
+const junta=h=>/linkedin|^lnkd\.in$/.test(h)?'linkedin':/^google\.[a-z.]+$|^com\.google\.android\.googlequicksearchbox$/.test(h)?'google':/instagram/.test(h)?'instagram':h;
+const interna=de&&de.origin===location.origin,origen=junta((q.get('utm_source')||(interna?'otra-pagina-de-la-web':de?de.hostname.replace(/^www\./,''):'directo')).toLowerCase());
 const pag=ruta.replace(/\/$/,'').split('/').pop(),pagina=!canon?'pagina-404':pag==='me-compro-un-piso'||!pag?'inicio':pag;
 const envia=(p,t,evento)=>{const d={p,t,r:evento?origen:document.referrer,s:screen.width,q:location.search,rnd:Math.random().toString(36).slice(2,7)};
   if(evento)d.e=true;if(navigator.webdriver)d.b=153;
