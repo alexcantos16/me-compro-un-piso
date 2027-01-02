@@ -40,7 +40,7 @@ document.addEventListener('click',ev=>{const a=ev.target.closest?.('a[download],
 })();
 /* Ebook gratis, 2 al 6 de enero de 2027. INTERRUPTOR: poner true solo después de ver 0,00 € en https://www.amazon.es/dp/B0HWGVJGDY ,
    y false si Amazon la cierra antes. Aunque siga en true, los avisos se quitan solos al acabar el 6 de enero. */
-const GRATIS=false;
+const GRATIS=true;
 if(GRATIS&&Date.now()>=Date.parse('2027-01-02T09:00:00+01:00')&&Date.now()<Date.parse('2027-01-07T00:00:00+01:00')){
   const E='a[href*="/dp/B0HWGVJGDY"]',$=i=>document.getElementById(i),pon=(i,t)=>{if($(i))$(i).textContent=t},hasta='Ebook gratis hasta el 6 de enero';
   for(const a of document.querySelectorAll(`:is(.libro,.sig,.book) ${E}.btn`))a.textContent=hasta;
