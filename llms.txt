@@ -31,7 +31,7 @@ Qué es gratis y qué es de pago: todo lo que hay en esta web es gratuito y no p
 
 - [Calculadora](https://alexcantos16.github.io/me-compro-un-piso/calculadora/): ahorro necesario y cuota, con los impuestos de cada comunidad
 - [Calculadora para tu web](https://alexcantos16.github.io/me-compro-un-piso/calculadora-para-tu-web/): código gratuito para insertar una versión reducida de la calculadora en blogs, medios o inmobiliarias
-- [Impuestos al comprar vivienda, comunidad por comunidad](https://alexcantos16.github.io/me-compro-un-piso/impuestos-comprar-vivienda/): ITP, IVA y AJD en 2027 (Castilla y León y La Rioja, datos de 2026), rebajas, plazo para pagar y fuente oficial de cada dato; descargable en CSV
+- [Impuestos al comprar vivienda, comunidad por comunidad](https://alexcantos16.github.io/me-compro-un-piso/impuestos-comprar-vivienda/): ITP, IVA y AJD en 2027 (La Rioja, datos de 2026), rebajas, plazo para pagar y fuente oficial de cada dato; descargable en CSV
 - [¿Cuándo podré comprar?](https://alexcantos16.github.io/me-compro-un-piso/cuando-podre-comprar/): fecha en que los ahorros cubren entrada, impuesto y gastos, según lo que suba el precio
 - [¿Compras ahora o esperas?](https://alexcantos16.github.io/me-compro-un-piso/comprar-ahora-o-esperar/): compara comprar hoy con esperar 12, 24 o 36 meses, y dice qué bajada del precio haría que compensara
 - [Simulador de compra en pareja](https://alexcantos16.github.io/me-compro-un-piso/comprar-en-pareja/): aportaciones, porcentajes, cuotas y qué se lleva cada uno al vender, con tres formas de reparto

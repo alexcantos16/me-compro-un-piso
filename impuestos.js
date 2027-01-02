@@ -1,4 +1,4 @@
-/* Tipos generales de 2027 al comprar vivienda, revisados el 2/1/2027. Castilla y León y La Rioja: leyes nuevas sin leer, siguen los de 2026. Única copia: la leen /impuestos-comprar-vivienda/, /cuando-podre-comprar/, /comprar-en-pareja/ y /comprar-ahora-o-esperar/.
+/* Tipos generales de 2027 al comprar vivienda, revisados el 2/1/2027. La Rioja: ley nueva sin leer, siguen los de 2026. Única copia: la leen /impuestos-comprar-vivienda/, /cuando-podre-comprar/, /comprar-en-pareja/ y /comprar-ahora-o-esperar/.
    itp: tramos [hasta, %], cada uno sobre su parte · total: el % se aplica a todo el precio · ajd: % en obra nueva; null, sin confirmar · iva: % del impuesto principal en obra nueva si no es el 10 (Melilla, IPSI; Canarias, IGIC) · igic: 1, no hay IVA (Canarias, Ceuta y Melilla)
    Fuentes, una a una, en /impuestos-comprar-vivienda/. La calculadora tiene además las rebajas en su propia tabla: si cambia un tipo aquí, cambiarlo también allí y en el CSV. */
 const CA=[
