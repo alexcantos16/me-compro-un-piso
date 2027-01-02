@@ -2,77 +2,56 @@
  "titulo": "Radar de vivienda: qué cambia al comprar piso en 2027",
  "autor": "Àlex Cantos i Benedicto",
  "pagina": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/",
- "revisado": "2026-12-30",
+ "revisado": "2027-01-02",
  "aviso": "Información general, no asesoramiento. Comprueba la fuente oficial antes de decidir.",
  "novedades": [
   {
-   "id": "itp-andalucia-2027",
-   "titulo": "Andalucía baja el ITP al 6,75 % y sube a 200.000 € el tope de las rebajas",
-   "situacion": "Aprobado, sin aplicar aún",
+   "id": "itp-ajd-asturias-2027",
+   "titulo": "Asturias: 0 % por los primeros 150.000 € de tu primera vivienda",
+   "situacion": "Ya se aplica",
    "tema": "Impuestos",
-   "territorio": "Andalucía",
-   "publicacion": "2026-12-30",
-   "publicacion_detalle": "Ley 5/2026, en el BOJA extraordinario número 25. El Parlamento la aprobó el 22",
+   "territorio": "Asturias",
+   "publicacion": "2026-12-31",
+   "publicacion_detalle": "Ley 10/2026, en el BOPA número 251",
    "aplicacion": "2027-01-01",
-   "aplicacion_detalle": "Lo dice la disposición final decimosexta de la ley",
-   "a_quien": "Quien compra vivienda en Andalucía. Sobre todo, para vivir y por entre 150.000 y 200.000 €, que hasta ahora se quedaba sin rebaja.",
-   "que_cambia": "En vivienda usada, el tipo general pasa del 7 al 6,75 %. El tope de precio para los tipos reducidos de vivienda habitual (6 %, y 3,5 % con menos de 35 años) sube de 150.000 a 200.000 €, y de 250.000 a 300.000 € para familias numerosas y personas con discapacidad. En obra nueva suben los mismos topes para el AJD reducido: 1 %, y 0,3 % con menos de 35 años.",
-   "ejemplo": "Piso usado de 180.000 € para vivir: de 12.600 € a 10.800 €, al pasar del 7 al 6 %. Con menos de 35 años, 6.300 €, al 3,5 %.",
-   "que_hacer": "Si puedes elegir, firma la escritura a partir del 1 de enero: lo que cuenta es esa fecha, no la de las arras. Si pasas de 200.000 €, aunque sea por poco, te quedas sin el reducido.",
+   "aplicacion_detalle": null,
+   "a_quien": "Quien compra su primera vivienda habitual, a cualquier edad, por 300.000 € o menos. Por encima de 300.000 €, otro cambio sube la cuenta.",
+   "que_cambia": "Los primeros 150.000 € quedan al 0 %, en el ITP de la usada y en el AJD de la nueva. Por el resto, en la usada, se paga el 8 %, o el 6 % hasta los 35 años y en familias numerosas o monoparentales. En la nueva, el resto paga el 1,2 %. En pareja, los 150.000 € se reparten según la parte de quien cumple. Además, el tipo general (8, 9 o 10 %) se aplica ahora sobre todo el precio, no por tramos.",
+   "ejemplo": "Piso usado de 200.000 €, primera vivienda: 4.000 €, o 3.000 € con 35 años o menos. Con el tipo general son 16.000 €. Un piso de 400.000 € pasa de 33.000 a 36.000 €.",
+   "que_hacer": "Comprueba que es primera vivienda para todos los que compráis. Si uno ya tuvo otra, su parte no entra.",
    "fuentes_oficiales": [
     {
-     "nombre": "Ley 5/2026, disposición final quinta, apartados once, doce y catorce, en el BOJA",
-     "url": "https://www.juntadeandalucia.es/boja/2026/525/BOJA26-525-00092-17302-01_00348527.pdf"
-    },
-    {
-     "nombre": "proyecto de ley del Presupuesto de 2027, exposición de motivos",
-     "url": "https://www.juntadeandalucia.es/sites/default/files/2026-10/Proy_Ley_Presupuesto2027.pdf"
-    },
-    {
-     "nombre": "tipos vigentes en 2026, Hacienda",
-     "url": "https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2026.pdf"
-    }
-   ],
-   "otras_fuentes": [
-    {
-     "nombre": "la votación, en Última Hora",
-     "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/22/2775201/aprobado-presupuesto-andaluz-2027-primero-del-gobierno-vox-rechazo-izquierda.html"
-    }
-   ],
-   "revisado": "2026-12-30",
-   "url": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/#itp-andalucia-2027"
-  },
-  {
-   "id": "itp-ajd-madrid-menores-40-2027",
-   "titulo": "Madrid: 4 % de ITP para comprar tu vivienda habitual antes de los 40",
-   "situacion": "Aprobado, sin aplicar aún",
-   "tema": "Impuestos",
-   "territorio": "Madrid",
-   "publicacion": "2026-12-29",
-   "publicacion_detalle": "Ley 12/2026, en el BOCM número 311. La Asamblea la aprobó el 18",
-   "aplicacion": "2027-01-01",
-   "aplicacion_detalle": "Lo dice la disposición final cuarta de la ley",
-   "a_quien": "Menores de 40 años que compran su vivienda habitual en la Comunidad de Madrid. El valor, con garaje y trastero incluidos, no puede pasar de 450.000 €.",
-   "que_cambia": "En vivienda usada, el ITP baja del 6 al 4 %. En vivienda nueva, el AJD queda en el 0,4 %; hasta ahora era del 0,75 % por encima de 180.000 €. Hay que entrar a vivir en doce meses y quedarse tres años. Si ya tienes una vivienda habitual, hay que venderla en los dos años de antes o de después.",
-   "ejemplo": "Piso usado de 300.000 €: de 18.000 € a 12.000 €. Piso nuevo de 300.000 €: el AJD baja de 2.250 € a 1.200 €, y el IVA del 10 % sigue igual. En pareja, a medias y con uno de los dos ya en los 40: 15.000 € por el usado, porque la rebaja solo va a la mitad del que cumple.",
-   "que_hacer": "Si puedes elegir fecha de notaría, firma a partir del 1 de enero. Y mira el calendario: los 40 no pueden estar cumplidos el día de la escritura. No se suma a otras rebajas de vivienda habitual.",
-   "fuentes_oficiales": [
-    {
-     "nombre": "Ley 12/2026, artículos nuevos 29 bis y 32.3 del texto refundido, en el BOCM",
-     "url": "https://www.bocm.es/bocm-20261229-1"
-    },
-    {
-     "nombre": "Comunidad de Madrid, aprobación del 18 de diciembre",
-     "url": "https://www.comunidad.madrid/noticias/2026/12/18/comunidad-madrid-culmina-legislatura-mayores-presupuestos-su-historia-5350-millones-euros-2024"
-    },
-    {
-     "nombre": "tipos vigentes en 2026, Hacienda",
-     "url": "https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2026.pdf"
+     "nombre": "Ley 10/2026, en el BOPA",
+     "url": "https://miprincipado.asturias.es/bopa/2026/12/31/2026-10969.pdf"
     }
    ],
    "otras_fuentes": [],
-   "revisado": "2026-12-30",
-   "url": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/#itp-ajd-madrid-menores-40-2027"
+   "revisado": "2027-01-02",
+   "url": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/#itp-ajd-asturias-2027"
+  },
+  {
+   "id": "itp-extremadura-2027",
+   "titulo": "Extremadura baja al 3,5 % el ITP de la primera vivienda para menores de 36 años",
+   "situacion": "Ya se aplica",
+   "tema": "Impuestos",
+   "territorio": "Extremadura",
+   "publicacion": "2026-12-31",
+   "publicacion_detalle": "Ley 3/2026, en el DOE número 250",
+   "aplicacion": "2027-01-01",
+   "aplicacion_detalle": null,
+   "a_quien": "Menores de 36 años, familias numerosas y otros casos que ya pagaban el 4 %. La vivienda no puede pasar de 200.000 € y hay un límite de renta.",
+   "que_cambia": "El tipo reducido de la vivienda habitual usada baja del 4 al 3,5 %. Los tipos generales no cambian.",
+   "ejemplo": "Piso usado de 150.000 €: de 6.000 € a 5.250 €. Son 750 €.",
+   "que_hacer": "Mira el límite de renta antes de hacer números: con más ingresos pagas el tipo general.",
+   "fuentes_oficiales": [
+    {
+     "nombre": "Ley 3/2026, artículo 41 del texto refundido, en el DOE",
+     "url": "https://doe.juntaex.es/pdfs/doe/2026/2500o/26010003.pdf"
+    }
+   ],
+   "otras_fuentes": [],
+   "revisado": "2027-01-02",
+   "url": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/#itp-extremadura-2027"
   },
   {
    "id": "plan-vivienda-ayuda-compra-pueblos-2026",
@@ -80,8 +59,8 @@
    "situacion": "Según el plazo de tu comunidad",
    "tema": "Ayudas y avales",
    "territorio": "España",
-   "publicacion": "2026-12-26",
-   "publicacion_detalle": "convenios con Aragón, La Rioja, Castilla y León y la Comunitat Valenciana",
+   "publicacion": "2026-12-31",
+   "publicacion_detalle": "convenios con Extremadura y Asturias. Antes, entre otros, los de Ceuta, Aragón, La Rioja, Castilla y León y la Comunitat Valenciana",
    "aplicacion": null,
    "aplicacion_detalle": "La norma, desde el 24 de abril de 2026. Cada comunidad abre su plazo: en Galicia y la Comunitat Valenciana, el de 2026 se cerró el 16 de noviembre",
    "a_quien": "Personas de hasta 35 años, sin otra vivienda y con rentas de hasta 5 veces el IPREM, que compran para vivir en un municipio de 10.000 habitantes o menos.",
@@ -110,6 +89,18 @@
      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27311"
     },
     {
+     "nombre": "con Extremadura",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27663"
+    },
+    {
+     "nombre": "con Asturias",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27664"
+    },
+    {
+     "nombre": "con Ceuta",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27588"
+    },
+    {
      "nombre": "convocatoria valenciana, DOGV del 2 de noviembre",
      "url": "https://dogv.gva.es/dogv-portal/export/disposicion/xml/dinamico/495349?lang=es_es"
     }
@@ -120,92 +111,107 @@
      "url": "https://asemega.es/wp-content/uploads/2026/08/DOG156-ADQUISICION-VIVIENDA-JOVENES.pdf"
     }
    ],
-   "revisado": "2026-12-28",
+   "revisado": "2027-01-02",
    "url": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/#plan-vivienda-ayuda-compra-pueblos-2026"
   },
   {
    "id": "itp-irpf-navarra-2027",
-   "titulo": "Navarra deja el ITP de la vivienda en el 3 % y recupera la deducción por comprar",
-   "situacion": "Aprobado, sin aplicar aún",
+   "titulo": "Navarra deja el ITP de la vivienda habitual en el 3 % y recupera la deducción por comprar",
+   "situacion": "Ya se aplica",
    "tema": "Impuestos",
    "territorio": "Navarra",
-   "publicacion": "2026-12-17",
-   "publicacion_detalle": "aprobada por el Parlamento",
-   "aplicacion": null,
-   "aplicacion_detalle": "El día siguiente a salir en el BON. A 30 de diciembre no ha salido",
-   "a_quien": "Quien compra vivienda usada para vivir en Navarra y, en el IRPF, menores de 35 años con su primera vivienda.",
-   "que_cambia": "El ITP, que era del 6 %, baja al 3 %, y al 2 % en zonas en riesgo de despoblación. Vuelve la deducción del 15 % en la renta por comprar la primera vivienda habitual y quedan exentas las donaciones de la familia para ese fin. Hay topes de precio e ingresos que aún no hemos leído en el boletín.",
-   "ejemplo": "Piso usado de 200.000 €: de 12.000 € a 6.000 €, si cumples los requisitos finales.",
-   "que_hacer": "Antes de poner fecha, busca la ley en el BON y mira el precio máximo de tu zona. Si te ayudan en casa, espera también a leer la parte de donaciones.",
+   "publicacion": "2026-12-31",
+   "publicacion_detalle": "Ley Foral 22/2026, en el BON número 263",
+   "aplicacion": "2027-01-01",
+   "aplicacion_detalle": null,
+   "a_quien": "Quien compra vivienda usada para vivir, a cualquier edad, y no tiene ya más del 35 % de otra. En la renta, menores de 35 años con su primera vivienda.",
+   "que_cambia": "El ITP baja del 6 al 3 %, y al 2 % en municipios en riesgo de despoblación. La vivienda puede valer hasta 250.000 €, o 350.000 € en zona tensionada. En el IRPF vuelve una deducción del 15 % de lo pagado, sobre 15.000 € al año como máximo. También quedan exentas las donaciones a descendientes de hasta 50.000 € si se usan para comprar su vivienda habitual en un año.",
+   "ejemplo": "Piso usado de 200.000 €: de 12.000 € a 6.000 €. Si además pagas 10.000 € de hipoteca en el año y cumples lo de la renta, deduces 1.500 €.",
+   "que_hacer": "Antes de contar con la deducción, mira sus condiciones: renta de hasta 45.000 €, o 65.000 € la unidad familiar; piso de hasta 300.000 €; diez años viviendo allí, y un precio máximo si vendes antes de quince.",
    "fuentes_oficiales": [
     {
-     "nombre": "Parlamento de Navarra, ley aprobada el 17 de diciembre",
-     "url": "https://parlamentodenavarra.es/es/noticias/aprobada-la-ley-foral-de-modificaci%C3%B3n-de-diversos-impuestos-y-otras-medidas-tributarias-9"
-    },
-    {
-     "nombre": "Boletín Oficial de Navarra, índice",
-     "url": "https://bon.navarra.es/es/indice-boletines"
+     "nombre": "Ley Foral 22/2026, artículos primero, cuarto y quinto, en el BON",
+     "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/263/1"
     }
    ],
    "otras_fuentes": [],
-   "revisado": "2026-12-30",
+   "revisado": "2027-01-02",
    "url": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/#itp-irpf-navarra-2027"
-  },
-  {
-   "id": "itp-castilla-y-leon-2027",
-   "titulo": "Castilla y León baja del 4 al 3,75 % el ITP reducido de la vivienda habitual",
-   "situacion": "Aprobado, sin aplicar aún",
-   "tema": "Impuestos",
-   "territorio": "Castilla y León",
-   "publicacion": "2026-12-16",
-   "publicacion_detalle": "aprobada por las Cortes",
-   "aplicacion": "2027-01-01",
-   "aplicacion_detalle": "Prevista. La ley salió en el BOCYL el 29 de diciembre (Ley 1/2026), pero no hemos podido leer el texto final: lo que ves aquí es del proyecto",
-   "a_quien": "Jóvenes, familias numerosas, personas con discapacidad y otros casos que ya tenían el tipo reducido. El general sigue en el 8 %.",
-   "que_cambia": "El tipo reducido pasa del 4 al 3,75 %. En el medio rural, el proyecto casi elimina el impuesto por la vivienda habitual: 0,01 %. La Junta anunció que esa ventaja llegaría a municipios de hasta 20.000 habitantes y casas de hasta 200.000 €.",
-   "ejemplo": "Piso usado de 180.000 € con el tipo reducido: de 7.200 € a 6.750 €. Son 450 €.",
-   "que_hacer": "Si miras casa en un pueblo, pregunta por el tipo rural: ahí está el ahorro grande.",
-   "fuentes_oficiales": [
-    {
-     "nombre": "Junta de Castilla y León, proyecto de ley de medidas 2027",
-     "url": "https://hacienda.jcyl.es/web/es/proyecto-medidas-2027.html"
-    },
-    {
-     "nombre": "nota de la Junta",
-     "url": "https://comunicacion.jcyl.es/web/jcyl/Comunicacion/es/Plantilla100Detalle/1284721199092/NotaPrensa/1285675269817/Comunicacion"
-    }
-   ],
-   "otras_fuentes": [
-    {
-     "nombre": "resumen de Cuatrecasas",
-     "url": "https://www.cuatrecasas.com/es/spain/fiscalidad/art/castilla-leon-novedades-tributarias-2027"
-    },
-    {
-     "nombre": "la votación, en El Español",
-     "url": "https://www.elespanol.com/castilla-y-leon/region/20261216/pp-vox-aprueban-cortes-presupuestos-altos-historia-castilla-leon-primeros/1003744497399_0.html"
-    }
-   ],
-   "revisado": "2026-12-30",
-   "url": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/#itp-castilla-y-leon-2027"
   },
   {
    "id": "ajd-galicia-2027",
    "titulo": "Galicia baja al 1,2 % el AJD, salvo en pisos de más de 350.000 €",
-   "situacion": "Aprobado, sin aplicar aún",
+   "situacion": "Ya se aplica",
    "tema": "Impuestos",
    "territorio": "Galicia",
-   "publicacion": "2026-12-14",
-   "publicacion_detalle": "aprobada por el Parlamento",
-   "aplicacion": null,
-   "aplicacion_detalle": "Prevista para 2027. A 30 de diciembre no la hemos visto en el DOG",
+   "publicacion": "2026-12-31",
+   "publicacion_detalle": "Ley 8/2026, en el DOG número 250",
+   "aplicacion": "2027-01-01",
+   "aplicacion_detalle": null,
    "a_quien": "Quien compra vivienda nueva en Galicia y no llega a los tipos reducidos que ya había.",
    "que_cambia": "El tipo general pasa del 1,5 al 1,2 %. Se queda en el 1,5 % si el piso cuesta más de 350.000 €, si ya tienes otra vivienda, con excepciones, o si la promotora no te traslada la rebaja.",
    "ejemplo": "Piso nuevo de 250.000 €: de 3.750 € a 3.000 €. Son 750 €.",
    "que_hacer": "Mira antes los reducidos de vivienda habitual, del 1 % y del 0,5 % para menores de 36 años: si entras, pagas menos que con el nuevo general.",
    "fuentes_oficiales": [
     {
-     "nombre": "Xunta, proyecto de ley de medidas fiscales 2027, artículo 6",
-     "url": "https://ficheiros-web.xunta.gal/transparencia/normativa-tramitacion/facenda-administracion-publica/FAC-proxecto-lei-medidas-fiscais-2027-cas.pdf"
+     "nombre": "Ley 8/2026, artículo 6, en el DOG",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261231/AnuncioC3B0-231226-0002_es.html"
+    },
+    {
+     "nombre": "tipos vigentes en 2026, Hacienda",
+     "url": "https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2026.pdf"
+    }
+   ],
+   "otras_fuentes": [],
+   "revisado": "2027-01-02",
+   "url": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/#ajd-galicia-2027"
+  },
+  {
+   "id": "ajd-aragon-2027",
+   "titulo": "Aragón: la mitad de AJD en obra nueva si tienes menos de 36 años",
+   "situacion": "Ya se aplica",
+   "tema": "Impuestos",
+   "territorio": "Aragón",
+   "publicacion": "2026-12-30",
+   "publicacion_detalle": "Ley 1/2026, en el BOA número 250",
+   "aplicacion": "2027-01-01",
+   "aplicacion_detalle": null,
+   "a_quien": "Menores de 36 años que compran a la promotora su primera vivienda habitual, por 225.000 € o menos. La rebaja general llega a cualquier particular.",
+   "que_cambia": "El AJD general baja del 1,5 al 1,45 % para personas físicas. Los menores de 36 años pagan la mitad, un 0,725 %, y las familias numerosas tienen una rebaja del 70 %, antes del 60 %. En segunda mano, el ITP de los jóvenes no cambia.",
+   "ejemplo": "Piso nuevo de 200.000 €: 2.900 €, o 1.450 € con menos de 36 años. En 2026 eran 3.000 €. El IVA del 10 % va aparte.",
+   "que_hacer": "Lleva el certificado de empadronamiento y pide en la notaría que apliquen la bonificación. Si pasas de 225.000 €, no entras en la de jóvenes.",
+   "fuentes_oficiales": [
+    {
+     "nombre": "Ley 1/2026, artículos 122-1 y 122-10 del texto refundido, en el BOA",
+     "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VEROBJ&MLKOB=1481483200404"
+    }
+   ],
+   "otras_fuentes": [],
+   "revisado": "2027-01-02",
+   "url": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/#ajd-aragon-2027"
+  },
+  {
+   "id": "itp-andalucia-2027",
+   "titulo": "Andalucía baja el ITP al 6,75 % y sube a 200.000 € el tope de las rebajas",
+   "situacion": "Ya se aplica",
+   "tema": "Impuestos",
+   "territorio": "Andalucía",
+   "publicacion": "2026-12-30",
+   "publicacion_detalle": "Ley 5/2026, en el BOJA extraordinario número 25. El Parlamento la aprobó el 22",
+   "aplicacion": "2027-01-01",
+   "aplicacion_detalle": "Lo dice la disposición final decimosexta de la ley",
+   "a_quien": "Quien compra vivienda en Andalucía. Sobre todo, para vivir y por entre 150.000 y 200.000 €, que hasta ahora se quedaba sin rebaja.",
+   "que_cambia": "En vivienda usada, el tipo general pasa del 7 al 6,75 %. El tope de precio para los tipos reducidos de vivienda habitual (6 %, y 3,5 % con menos de 35 años) sube de 150.000 a 200.000 €, y de 250.000 a 300.000 € para familias numerosas y personas con discapacidad. En obra nueva suben los mismos topes para el AJD reducido: 1 %, y 0,3 % con menos de 35 años.",
+   "ejemplo": "Piso usado de 180.000 € para vivir: de 12.600 € a 10.800 €, al pasar del 7 al 6 %. Con menos de 35 años, 6.300 €, al 3,5 %.",
+   "que_hacer": "Cuenta la fecha de la escritura, no la de las arras: con una señal de 2026 también entras. Si pasas de 200.000 €, aunque sea por poco, te quedas sin el reducido.",
+   "fuentes_oficiales": [
+    {
+     "nombre": "Ley 5/2026, disposición final quinta, apartados once, doce y catorce, en el BOJA",
+     "url": "https://www.juntadeandalucia.es/boja/2026/525/BOJA26-525-00092-17302-01_00348527.pdf"
+    },
+    {
+     "nombre": "proyecto de ley del Presupuesto de 2027, exposición de motivos",
+     "url": "https://www.juntadeandalucia.es/sites/default/files/2026-10/Proy_Ley_Presupuesto2027.pdf"
     },
     {
      "nombre": "tipos vigentes en 2026, Hacienda",
@@ -214,12 +220,104 @@
    ],
    "otras_fuentes": [
     {
-     "nombre": "la votación, en Galiciapress",
-     "url": "https://www.galiciapress.es/articulo/politica-galicia/2026-12-14/6131757-parlamento-gallego-aprueba-ley-acompanamiento-2027"
+     "nombre": "la votación, en Última Hora",
+     "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/22/2775201/aprobado-presupuesto-andaluz-2027-primero-del-gobierno-vox-rechazo-izquierda.html"
     }
    ],
-   "revisado": "2026-12-30",
-   "url": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/#ajd-galicia-2027"
+   "revisado": "2027-01-02",
+   "url": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/#itp-andalucia-2027"
+  },
+  {
+   "id": "itp-pais-vasco-jovenes-2027",
+   "titulo": "País Vasco: 1,75 % de ITP para menores de 36 años",
+   "situacion": "Ya se aplica",
+   "tema": "Impuestos",
+   "territorio": "País Vasco",
+   "publicacion": "2026-12-29",
+   "publicacion_detalle": "Norma Foral 7/2026 de Bizkaia. La de Gipuzkoa salió el 28 y la de Álava, el 22",
+   "aplicacion": "2027-01-01",
+   "aplicacion_detalle": "En Álava y Gipuzkoa ya se aplicaba en los últimos días de diciembre",
+   "a_quien": "Menores de 36 años que compran vivienda usada para vivir y cumplen las condiciones del tipo reducido del 2,5 %.",
+   "que_cambia": "En los tres territorios, esos compradores pagan el 1,75 % en lugar del 2,5 %. En Bizkaia, los menores de 36 que no cumplen las condiciones del 2,5 % pagan el 3 %. El tipo general de la vivienda sigue en el 4 %.",
+   "ejemplo": "Piso usado de 200.000 €: 3.500 € en lugar de 5.000 €. Son 1.500 €.",
+   "que_hacer": "Las condiciones del 2,5 % cambian según el territorio: míralas en la web de tu Diputación antes de firmar.",
+   "fuentes_oficiales": [
+    {
+     "nombre": "Álava, Norma Foral 28/2026, artículo 8",
+     "url": "https://www.araba.eus/botha/Boletines/2026/148/2026_148_03706_C.pdf"
+    },
+    {
+     "nombre": "Gipuzkoa, Norma Foral 7/2026, artículo 6",
+     "url": "https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2026/12/28/c2608499.pdf"
+    },
+    {
+     "nombre": "Bizkaia, Norma Foral 7/2026, artículo 11",
+     "url": "https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/12/BOB-2026a248.pdf"
+    }
+   ],
+   "otras_fuentes": [],
+   "revisado": "2027-01-02",
+   "url": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/#itp-pais-vasco-jovenes-2027"
+  },
+  {
+   "id": "itp-ajd-madrid-menores-40-2027",
+   "titulo": "Madrid: 4 % de ITP para comprar tu vivienda habitual antes de los 40",
+   "situacion": "Ya se aplica",
+   "tema": "Impuestos",
+   "territorio": "Madrid",
+   "publicacion": "2026-12-29",
+   "publicacion_detalle": "Ley 12/2026, en el BOCM número 311. La Asamblea la aprobó el 18",
+   "aplicacion": "2027-01-01",
+   "aplicacion_detalle": "Lo dice la disposición final cuarta de la ley",
+   "a_quien": "Menores de 40 años que compran su vivienda habitual en la Comunidad de Madrid. El valor, con garaje y trastero incluidos, no puede pasar de 450.000 €.",
+   "que_cambia": "En vivienda usada, el ITP baja del 6 al 4 %. En vivienda nueva, el AJD queda en el 0,4 %; hasta ahora era del 0,75 % por encima de 180.000 €. Hay que entrar a vivir en doce meses y quedarse tres años. Si ya tienes una vivienda habitual, hay que venderla en los dos años de antes o de después.",
+   "ejemplo": "Piso usado de 300.000 €: de 18.000 € a 12.000 €. Piso nuevo de 300.000 €: el AJD baja de 2.250 € a 1.200 €, y el IVA del 10 % sigue igual. En pareja, a medias y con uno de los dos ya en los 40: 15.000 € por el usado, porque la rebaja solo va a la mitad del que cumple.",
+   "que_hacer": "Mira el calendario: los 40 no pueden estar cumplidos el día de la escritura. No se suma a otras rebajas de vivienda habitual.",
+   "fuentes_oficiales": [
+    {
+     "nombre": "Ley 12/2026, artículos nuevos 29 bis y 32.3 del texto refundido, en el BOCM",
+     "url": "https://www.bocm.es/bocm-20261229-1"
+    },
+    {
+     "nombre": "Comunidad de Madrid, aprobación del 18 de diciembre",
+     "url": "https://www.comunidad.madrid/noticias/2026/12/18/comunidad-madrid-culmina-legislatura-mayores-presupuestos-su-historia-5350-millones-euros-2024"
+    },
+    {
+     "nombre": "tipos vigentes en 2026, Hacienda",
+     "url": "https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2026.pdf"
+    }
+   ],
+   "otras_fuentes": [],
+   "revisado": "2027-01-02",
+   "url": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/#itp-ajd-madrid-menores-40-2027"
+  },
+  {
+   "id": "itp-castilla-y-leon-2027",
+   "titulo": "Castilla y León: 0,01 % de impuesto para vivir en un pueblo, ya sin límite de edad",
+   "situacion": "Ya se aplica",
+   "tema": "Impuestos",
+   "territorio": "Castilla y León",
+   "publicacion": "2026-12-29",
+   "publicacion_detalle": "Ley 1/2026, en el BOCYL número 249",
+   "aplicacion": "2027-01-01",
+   "aplicacion_detalle": null,
+   "a_quien": "Quien compra su primera vivienda para vivir y no pasa del límite de renta. El tipo general sigue en el 8 %.",
+   "que_cambia": "En el medio rural, el ITP de la vivienda usada y el AJD de la nueva quedan en el 0,01 % a cualquier edad. Vale en municipios de hasta 20.000 habitantes, o de hasta 3.000 si están a menos de 30 kilómetros de la capital, y en casas de hasta 200.000 €. Fuera de ahí, el ITP reducido baja del 4 al 3,75 % si todos los que compran tienen menos de 36 años, y para familias numerosas y otros casos.",
+   "ejemplo": "Casa usada de 150.000 € en un pueblo que entra: 15 €, en lugar de los 12.000 € del tipo general. Piso usado de 180.000 € en la ciudad con el reducido: de 7.200 € a 6.750 €.",
+   "que_hacer": "Suma las bases imponibles de quienes vais a vivir allí y resta el mínimo personal y familiar: no puede pasar de 31.500 €, algo más si sois familia numerosa. Y pregunta si tu municipio está en la lista de la Junta.",
+   "fuentes_oficiales": [
+    {
+     "nombre": "Ley 1/2026, artículo 1, apartados 19, 20 y 22, en el BOCYL",
+     "url": "https://bocyl.jcyl.es/html/2026/12/29/html/BOCYL-D-29122026-249-1.do"
+    },
+    {
+     "nombre": "tipos vigentes en 2026, Hacienda",
+     "url": "https://www.hacienda.gob.es/sgfal/financiacionterritorial/autonomica/capitulo-iv-tributacion-autonomica-2026.pdf"
+    }
+   ],
+   "otras_fuentes": [],
+   "revisado": "2027-01-02",
+   "url": "https://alexcantos16.github.io/me-compro-un-piso/radar-vivienda/#itp-castilla-y-leon-2027"
   },
   {
    "id": "nota-simple-precio-2026",
@@ -351,8 +449,8 @@
   },
   {
    "id": "valor-referencia-2027",
-   "titulo": "El 1 de enero cambia el valor de referencia con el que se calcula el ITP",
-   "situacion": "Aprobado, sin aplicar aún",
+   "titulo": "Ha cambiado el valor de referencia con el que se calcula el ITP",
+   "situacion": "Ya se aplica",
    "tema": "Impuestos",
    "territorio": "España",
    "publicacion": "2026-09-24",
