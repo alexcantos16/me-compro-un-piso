@@ -294,7 +294,7 @@ const CA=[
 {n:'Murcia',itp:T(7.75),ajd:1.5,r:'3 % para vivienda habitual si tienes 40 años o menos, con límite de ingresos.',u:'https://agenciatributaria.carm.es/documents/20632/1675724/TRIBUTOS+CEDIDOS+Y+PROPIOS.pdf/be1014f0-3bcb-4759-9cdf-f3a15d80c2be'},
 {n:'Navarra',itp:T(6),ajd:.5,r:'3 % para vivienda habitual de hasta 250.000 € (350.000 € en zona tensionada), a cualquier edad, si no tienes más del 35 % de otra; 2 % en municipios en riesgo de despoblación.',u:'https://bon.navarra.es/es/anuncio/-/texto/2026/263/1'},
 {n:'País Vasco: Araba/Álava',itp:T(4),ajd:0,r:'2,5 % para vivienda habitual de hasta 120 m², con requisitos; 1,75 % si además tienes menos de 36 años.',u:'https://www.araba.eus/botha/Boletines/2026/148/2026_148_03706_C.pdf'},
-{n:'País Vasco: Bizkaia',itp:T(4),ajd:0,r:'2,5 % para vivienda habitual de hasta 120 m², con requisitos; 1,75 % si además tienes menos de 36 años.',u:'https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/12/BOB-2026a248.pdf'},
+{n:'País Vasco: Bizkaia',itp:T(4),ajd:0,r:'2,5 % para vivienda habitual de hasta 120 m², con requisitos; 1,75 % si además tienes menos de 36 años. Con menos de 36 años y sin cumplirlos, 3 %.',u:'https://www.bizkaia.eus/lehendakaritza/Bao_bob/2026/12/BOB-2026a248.pdf'},
 {n:'País Vasco: Gipuzkoa',itp:T(4),ajd:0,x:'',r:'2,5 % para vivienda habitual de hasta 120 m² construidos, con requisitos; 1,75 % si además tienes menos de 36 años.',u:'https://egoitza.gipuzkoa.eus/gao-bog/castell/bog/2026/12/28/c2608499.pdf'}];
 $('ca').innerHTML=CA.map((c,i)=>`<option value="${i}">${c.n}</option>`).join('');$('ca').value=CA.findIndex(c=>c.n==='Cataluña');
 
